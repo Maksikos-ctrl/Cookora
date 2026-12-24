@@ -1,0 +1,331 @@
+{
+ "ingredients": {
+  "pasta": "Těstoviny",
+  "noodles": "Vaječné nudle",
+  "mushrooms": "Žampiony",
+  "cream": "Smetana na vaření",
+  "parmesan": "Parmazán",
+  "garlic": "Stroužky česneku",
+  "butter": "Máslo",
+  "parsley": "Petrželka",
+  "soy_sauce": "Sójová omáčka",
+  "chili": "Chilli paprička",
+  "spring_onion": "Jarní cibulka",
+  "sesame_oil": "Sezamový olej",
+  "honey": "Med",
+  "cream_cheese": "Krémový sýr",
+  "sugar": "Cukr",
+  "eggs": "Vejce",
+  "biscuits": "Máslové sušenky",
+  "berries": "Lesní ovoce",
+  "salmon": "Filet z lososa",
+  "lemon": "Citron",
+  "broccoli": "Brokolice",
+  "rice": "Rýže",
+  "cherry_tomatoes": "Cherry rajčata",
+  "olive_oil": "Olivový olej",
+  "basil": "Čerstvá bazalka",
+  "chicken_breast": "Kuřecí prsa",
+  "carrot": "Mrkev",
+  "flour": "Hladká mouka",
+  "milk": "Mléko",
+  "spinach": "Baby špenát",
+  "potatoes": "Brambory",
+  "bryndza": "Brynza",
+  "bacon": "Uzená slanina",
+  "beetroot": "Červená řepa",
+  "cabbage": "Bílé zelí",
+  "onion": "Cibule",
+  "beef": "Hovězí na dušení",
+  "tomato_paste": "Rajčatový protlak",
+  "sour_cream": "Zakysaná smetana",
+  "red_lentils": "Červená čočka",
+  "cucumber": "Okurka",
+  "feta": "Feta",
+  "olives": "Olivy",
+  "oats": "Ovesné vločky",
+  "banana": "Banán",
+  "yogurt": "Bílý jogurt",
+  "tofu": "Tofu"
+ },
+ "recipes": {
+  "creamy_mushroom_pasta": {
+   "title": "Krémové houbové těstoviny",
+   "description": "Hedvábná smetana, zlatavé houby a pořádná dávka parmazánu.",
+   "steps": [
+    {
+     "text": "Houby nakrájejte na plátky, česnek a petrželku nasekejte nadrobno."
+    },
+    {
+     "text": "Těstoviny uvařte v dobře osolené vroucí vodě al dente.",
+     "tip": "Odložte si hrnek vody z těstovin, škrob spojí omáčku."
+    },
+    {
+     "text": "Rozpusťte máslo a opečte houby v jedné vrstvě. V poslední minutě přidejte česnek.",
+     "done": "Houby jsou zlatavé a tekutina se odpařila."
+    },
+    {
+     "text": "Přilijte smetanu, vmíchejte parmazán a mírně povařte.",
+     "done": "Omáčka obalí zadní stranu lžíce."
+    },
+    {
+     "text": "Promíchejte těstoviny s omáčkou, zřeďte vodou z těstovin a posypte petrželkou."
+    }
+   ]
+  },
+  "garlic_noodles": {
+   "title": "Pikantní česnekové nudle",
+   "description": "Lesklé, sladké a pálivé. Na stole za 20 minut.",
+   "steps": [
+    {
+     "text": "Česnek, chilli a jarní cibulku nakrájejte natenko.",
+     "tip": "Pro jemnější chuť odstraňte semínka z chilli."
+    },
+    {
+     "text": "Nudle uvařte, sceďte a odložte si trochu vody."
+    },
+    {
+     "text": "Na mírném ohni zahřejte sezamový olej a zlehka orestujte česnek a chilli.",
+     "done": "Česnek je světle zlatý a voňavý, ne hnědý."
+    },
+    {
+     "text": "Přidejte sójovou omáčku a med a nechte zredukovat na glazuru."
+    },
+    {
+     "text": "Nudle promíchejte v glazuře a posypte jarní cibulkou."
+    }
+   ]
+  },
+  "classic_cheesecake": {
+   "title": "Klasický cheesecake",
+   "description": "Hutný, sametový a ozdobený lesním ovocem.",
+   "steps": [
+    {
+     "text": "Sušenky rozdrťte, smíchejte s rozpuštěným máslem a vtlačte do vyložené formy."
+    },
+    {
+     "text": "Korpus předpečte a nechte vychladnout."
+    },
+    {
+     "text": "Krémový sýr umíchejte s cukrem, pak po jednom přidejte vejce a citronovou kůru.",
+     "tip": "Použijte suroviny pokojové teploty a míchejte pomalu, méně vzduchu znamená žádné praskliny."
+    },
+    {
+     "text": "Nalijte na korpus a pečte.",
+     "done": "Okraje jsou pevné a střed se ještě mírně chvěje."
+    },
+    {
+     "text": "Vypněte troubu a nechte dort chladnout při pootevřených dvířkách, pak aspoň 4 hodiny v lednici."
+    },
+    {
+     "text": "Ozdobte ovocem a krájejte horkým suchým nožem."
+    }
+   ]
+  },
+  "honey_salmon": {
+   "title": "Losos na medu a česneku",
+   "description": "Křupavý losos v lepkavé glazuře s rýží a brokolicí.",
+   "steps": [
+    {
+     "text": "Rýži propláchněte, zalijte dvojnásobkem vody a vařte pod pokličkou na mírném ohni."
+    },
+    {
+     "text": "Prošlehejte med, sójovou omáčku, strouhaný česnek a citronovou šťávu."
+    },
+    {
+     "text": "Lososa osušte a opékejte kůží dolů.",
+     "tip": "S filetem nehýbejte, až bude křupavý, sám se uvolní."
+    },
+    {
+     "text": "Otočte, přilijte glazuru a přelévejte, dokud nezhoustne.",
+     "done": "Snadno se odděluje vidličkou, 63 °C v nejsilnější části."
+    },
+    {
+     "text": "Brokolici blanšírujte, dokud není sytě zelená."
+    },
+    {
+     "text": "Podávejte na rýži s brokolicí a přelijte zbylou glazurou."
+    }
+   ]
+  },
+  "cherry_tomato_pasta": {
+   "title": "Těstoviny s cherry rajčaty",
+   "description": "Šest surovin, jedna pánev léta.",
+   "steps": [
+    {
+     "text": "Těstoviny uvařte v osolené vodě a hrnek vody si odložte."
+    },
+    {
+     "text": "Zahřejte olivový olej s plátky česneku."
+    },
+    {
+     "text": "Přidejte cherry rajčata a vařte, dokud nezačnou měknout.",
+     "tip": "Rajčata lehce rozmačkejte lžící, omáčka bude bohatší.",
+     "done": "Slupky popraskaly a v pánvi je omáčka."
+    },
+    {
+     "text": "Přidejte těstoviny s trochou vody a promíchejte do lesku."
+    },
+    {
+     "text": "Natrhejte bazalku a posypte parmazánem."
+    }
+   ]
+  },
+  "chicken_rice_bowl": {
+   "title": "Proteinová miska s kuřetem a rýží",
+   "description": "Ideální na přípravu dopředu a plná bílkovin.",
+   "steps": [
+    {
+     "text": "Rýži vařte pod pokličkou na mírném ohni, pak ji nechte odstát."
+    },
+    {
+     "text": "Nejdřív nakrájejte zeleninu, pak kuře na kostky na samostatném prkénku.",
+     "tip": "Po syrovém kuřeti umyjte ruce, nůž i prkénko."
+    },
+    {
+     "text": "Zahřejte olej a kuře opečte dozlatova a úplně propečte.",
+     "done": "74 °C uvnitř, ověřeno teploměrem."
+    },
+    {
+     "text": "Přidejte zeleninu, česnek a sójovou omáčku a restujte dokřupava."
+    },
+    {
+     "text": "Rýži načechrejte vidličkou a naservírujte do misek."
+    }
+   ]
+  },
+  "fluffy_pancakes": {
+   "title": "Nadýchané lívance s ovocem",
+   "description": "Pomalé víkendové ráno s medem a ovocem.",
+   "steps": [
+    {
+     "text": "Smíchejte mouku, cukr a špetku soli."
+    },
+    {
+     "text": "Oddělte vejce. Do mouky vmíchejte žloutky, mléko a polovinu rozpuštěného másla, pak vyšlehané bílky.",
+     "tip": "Nadýchanost dělají bílky, proto je jen zlehka vmíchejte."
+    },
+    {
+     "text": "Těsto nechte odstát."
+    },
+    {
+     "text": "Pánev potřete máslem, malé lívance opékejte asi 2 minuty, otočte a ještě 1 minutu.",
+     "done": "Na povrchu jsou bublinky a okraje jsou matné."
+    },
+    {
+     "text": "Naskládejte na sebe, posypte ovocem a pokapejte medem."
+    }
+   ]
+  },
+  "spinach_omelette": {
+   "title": "Omeleta se špenátem a fetou",
+   "description": "Snídaně plná bílkovin do 15 minut.",
+   "steps": [
+    {
+     "text": "Vejce rozšlehejte se špetkou soli a pepře."
+    },
+    {
+     "text": "Rozpusťte máslo, nechte zavadnout špenát s půlenými rajčaty a odložte."
+    },
+    {
+     "text": "Vlijte vejce a okraje jemně stahujte do středu.",
+     "done": "Pevná, bez tekutého vejce."
+    },
+    {
+     "text": "Naplňte zeleninou a rozdrobenou fetou, přeložte a podávejte."
+    }
+   ]
+  },
+  "bryndza_halusky": {
+   "title": "Brynzové halušky",
+   "description": "Slovenské národní jídlo: bramborové halušky, brynza a křupavá slanina.",
+   "steps": [
+    {
+     "text": "Brambory oloupejte a nastrouhejte najemno."
+    },
+    {
+     "text": "Brambory smíchejte s moukou, vejcem a solí na lepkavé těsto.",
+     "tip": "Pokud těsto stéká ze lžíce, přidejte trochu mouky."
+    },
+    {
+     "text": "Slaninu nakrájejte na kostky a vyškvařte dokřupava. Sádlo si nechte."
+    },
+    {
+     "text": "Těsto protlačujte přes haluškovač do vroucí osolené vody.",
+     "done": "Halušky vyplavou na hladinu."
+    },
+    {
+     "text": "Sceďte, vmíchejte brynzu a posypte slaninou, trochou sádla a cibulkou."
+    }
+   ]
+  },
+  "borscht": {
+   "title": "Ukrajinský boršč",
+   "description": "Rubínová polévka, která zítra chutná ještě lépe.",
+   "steps": [
+    {
+     "text": "Maso zalijte dostatkem studené vody, přiveďte k varu, seberte pěnu a mírně vařte.",
+     "done": "Maso je měkké na vidličku."
+    },
+    {
+     "text": "Řepu a mrkev nastrouhejte, cibuli a brambory nakrájejte na kostky, zelí na nudličky."
+    },
+    {
+     "text": "Orestujte cibuli s mrkví, přidejte řepu a protlak a poduste.",
+     "tip": "Kapka octa nebo citronu udrží sytou barvu."
+    },
+    {
+     "text": "Do vývaru přidejte brambory a zelí, pak řepný základ. Povařte."
+    },
+    {
+     "text": "Vmíchejte prolisovaný česnek, přikryjte a nechte odstát."
+    },
+    {
+     "text": "Podávejte horký se lžící zakysané smetany."
+    }
+   ]
+  },
+  "lentil_soup": {
+   "title": "Polévka z červené čočky",
+   "description": "Levná, hřejivá a přirozeně veganská.",
+   "steps": [
+    {
+     "text": "Nakrájejte cibuli, mrkev a česnek."
+    },
+    {
+     "text": "Zeleninu orestujte na olivovém oleji, pak opražte protlak."
+    },
+    {
+     "text": "Přidejte propláchnutou čočku, zalijte vodou asi 3 cm nad ni a vařte.",
+     "done": "Čočka je úplně rozvařená."
+    },
+    {
+     "text": "Rozmixujte dohladka a dochuťte citronem a solí.",
+     "tip": "Mixér nikdy neplňte horkou polévkou až po okraj."
+    },
+    {
+     "text": "Nalijte do misek a pokapejte olivovým olejem."
+    }
+   ]
+  },
+  "greek_salad": {
+   "title": "Řecký salát",
+   "description": "Křupavý, slaný, svěží. Bez vaření.",
+   "steps": [
+    {
+     "text": "Rajčata a okurku nakrájejte na kousky, cibuli natenko.",
+     "tip": "Cibuli namočte na 5 minut do studené vody, bude jemnější."
+    },
+    {
+     "text": "Prošlehejte olivový olej s citronovou šťávou, solí a pepřem."
+    },
+    {
+     "text": "Zeleninu a olivy promíchejte s dresinkem."
+    },
+    {
+     "text": "Navrch položte fetu vcelku a hned podávejte."
+    }
+   ]
+  }
+ }
+}

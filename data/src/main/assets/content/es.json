@@ -1,0 +1,331 @@
+{
+ "ingredients": {
+  "pasta": "Pasta",
+  "noodles": "Fideos de huevo",
+  "mushrooms": "Champiñones",
+  "cream": "Nata para cocinar",
+  "parmesan": "Parmesano",
+  "garlic": "Dientes de ajo",
+  "butter": "Mantequilla",
+  "parsley": "Perejil",
+  "soy_sauce": "Salsa de soja",
+  "chili": "Guindilla",
+  "spring_onion": "Cebolleta",
+  "sesame_oil": "Aceite de sésamo",
+  "honey": "Miel",
+  "cream_cheese": "Queso crema",
+  "sugar": "Azúcar",
+  "eggs": "Huevos",
+  "biscuits": "Galletas de mantequilla",
+  "berries": "Frutos rojos",
+  "salmon": "Filete de salmón",
+  "lemon": "Limón",
+  "broccoli": "Brócoli",
+  "rice": "Arroz",
+  "cherry_tomatoes": "Tomates cherry",
+  "olive_oil": "Aceite de oliva",
+  "basil": "Albahaca fresca",
+  "chicken_breast": "Pechuga de pollo",
+  "carrot": "Zanahoria",
+  "flour": "Harina de trigo",
+  "milk": "Leche",
+  "spinach": "Espinacas baby",
+  "potatoes": "Patatas",
+  "bryndza": "Queso bryndza",
+  "bacon": "Beicon ahumado",
+  "beetroot": "Remolacha",
+  "cabbage": "Col blanca",
+  "onion": "Cebolla",
+  "beef": "Ternera para guisar",
+  "tomato_paste": "Concentrado de tomate",
+  "sour_cream": "Nata agria",
+  "red_lentils": "Lentejas rojas",
+  "cucumber": "Pepino",
+  "feta": "Queso feta",
+  "olives": "Aceitunas",
+  "oats": "Copos de avena",
+  "banana": "Plátano",
+  "yogurt": "Yogur natural",
+  "tofu": "Tofu"
+ },
+ "recipes": {
+  "creamy_mushroom_pasta": {
+   "title": "Pasta cremosa con champiñones",
+   "description": "Nata sedosa, champiñones dorados y mucho parmesano.",
+   "steps": [
+    {
+     "text": "Corta los champiñones en láminas y pica fino el ajo y el perejil."
+    },
+    {
+     "text": "Cuece la pasta al dente en agua hirviendo con sal.",
+     "tip": "Guarda una taza del agua de cocción: el almidón ligará la salsa."
+    },
+    {
+     "text": "Derrite la mantequilla y dora los champiñones en una sola capa. Añade el ajo en el último minuto.",
+     "done": "Los champiñones están dorados y el líquido se ha evaporado."
+    },
+    {
+     "text": "Vierte la nata, incorpora el parmesano y cuece a fuego suave.",
+     "done": "La salsa cubre el dorso de una cuchara."
+    },
+    {
+     "text": "Mezcla la pasta con la salsa, aligera con agua de cocción y termina con perejil."
+    }
+   ]
+  },
+  "garlic_noodles": {
+   "title": "Fideos picantes al ajo",
+   "description": "Brillantes, dulces y picantes. En la mesa en 20 minutos.",
+   "steps": [
+    {
+     "text": "Corta fino el ajo, la guindilla y la cebolleta.",
+     "tip": "Quita las semillas para un plato más suave."
+    },
+    {
+     "text": "Cuece los fideos, escurre y guarda un poco de agua."
+    },
+    {
+     "text": "Calienta el aceite de sésamo a fuego medio-bajo y sofríe el ajo y la guindilla.",
+     "done": "El ajo está dorado claro y aromático, no marrón."
+    },
+    {
+     "text": "Añade la salsa de soja y la miel y deja que se glasee."
+    },
+    {
+     "text": "Mezcla los fideos con el glaseado y añade la cebolleta."
+    }
+   ]
+  },
+  "classic_cheesecake": {
+   "title": "Tarta de queso clásica",
+   "description": "Densa, aterciopelada y con frutos rojos.",
+   "steps": [
+    {
+     "text": "Tritura las galletas, mezcla con mantequilla fundida y presiona en un molde forrado."
+    },
+    {
+     "text": "Hornea la base y deja enfriar."
+    },
+    {
+     "text": "Bate el queso con el azúcar, añade los huevos de uno en uno y la ralladura de limón.",
+     "tip": "Ingredientes a temperatura ambiente y mezcla lenta: menos aire, menos grietas."
+    },
+    {
+     "text": "Vierte sobre la base y hornea.",
+     "done": "Los bordes están cuajados y el centro aún tiembla."
+    },
+    {
+     "text": "Apaga el horno, deja enfriar con la puerta entreabierta y refrigera al menos 4 horas."
+    },
+    {
+     "text": "Cubre con frutos rojos y corta con un cuchillo caliente y seco."
+    }
+   ]
+  },
+  "honey_salmon": {
+   "title": "Salmón con miel y ajo",
+   "description": "Salmón crujiente con glaseado, arroz y brócoli.",
+   "steps": [
+    {
+     "text": "Lava el arroz, cubre con el doble de agua y cuece tapado a fuego suave."
+    },
+    {
+     "text": "Bate la miel, la salsa de soja, el ajo rallado y el zumo de limón."
+    },
+    {
+     "text": "Seca el salmón y dóralo con la piel hacia abajo.",
+     "tip": "No lo muevas: se despega solo cuando está crujiente."
+    },
+    {
+     "text": "Dale la vuelta, vierte el glaseado y báñalo hasta que espese.",
+     "done": "Se desmenuza con el tenedor, 63 °C en la parte más gruesa."
+    },
+    {
+     "text": "Escalda el brócoli hasta que esté verde intenso."
+    },
+    {
+     "text": "Sirve sobre el arroz con brócoli y el resto del glaseado."
+    }
+   ]
+  },
+  "cherry_tomato_pasta": {
+   "title": "Pasta con tomates cherry",
+   "description": "Seis ingredientes, una sartén de verano.",
+   "steps": [
+    {
+     "text": "Cuece la pasta en agua con sal y guarda una taza de agua."
+    },
+    {
+     "text": "Calienta el aceite con el ajo en láminas."
+    },
+    {
+     "text": "Añade los tomates y cocina hasta que empiecen a ablandarse.",
+     "tip": "Aplasta ligeramente los tomates con la cuchara para una salsa más rica.",
+     "done": "Las pieles se han abierto y hay salsa."
+    },
+    {
+     "text": "Añade la pasta con un chorrito de su agua y mezcla hasta que brille."
+    },
+    {
+     "text": "Añade albahaca troceada y parmesano."
+    }
+   ]
+  },
+  "chicken_rice_bowl": {
+   "title": "Bol proteico de pollo y arroz",
+   "description": "Ideal para preparar con antelación y lleno de proteína.",
+   "steps": [
+    {
+     "text": "Cuece el arroz tapado a fuego suave y deja reposar."
+    },
+    {
+     "text": "Corta primero las verduras y luego el pollo en dados en otra tabla.",
+     "tip": "Lávate las manos, el cuchillo y la tabla tras el pollo crudo."
+    },
+    {
+     "text": "Calienta el aceite y dora el pollo hasta que esté bien hecho.",
+     "done": "74 °C en el interior, comprobado con termómetro."
+    },
+    {
+     "text": "Añade verduras, ajo y salsa de soja y saltea al dente."
+    },
+    {
+     "text": "Suelta el arroz con un tenedor y monta los boles."
+    }
+   ]
+  },
+  "fluffy_pancakes": {
+   "title": "Tortitas esponjosas con frutos rojos",
+   "description": "Una torre de fin de semana con miel y frutos rojos.",
+   "steps": [
+    {
+     "text": "Mezcla la harina, el azúcar y una pizca de sal."
+    },
+    {
+     "text": "Separa los huevos. Mezcla yemas, leche y la mitad de la mantequilla con la harina y luego las claras montadas.",
+     "tip": "Las claras dan volumen: intégralas con suavidad."
+    },
+    {
+     "text": "Deja reposar la masa."
+    },
+    {
+     "text": "Engrasa la sartén, cocina pequeñas porciones 2 minutos, dales la vuelta y 1 minuto más.",
+     "done": "Salen burbujas y los bordes están mates."
+    },
+    {
+     "text": "Apila, reparte los frutos rojos y riega con miel."
+    }
+   ]
+  },
+  "spinach_omelette": {
+   "title": "Tortilla francesa de espinacas y feta",
+   "description": "Un desayuno proteico en menos de 15 minutos.",
+   "steps": [
+    {
+     "text": "Bate los huevos con una pizca de sal y pimienta."
+    },
+    {
+     "text": "Derrite la mantequilla, rehoga las espinacas con los tomates partidos y reserva."
+    },
+    {
+     "text": "Vierte los huevos y lleva los bordes hacia el centro.",
+     "done": "Cuajada, sin huevo líquido."
+    },
+    {
+     "text": "Rellena con las verduras y feta desmenuzada, dobla y sirve."
+    }
+   ]
+  },
+  "bryndza_halusky": {
+   "title": "Halušky con queso bryndza",
+   "description": "Plato nacional eslovaco: ñoquis de patata, queso de oveja y beicon crujiente.",
+   "steps": [
+    {
+     "text": "Pela y ralla fino las patatas."
+    },
+    {
+     "text": "Mezcla con harina, huevo y sal hasta una masa pegajosa.",
+     "tip": "Si la masa chorrea, añade un poco de harina."
+    },
+    {
+     "text": "Corta el beicon en dados y fríelo hasta que cruja. Guarda la grasa."
+    },
+    {
+     "text": "Pasa la masa por un colador de spätzle sobre agua hirviendo con sal.",
+     "done": "Los ñoquis suben a la superficie."
+    },
+    {
+     "text": "Escurre, incorpora el queso y corona con beicon, un poco de grasa y cebolleta."
+    }
+   ]
+  },
+  "borscht": {
+   "title": "Borsch ucraniano",
+   "description": "Sopa rubí que mañana sabe aún mejor.",
+   "steps": [
+    {
+     "text": "Cubre la carne con abundante agua fría, lleva a ebullición, espuma y cuece a fuego lento.",
+     "done": "La carne está tierna al pincharla."
+    },
+    {
+     "text": "Ralla remolacha y zanahoria, corta en dados cebolla y patatas, y en juliana la col."
+    },
+    {
+     "text": "Sofríe cebolla y zanahoria, añade remolacha y concentrado y rehoga.",
+     "tip": "Un chorrito de vinagre o limón mantiene el color."
+    },
+    {
+     "text": "Añade al caldo patatas y col, luego la base de remolacha. Cuece."
+    },
+    {
+     "text": "Añade el ajo machacado, tapa y deja reposar."
+    },
+    {
+     "text": "Sirve caliente con una cucharada de nata agria."
+    }
+   ]
+  },
+  "lentil_soup": {
+   "title": "Sopa de lentejas rojas",
+   "description": "Barata, reconfortante y vegana por naturaleza.",
+   "steps": [
+    {
+     "text": "Pica la cebolla, las zanahorias y el ajo."
+    },
+    {
+     "text": "Ablanda las verduras en aceite y tuesta el concentrado."
+    },
+    {
+     "text": "Añade las lentejas lavadas, cubre con agua unos 3 cm por encima y cuece.",
+     "done": "Las lentejas se han deshecho."
+    },
+    {
+     "text": "Tritura y sazona con limón y sal.",
+     "tip": "No llenes la batidora hasta arriba con sopa caliente."
+    },
+    {
+     "text": "Sirve en cuencos con un hilo de aceite."
+    }
+   ]
+  },
+  "greek_salad": {
+   "title": "Ensalada griega",
+   "description": "Crujiente, salada, fresca. Sin cocinar.",
+   "steps": [
+    {
+     "text": "Trocea los tomates y el pepino y corta fina la cebolla.",
+     "tip": "Remoja la cebolla 5 minutos en agua fría para suavizarla."
+    },
+    {
+     "text": "Bate el aceite con limón, sal y pimienta."
+    },
+    {
+     "text": "Mezcla las verduras y aceitunas con el aliño."
+    },
+    {
+     "text": "Coloca la feta entera encima y sirve enseguida."
+    }
+   ]
+  }
+ }
+}

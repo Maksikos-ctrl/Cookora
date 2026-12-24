@@ -1,0 +1,331 @@
+{
+ "ingredients": {
+  "pasta": "Pasta",
+  "noodles": "Noodles all'uovo",
+  "mushrooms": "Champignon",
+  "cream": "Panna da cucina",
+  "parmesan": "Parmigiano",
+  "garlic": "Spicchi d'aglio",
+  "butter": "Burro",
+  "parsley": "Prezzemolo",
+  "soy_sauce": "Salsa di soia",
+  "chili": "Peperoncino",
+  "spring_onion": "Cipollotto",
+  "sesame_oil": "Olio di sesamo",
+  "honey": "Miele",
+  "cream_cheese": "Formaggio spalmabile",
+  "sugar": "Zucchero",
+  "eggs": "Uova",
+  "biscuits": "Biscotti al burro",
+  "berries": "Frutti di bosco",
+  "salmon": "Filetto di salmone",
+  "lemon": "Limone",
+  "broccoli": "Broccoli",
+  "rice": "Riso",
+  "cherry_tomatoes": "Pomodorini",
+  "olive_oil": "Olio d'oliva",
+  "basil": "Basilico fresco",
+  "chicken_breast": "Petto di pollo",
+  "carrot": "Carota",
+  "flour": "Farina 00",
+  "milk": "Latte",
+  "spinach": "Spinacini",
+  "potatoes": "Patate",
+  "bryndza": "Bryndza",
+  "bacon": "Pancetta affumicata",
+  "beetroot": "Barbabietola",
+  "cabbage": "Cavolo bianco",
+  "onion": "Cipolla",
+  "beef": "Manzo da stufato",
+  "tomato_paste": "Concentrato di pomodoro",
+  "sour_cream": "Panna acida",
+  "red_lentils": "Lenticchie rosse",
+  "cucumber": "Cetriolo",
+  "feta": "Feta",
+  "olives": "Olive",
+  "oats": "Fiocchi d'avena",
+  "banana": "Banana",
+  "yogurt": "Yogurt bianco",
+  "tofu": "Tofu"
+ },
+ "recipes": {
+  "creamy_mushroom_pasta": {
+   "title": "Pasta cremosa ai funghi",
+   "description": "Panna vellutata, funghi dorati e tanto parmigiano.",
+   "steps": [
+    {
+     "text": "Affetta i funghi, trita finemente aglio e prezzemolo."
+    },
+    {
+     "text": "Cuoci la pasta al dente in abbondante acqua salata bollente.",
+     "tip": "Tieni da parte una tazza di acqua di cottura: l'amido legherà la salsa."
+    },
+    {
+     "text": "Sciogli il burro e rosola i funghi in un solo strato. Aggiungi l'aglio nell'ultimo minuto.",
+     "done": "I funghi sono dorati e il liquido è evaporato."
+    },
+    {
+     "text": "Versa la panna, unisci il parmigiano e fai sobbollire dolcemente.",
+     "done": "La salsa vela il dorso di un cucchiaio."
+    },
+    {
+     "text": "Salta la pasta nella salsa, allungala con acqua di cottura e completa con prezzemolo."
+    }
+   ]
+  },
+  "garlic_noodles": {
+   "title": "Noodles piccanti all'aglio",
+   "description": "Lucidi, dolci e piccanti. In tavola in 20 minuti.",
+   "steps": [
+    {
+     "text": "Affetta sottili aglio, peperoncino e cipollotto.",
+     "tip": "Togli i semi del peperoncino per un piatto più delicato."
+    },
+    {
+     "text": "Lessa i noodles, scolali e tieni un po' d'acqua."
+    },
+    {
+     "text": "Scalda l'olio di sesamo a fuoco medio-basso e soffriggi aglio e peperoncino.",
+     "done": "L'aglio è dorato chiaro e profumato, non bruno."
+    },
+    {
+     "text": "Unisci salsa di soia e miele e fai ridurre a glassa."
+    },
+    {
+     "text": "Salta i noodles nella glassa e completa con cipollotto."
+    }
+   ]
+  },
+  "classic_cheesecake": {
+   "title": "Cheesecake classica",
+   "description": "Densa, vellutata e con frutti di bosco.",
+   "steps": [
+    {
+     "text": "Sbriciola i biscotti, mescola col burro fuso e pressa in uno stampo foderato."
+    },
+    {
+     "text": "Cuoci la base, poi lasciala raffreddare."
+    },
+    {
+     "text": "Lavora il formaggio con lo zucchero, unisci le uova una alla volta e la scorza di limone.",
+     "tip": "Ingredienti a temperatura ambiente e mescola piano: meno aria, niente crepe."
+    },
+    {
+     "text": "Versa sulla base e inforna.",
+     "done": "I bordi sono sodi e il centro ancora tremolante."
+    },
+    {
+     "text": "Spegni il forno, fai raffreddare con lo sportello socchiuso, poi in frigo almeno 4 ore."
+    },
+    {
+     "text": "Guarnisci con i frutti di bosco e taglia con un coltello caldo e asciutto."
+    }
+   ]
+  },
+  "honey_salmon": {
+   "title": "Salmone al miele e aglio",
+   "description": "Salmone croccante in glassa, con riso e broccoli.",
+   "steps": [
+    {
+     "text": "Sciacqua il riso, coprilo col doppio d'acqua e cuoci coperto a fuoco basso."
+    },
+    {
+     "text": "Mescola miele, salsa di soia, aglio grattugiato e succo di limone."
+    },
+    {
+     "text": "Asciuga il salmone e rosolalo dal lato della pelle.",
+     "tip": "Non muoverlo: si stacca da solo quando è croccante."
+    },
+    {
+     "text": "Gira, versa la glassa e irrora finché si addensa.",
+     "done": "Si sfalda con la forchetta, 63 °C nel punto più spesso."
+    },
+    {
+     "text": "Sbollenta i broccoli finché sono verde brillante."
+    },
+    {
+     "text": "Servi sul riso con i broccoli e la glassa rimasta."
+    }
+   ]
+  },
+  "cherry_tomato_pasta": {
+   "title": "Pasta ai pomodorini scoppiati",
+   "description": "Sei ingredienti, una padella d'estate.",
+   "steps": [
+    {
+     "text": "Cuoci la pasta in acqua salata e conserva una tazza d'acqua."
+    },
+    {
+     "text": "Scalda l'olio con l'aglio a fettine."
+    },
+    {
+     "text": "Unisci i pomodorini e cuoci finché iniziano ad ammorbidirsi.",
+     "tip": "Schiaccia leggermente i pomodorini per una salsa più ricca.",
+     "done": "Le bucce sono scoppiate e si è formato un sugo."
+    },
+    {
+     "text": "Unisci la pasta con un goccio d'acqua e salta finché è lucida."
+    },
+    {
+     "text": "Aggiungi basilico spezzettato e parmigiano."
+    }
+   ]
+  },
+  "chicken_rice_bowl": {
+   "title": "Bowl proteica di pollo e riso",
+   "description": "Perfetta da preparare in anticipo e ricca di proteine.",
+   "steps": [
+    {
+     "text": "Cuoci il riso coperto a fuoco basso, poi lascialo riposare."
+    },
+    {
+     "text": "Taglia prima le verdure, poi il pollo a cubetti su un altro tagliere.",
+     "tip": "Dopo il pollo crudo lava mani, coltello e tagliere."
+    },
+    {
+     "text": "Scalda l'olio e rosola il pollo fino a cottura completa.",
+     "done": "74 °C al cuore, verificati col termometro."
+    },
+    {
+     "text": "Unisci verdure, aglio e salsa di soia e salta lasciando croccante."
+    },
+    {
+     "text": "Sgrana il riso con la forchetta e componi le bowl."
+    }
+   ]
+  },
+  "fluffy_pancakes": {
+   "title": "Pancake soffici ai frutti di bosco",
+   "description": "Una pila da weekend con miele e frutti di bosco.",
+   "steps": [
+    {
+     "text": "Mescola farina, zucchero e un pizzico di sale."
+    },
+    {
+     "text": "Separa le uova. Unisci tuorli, latte e metà del burro fuso, poi gli albumi montati.",
+     "tip": "Sono gli albumi a gonfiare: incorporali con delicatezza."
+    },
+    {
+     "text": "Lascia riposare la pastella."
+    },
+    {
+     "text": "Imburra la padella, cuoci piccoli mestoli per 2 minuti, gira e ancora 1 minuto.",
+     "done": "Compaiono bolle e i bordi sono opachi."
+    },
+    {
+     "text": "Impila, cospargi di frutti di bosco e irrora di miele."
+    }
+   ]
+  },
+  "spinach_omelette": {
+   "title": "Omelette spinaci e feta",
+   "description": "Una colazione proteica in meno di 15 minuti.",
+   "steps": [
+    {
+     "text": "Sbatti le uova con un pizzico di sale e pepe."
+    },
+    {
+     "text": "Sciogli il burro, fai appassire gli spinaci con i pomodorini a metà e metti da parte."
+    },
+    {
+     "text": "Versa le uova e porta delicatamente i bordi verso il centro.",
+     "done": "Rappresa, senza uovo liquido."
+    },
+    {
+     "text": "Farcisci con le verdure e la feta sbriciolata, piega e servi."
+    }
+   ]
+  },
+  "bryndza_halusky": {
+   "title": "Halušky con bryndza",
+   "description": "Il piatto nazionale slovacco: gnocchetti di patate, formaggio di pecora e pancetta.",
+   "steps": [
+    {
+     "text": "Sbuccia e grattugia finemente le patate."
+    },
+    {
+     "text": "Mescola con farina, uovo e sale fino a un impasto appiccicoso.",
+     "tip": "Se l'impasto cola dal cucchiaio, aggiungi un po' di farina."
+    },
+    {
+     "text": "Taglia la pancetta a cubetti e falla croccante. Tieni il grasso."
+    },
+    {
+     "text": "Passa l'impasto con uno spätzle-hobel in acqua salata bollente.",
+     "done": "Gli gnocchetti salgono a galla."
+    },
+    {
+     "text": "Scola, unisci la bryndza e completa con pancetta, un po' di grasso e cipollotto."
+    }
+   ]
+  },
+  "borscht": {
+   "title": "Boršč ucraino",
+   "description": "Zuppa rubino, ancora più buona domani.",
+   "steps": [
+    {
+     "text": "Copri il manzo con abbondante acqua fredda, porta a bollore, schiuma e fai sobbollire.",
+     "done": "La carne è tenera alla forchetta."
+    },
+    {
+     "text": "Grattugia barbabietola e carota, taglia a cubetti cipolla e patate, affetta il cavolo."
+    },
+    {
+     "text": "Rosola cipolla e carota, unisci barbabietola e concentrato e stufa.",
+     "tip": "Un goccio di aceto o limone mantiene il colore."
+    },
+    {
+     "text": "Unisci al brodo patate e cavolo, poi la base di barbabietola. Fai sobbollire."
+    },
+    {
+     "text": "Unisci l'aglio schiacciato, copri e lascia riposare."
+    },
+    {
+     "text": "Servi caldo con un cucchiaio di panna acida."
+    }
+   ]
+  },
+  "lentil_soup": {
+   "title": "Zuppa di lenticchie rosse",
+   "description": "Economica, calda e naturalmente vegana.",
+   "steps": [
+    {
+     "text": "Trita cipolla, carote e aglio."
+    },
+    {
+     "text": "Ammorbidisci le verdure nell'olio, poi tosta il concentrato."
+    },
+    {
+     "text": "Unisci le lenticchie sciacquate, copri con acqua 3 cm sopra e cuoci.",
+     "done": "Le lenticchie sono sfatte."
+    },
+    {
+     "text": "Frulla e condisci con limone e sale.",
+     "tip": "Non riempire il frullatore fino all'orlo di zuppa calda."
+    },
+    {
+     "text": "Versa nelle ciotole e finisci con un filo d'olio."
+    }
+   ]
+  },
+  "greek_salad": {
+   "title": "Insalata greca",
+   "description": "Croccante, sapida, fresca. Senza cottura.",
+   "steps": [
+    {
+     "text": "Taglia pomodorini e cetriolo a pezzi, affetta sottile la cipolla.",
+     "tip": "Immergi la cipolla 5 minuti in acqua fredda per addolcirla."
+    },
+    {
+     "text": "Emulsiona olio, succo di limone, sale e pepe."
+    },
+    {
+     "text": "Condisci verdure e olive."
+    },
+    {
+     "text": "Adagia la feta intera e servi subito."
+    }
+   ]
+  }
+ }
+}

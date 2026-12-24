@@ -1,0 +1,331 @@
+{
+ "ingredients": {
+  "pasta": "Makaron",
+  "noodles": "Makaron jajeczny",
+  "mushrooms": "Pieczarki",
+  "cream": "Śmietanka",
+  "parmesan": "Parmezan",
+  "garlic": "Ząbki czosnku",
+  "butter": "Masło",
+  "parsley": "Natka pietruszki",
+  "soy_sauce": "Sos sojowy",
+  "chili": "Papryczka chili",
+  "spring_onion": "Szczypiorek",
+  "sesame_oil": "Olej sezamowy",
+  "honey": "Miód",
+  "cream_cheese": "Serek kremowy",
+  "sugar": "Cukier",
+  "eggs": "Jajka",
+  "biscuits": "Herbatniki",
+  "berries": "Owoce leśne",
+  "salmon": "Filet z łososia",
+  "lemon": "Cytryna",
+  "broccoli": "Brokuł",
+  "rice": "Ryż",
+  "cherry_tomatoes": "Pomidorki koktajlowe",
+  "olive_oil": "Oliwa z oliwek",
+  "basil": "Świeża bazylia",
+  "chicken_breast": "Pierś z kurczaka",
+  "carrot": "Marchew",
+  "flour": "Mąka pszenna",
+  "milk": "Mleko",
+  "spinach": "Młody szpinak",
+  "potatoes": "Ziemniaki",
+  "bryndza": "Bryndza",
+  "bacon": "Wędzony boczek",
+  "beetroot": "Burak",
+  "cabbage": "Biała kapusta",
+  "onion": "Cebula",
+  "beef": "Wołowina na gulasz",
+  "tomato_paste": "Koncentrat pomidorowy",
+  "sour_cream": "Kwaśna śmietana",
+  "red_lentils": "Czerwona soczewica",
+  "cucumber": "Ogórek",
+  "feta": "Feta",
+  "olives": "Oliwki",
+  "oats": "Płatki owsiane",
+  "banana": "Banan",
+  "yogurt": "Jogurt naturalny",
+  "tofu": "Tofu"
+ },
+ "recipes": {
+  "creamy_mushroom_pasta": {
+   "title": "Kremowy makaron z pieczarkami",
+   "description": "Aksamitna śmietanka, złociste pieczarki i dużo parmezanu.",
+   "steps": [
+    {
+     "text": "Pokrój pieczarki w plastry, drobno posiekaj czosnek i natkę."
+    },
+    {
+     "text": "Ugotuj makaron al dente w dobrze osolonym wrzątku.",
+     "tip": "Zachowaj szklankę wody z makaronu, skrobia zwiąże sos."
+    },
+    {
+     "text": "Rozpuść masło i smaż pieczarki w jednej warstwie. W ostatniej minucie dodaj czosnek.",
+     "done": "Pieczarki są złociste, a płyn odparował."
+    },
+    {
+     "text": "Wlej śmietankę, wmieszaj parmezan i gotuj na małym ogniu.",
+     "done": "Sos oblepia łyżkę."
+    },
+    {
+     "text": "Wymieszaj makaron z sosem, rozrzedź wodą z gotowania i posyp natką."
+    }
+   ]
+  },
+  "garlic_noodles": {
+   "title": "Pikantny makaron z czosnkiem",
+   "description": "Błyszczący, słodki i ostry. Na stole w 20 minut.",
+   "steps": [
+    {
+     "text": "Cienko pokrój czosnek, chili i szczypiorek.",
+     "tip": "Usuń pestki chili, by danie było łagodniejsze."
+    },
+    {
+     "text": "Ugotuj makaron, odcedź i zachowaj trochę wody."
+    },
+    {
+     "text": "Na małym ogniu rozgrzej olej sezamowy i lekko podsmaż czosnek z chili.",
+     "done": "Czosnek jest jasnozłoty i pachnący, nie brązowy."
+    },
+    {
+     "text": "Dodaj sos sojowy i miód i zredukuj do glazury."
+    },
+    {
+     "text": "Wymieszaj makaron z glazurą i posyp szczypiorkiem."
+    }
+   ]
+  },
+  "classic_cheesecake": {
+   "title": "Klasyczny sernik",
+   "description": "Gęsty, aksamitny, z owocami leśnymi.",
+   "steps": [
+    {
+     "text": "Pokrusz herbatniki, wymieszaj z roztopionym masłem i wciśnij do wyłożonej formy."
+    },
+    {
+     "text": "Podpiecz spód i ostudź."
+    },
+    {
+     "text": "Utrzyj serek z cukrem, dodawaj po jednym jajku, na koniec skórkę cytryny.",
+     "tip": "Użyj składników w temperaturze pokojowej i mieszaj powoli: mniej powietrza, mniej pęknięć."
+    },
+    {
+     "text": "Wylej na spód i piecz.",
+     "done": "Brzegi są ścięte, a środek lekko drży."
+    },
+    {
+     "text": "Wyłącz piekarnik i studź sernik przy uchylonych drzwiczkach, potem chłodź min. 4 godziny w lodówce."
+    },
+    {
+     "text": "Udekoruj owocami i krój gorącym, suchym nożem."
+    }
+   ]
+  },
+  "honey_salmon": {
+   "title": "Łosoś w miodzie i czosnku",
+   "description": "Chrupiący łosoś w lepkiej glazurze z ryżem i brokułem.",
+   "steps": [
+    {
+     "text": "Opłucz ryż, zalej podwójną ilością wody i gotuj pod przykryciem na małym ogniu."
+    },
+    {
+     "text": "Wymieszaj miód, sos sojowy, starty czosnek i sok z cytryny."
+    },
+    {
+     "text": "Osusz łososia i smaż skórą do dołu.",
+     "tip": "Nie ruszaj fileta, sam odejdzie, gdy będzie chrupiący."
+    },
+    {
+     "text": "Odwróć, wlej glazurę i polewaj, aż zgęstnieje.",
+     "done": "Łatwo rozdziela się widelcem, 63 °C w najgrubszym miejscu."
+    },
+    {
+     "text": "Zblanszuj brokuł, aż będzie intensywnie zielony."
+    },
+    {
+     "text": "Podawaj na ryżu z brokułem, polane resztą glazury."
+    }
+   ]
+  },
+  "cherry_tomato_pasta": {
+   "title": "Makaron z pomidorkami koktajlowymi",
+   "description": "Sześć składników i patelnia pełna lata.",
+   "steps": [
+    {
+     "text": "Ugotuj makaron w osolonej wodzie i zachowaj szklankę wody."
+    },
+    {
+     "text": "Podgrzej oliwę z plasterkami czosnku."
+    },
+    {
+     "text": "Dodaj pomidorki i smaż, aż zaczną mięknąć.",
+     "tip": "Lekko rozgnieć pomidorki łyżką, sos będzie bogatszy.",
+     "done": "Skórki popękały, a na patelni jest sos."
+    },
+    {
+     "text": "Dodaj makaron z odrobiną wody i mieszaj, aż sos się zwiąże."
+    },
+    {
+     "text": "Dodaj porwaną bazylię i posyp parmezanem."
+    }
+   ]
+  },
+  "chicken_rice_bowl": {
+   "title": "Białkowa miska z kurczakiem i ryżem",
+   "description": "Idealna na zapas i pełna białka.",
+   "steps": [
+    {
+     "text": "Gotuj ryż pod przykryciem na małym ogniu, potem odstaw."
+    },
+    {
+     "text": "Najpierw pokrój warzywa, potem kurczaka w kostkę na osobnej desce.",
+     "tip": "Po surowym kurczaku umyj ręce, nóż i deskę."
+    },
+    {
+     "text": "Rozgrzej olej i smaż kurczaka, aż się zrumieni i będzie gotowy.",
+     "done": "74 °C w środku, sprawdź termometrem."
+    },
+    {
+     "text": "Dodaj warzywa, czosnek i sos sojowy, smaż, aż będą lekko chrupiące."
+    },
+    {
+     "text": "Spulchnij ryż widelcem i ułóż miski."
+    }
+   ]
+  },
+  "fluffy_pancakes": {
+   "title": "Puszyste pancakes z owocami",
+   "description": "Na leniwy weekend, z miodem i owocami.",
+   "steps": [
+    {
+     "text": "Wymieszaj mąkę, cukier i szczyptę soli."
+    },
+    {
+     "text": "Oddziel jajka. Do mąki wmieszaj żółtka, mleko i połowę roztopionego masła, potem ubite białka.",
+     "tip": "Puszystość dają białka, mieszaj delikatnie."
+    },
+    {
+     "text": "Odstaw ciasto."
+    },
+    {
+     "text": "Posmaruj patelnię masłem, smaż małe placki ok. 2 minuty, odwróć i smaż jeszcze minutę.",
+     "done": "Na wierzchu są bąbelki, a brzegi są matowe."
+    },
+    {
+     "text": "Ułóż w stos, posyp owocami i polej miodem."
+    }
+   ]
+  },
+  "spinach_omelette": {
+   "title": "Omlet ze szpinakiem i fetą",
+   "description": "Białkowe śniadanie w niecałe 15 minut.",
+   "steps": [
+    {
+     "text": "Roztrzep jajka ze szczyptą soli i pieprzu."
+    },
+    {
+     "text": "Rozpuść masło, podduś szpinak z połówkami pomidorków i odłóż."
+    },
+    {
+     "text": "Wlej jajka i delikatnie zgarniaj brzegi do środka.",
+     "done": "Ścięty, bez płynnego jajka."
+    },
+    {
+     "text": "Nałóż warzywa i pokruszoną fetę, złóż i podawaj."
+    }
+   ]
+  },
+  "bryndza_halusky": {
+   "title": "Haluszki z bryndzą",
+   "description": "Narodowe danie Słowacji: kluski ziemniaczane, bryndza i chrupiący boczek.",
+   "steps": [
+    {
+     "text": "Obierz i drobno zetrzyj ziemniaki."
+    },
+    {
+     "text": "Wymieszaj ziemniaki z mąką, jajkiem i solą na lepkie ciasto.",
+     "tip": "Jeśli ciasto spływa z łyżki, dodaj trochę mąki."
+    },
+    {
+     "text": "Pokrój boczek w kostkę i wytop na chrupko. Zachowaj tłuszcz."
+    },
+    {
+     "text": "Przetrzyj ciasto przez sito do haluszek do osolonego wrzątku.",
+     "done": "Kluski wypływają na powierzchnię."
+    },
+    {
+     "text": "Odcedź, wmieszaj bryndzę, dodaj boczek, trochę tłuszczu i szczypiorek."
+    }
+   ]
+  },
+  "borscht": {
+   "title": "Barszcz ukraiński",
+   "description": "Rubinowa zupa, która jutro smakuje jeszcze lepiej.",
+   "steps": [
+    {
+     "text": "Zalej wołowinę dużą ilością zimnej wody, zagotuj, zbierz szumowiny i gotuj na małym ogniu.",
+     "done": "Mięso jest miękkie pod widelcem."
+    },
+    {
+     "text": "Zetrzyj buraki i marchew, pokrój cebulę i ziemniaki w kostkę, poszatkuj kapustę."
+    },
+    {
+     "text": "Podsmaż cebulę z marchwią, dodaj buraki i koncentrat, uduś.",
+     "tip": "Odrobina octu lub cytryny zachowa kolor."
+    },
+    {
+     "text": "Dodaj do bulionu ziemniaki i kapustę, potem buraki. Gotuj."
+    },
+    {
+     "text": "Dodaj przeciśnięty czosnek, przykryj i odstaw."
+    },
+    {
+     "text": "Podawaj gorący z łyżką śmietany."
+    }
+   ]
+  },
+  "lentil_soup": {
+   "title": "Zupa z czerwonej soczewicy",
+   "description": "Tania, rozgrzewająca i naturalnie wegańska.",
+   "steps": [
+    {
+     "text": "Posiekaj cebulę, marchew i czosnek."
+    },
+    {
+     "text": "Zeszklij warzywa na oliwie, potem podsmaż koncentrat."
+    },
+    {
+     "text": "Dodaj opłukaną soczewicę, zalej wodą około 3 cm ponad nią i gotuj.",
+     "done": "Soczewica całkiem się rozpadła."
+    },
+    {
+     "text": "Zblenduj i dopraw sokiem z cytryny i solą.",
+     "tip": "Nie napełniaj blendera gorącą zupą po brzegi."
+    },
+    {
+     "text": "Nalej do misek i skrop oliwą."
+    }
+   ]
+  },
+  "greek_salad": {
+   "title": "Sałatka grecka",
+   "description": "Chrupiąca, słona, świeża. Bez gotowania.",
+   "steps": [
+    {
+     "text": "Pokrój pomidorki i ogórek w kawałki, cebulę cienko.",
+     "tip": "Namocz cebulę 5 minut w zimnej wodzie, będzie łagodniejsza."
+    },
+    {
+     "text": "Wymieszaj oliwę z sokiem z cytryny, solą i pieprzem."
+    },
+    {
+     "text": "Wymieszaj warzywa i oliwki z dressingiem."
+    },
+    {
+     "text": "Połóż na wierzchu fetę w całości i od razu podawaj."
+    }
+   ]
+  }
+ }
+}

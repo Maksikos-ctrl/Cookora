@@ -1,0 +1,1934 @@
+{
+ "ingredients": [
+  {
+   "id": "pasta",
+   "emoji": "🍝",
+   "category": "GRAINS",
+   "kcal": 356.0,
+   "protein": 12.5,
+   "fat": 1.5,
+   "carbs": 72.0,
+   "packPriceEur": 1.29,
+   "packGrams": 500.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "GLUTEN"
+   ],
+   "substitutes": [
+    "noodles",
+    "rice"
+   ]
+  },
+  {
+   "id": "noodles",
+   "emoji": "🍜",
+   "category": "GRAINS",
+   "kcal": 365.0,
+   "protein": 13.0,
+   "fat": 3.5,
+   "carbs": 69.0,
+   "packPriceEur": 1.59,
+   "packGrams": 250.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "GLUTEN",
+    "EGGS"
+   ],
+   "substitutes": [
+    "pasta",
+    "rice"
+   ]
+  },
+  {
+   "id": "mushrooms",
+   "emoji": "🍄",
+   "category": "VEGETABLES",
+   "kcal": 22.0,
+   "protein": 3.1,
+   "fat": 0.3,
+   "carbs": 3.3,
+   "packPriceEur": 1.89,
+   "packGrams": 400.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "broccoli",
+    "tofu"
+   ]
+  },
+  {
+   "id": "cream",
+   "emoji": "🥛",
+   "category": "DAIRY",
+   "kcal": 195.0,
+   "protein": 2.7,
+   "fat": 19.0,
+   "carbs": 4.0,
+   "packPriceEur": 1.19,
+   "packGrams": 200.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "MILK"
+   ],
+   "substitutes": [
+    "yogurt",
+    "milk"
+   ]
+  },
+  {
+   "id": "parmesan",
+   "emoji": "🧀",
+   "category": "DAIRY",
+   "kcal": 402.0,
+   "protein": 36.0,
+   "fat": 29.0,
+   "carbs": 3.2,
+   "packPriceEur": 3.49,
+   "packGrams": 150.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "MILK"
+   ],
+   "substitutes": [
+    "feta"
+   ]
+  },
+  {
+   "id": "garlic",
+   "emoji": "🧄",
+   "category": "VEGETABLES",
+   "kcal": 149.0,
+   "protein": 6.4,
+   "fat": 0.5,
+   "carbs": 33.0,
+   "packPriceEur": 0.69,
+   "packGrams": 100.0,
+   "gramsPerPiece": 4.0,
+   "allergens": [],
+   "substitutes": [
+    "spring_onion"
+   ]
+  },
+  {
+   "id": "butter",
+   "emoji": "🧈",
+   "category": "DAIRY",
+   "kcal": 717.0,
+   "protein": 0.9,
+   "fat": 81.0,
+   "carbs": 0.1,
+   "packPriceEur": 2.79,
+   "packGrams": 250.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "MILK"
+   ],
+   "substitutes": [
+    "olive_oil"
+   ]
+  },
+  {
+   "id": "parsley",
+   "emoji": "🌿",
+   "category": "HERBS",
+   "kcal": 36.0,
+   "protein": 3.0,
+   "fat": 0.8,
+   "carbs": 6.3,
+   "packPriceEur": 0.89,
+   "packGrams": 30.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "basil",
+    "spring_onion"
+   ]
+  },
+  {
+   "id": "soy_sauce",
+   "emoji": "🍶",
+   "category": "PANTRY",
+   "kcal": 60.0,
+   "protein": 8.0,
+   "fat": 0.1,
+   "carbs": 5.6,
+   "packPriceEur": 1.99,
+   "packGrams": 150.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "SOY",
+    "GLUTEN"
+   ],
+   "substitutes": []
+  },
+  {
+   "id": "chili",
+   "emoji": "🌶️",
+   "category": "VEGETABLES",
+   "kcal": 40.0,
+   "protein": 1.9,
+   "fat": 0.4,
+   "carbs": 8.8,
+   "packPriceEur": 0.79,
+   "packGrams": 50.0,
+   "gramsPerPiece": 10.0,
+   "allergens": [],
+   "substitutes": []
+  },
+  {
+   "id": "spring_onion",
+   "emoji": "🌱",
+   "category": "VEGETABLES",
+   "kcal": 32.0,
+   "protein": 1.8,
+   "fat": 0.2,
+   "carbs": 7.3,
+   "packPriceEur": 0.79,
+   "packGrams": 100.0,
+   "gramsPerPiece": 15.0,
+   "allergens": [],
+   "substitutes": [
+    "onion",
+    "parsley"
+   ]
+  },
+  {
+   "id": "sesame_oil",
+   "emoji": "🫗",
+   "category": "PANTRY",
+   "kcal": 884.0,
+   "protein": 0.0,
+   "fat": 100.0,
+   "carbs": 0.0,
+   "packPriceEur": 3.49,
+   "packGrams": 250.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "SESAME"
+   ],
+   "substitutes": [
+    "olive_oil"
+   ]
+  },
+  {
+   "id": "honey",
+   "emoji": "🍯",
+   "category": "PANTRY",
+   "kcal": 304.0,
+   "protein": 0.3,
+   "fat": 0.0,
+   "carbs": 82.0,
+   "packPriceEur": 4.49,
+   "packGrams": 500.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "sugar"
+   ]
+  },
+  {
+   "id": "cream_cheese",
+   "emoji": "🧀",
+   "category": "DAIRY",
+   "kcal": 253.0,
+   "protein": 5.5,
+   "fat": 24.0,
+   "carbs": 4.0,
+   "packPriceEur": 1.99,
+   "packGrams": 200.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "MILK"
+   ],
+   "substitutes": [
+    "yogurt"
+   ]
+  },
+  {
+   "id": "sugar",
+   "emoji": "🍚",
+   "category": "PANTRY",
+   "kcal": 400.0,
+   "protein": 0.0,
+   "fat": 0.0,
+   "carbs": 100.0,
+   "packPriceEur": 1.19,
+   "packGrams": 1000.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "honey"
+   ]
+  },
+  {
+   "id": "eggs",
+   "emoji": "🥚",
+   "category": "DAIRY",
+   "kcal": 143.0,
+   "protein": 12.6,
+   "fat": 9.5,
+   "carbs": 0.7,
+   "packPriceEur": 2.69,
+   "packGrams": 550.0,
+   "gramsPerPiece": 55.0,
+   "allergens": [
+    "EGGS"
+   ],
+   "substitutes": [
+    "banana"
+   ]
+  },
+  {
+   "id": "biscuits",
+   "emoji": "🍪",
+   "category": "PANTRY",
+   "kcal": 460.0,
+   "protein": 7.0,
+   "fat": 15.0,
+   "carbs": 74.0,
+   "packPriceEur": 1.49,
+   "packGrams": 200.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "GLUTEN",
+    "MILK"
+   ],
+   "substitutes": [
+    "oats"
+   ]
+  },
+  {
+   "id": "berries",
+   "emoji": "🫐",
+   "category": "FRUIT",
+   "kcal": 45.0,
+   "protein": 0.9,
+   "fat": 0.4,
+   "carbs": 9.0,
+   "packPriceEur": 2.99,
+   "packGrams": 300.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "banana"
+   ]
+  },
+  {
+   "id": "salmon",
+   "emoji": "🐟",
+   "category": "MEAT_FISH",
+   "kcal": 208.0,
+   "protein": 20.0,
+   "fat": 13.0,
+   "carbs": 0.0,
+   "packPriceEur": 7.99,
+   "packGrams": 300.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "FISH"
+   ],
+   "substitutes": [
+    "chicken_breast",
+    "tofu"
+   ]
+  },
+  {
+   "id": "lemon",
+   "emoji": "🍋",
+   "category": "FRUIT",
+   "kcal": 29.0,
+   "protein": 1.1,
+   "fat": 0.3,
+   "carbs": 9.3,
+   "packPriceEur": 0.45,
+   "packGrams": 100.0,
+   "gramsPerPiece": 100.0,
+   "allergens": [],
+   "substitutes": []
+  },
+  {
+   "id": "broccoli",
+   "emoji": "🥦",
+   "category": "VEGETABLES",
+   "kcal": 34.0,
+   "protein": 2.8,
+   "fat": 0.4,
+   "carbs": 6.6,
+   "packPriceEur": 1.79,
+   "packGrams": 500.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "spinach"
+   ]
+  },
+  {
+   "id": "rice",
+   "emoji": "🍚",
+   "category": "GRAINS",
+   "kcal": 360.0,
+   "protein": 7.0,
+   "fat": 0.6,
+   "carbs": 79.0,
+   "packPriceEur": 2.19,
+   "packGrams": 1000.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "pasta",
+    "potatoes"
+   ]
+  },
+  {
+   "id": "cherry_tomatoes",
+   "emoji": "🍅",
+   "category": "VEGETABLES",
+   "kcal": 18.0,
+   "protein": 0.9,
+   "fat": 0.2,
+   "carbs": 3.9,
+   "packPriceEur": 1.99,
+   "packGrams": 250.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "tomato_paste"
+   ]
+  },
+  {
+   "id": "olive_oil",
+   "emoji": "🫒",
+   "category": "PANTRY",
+   "kcal": 884.0,
+   "protein": 0.0,
+   "fat": 100.0,
+   "carbs": 0.0,
+   "packPriceEur": 8.99,
+   "packGrams": 500.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "butter"
+   ]
+  },
+  {
+   "id": "basil",
+   "emoji": "🌿",
+   "category": "HERBS",
+   "kcal": 23.0,
+   "protein": 3.2,
+   "fat": 0.6,
+   "carbs": 2.7,
+   "packPriceEur": 1.29,
+   "packGrams": 30.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "parsley"
+   ]
+  },
+  {
+   "id": "chicken_breast",
+   "emoji": "🍗",
+   "category": "MEAT_FISH",
+   "kcal": 110.0,
+   "protein": 23.0,
+   "fat": 1.7,
+   "carbs": 0.0,
+   "packPriceEur": 4.99,
+   "packGrams": 500.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "tofu",
+    "salmon"
+   ]
+  },
+  {
+   "id": "carrot",
+   "emoji": "🥕",
+   "category": "VEGETABLES",
+   "kcal": 41.0,
+   "protein": 0.9,
+   "fat": 0.2,
+   "carbs": 9.6,
+   "packPriceEur": 0.99,
+   "packGrams": 1000.0,
+   "gramsPerPiece": 70.0,
+   "allergens": [],
+   "substitutes": [
+    "beetroot"
+   ]
+  },
+  {
+   "id": "flour",
+   "emoji": "🌾",
+   "category": "PANTRY",
+   "kcal": 347.0,
+   "protein": 10.0,
+   "fat": 1.2,
+   "carbs": 72.0,
+   "packPriceEur": 0.79,
+   "packGrams": 1000.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "GLUTEN"
+   ],
+   "substitutes": [
+    "oats"
+   ]
+  },
+  {
+   "id": "milk",
+   "emoji": "🥛",
+   "category": "DAIRY",
+   "kcal": 47.0,
+   "protein": 3.4,
+   "fat": 1.5,
+   "carbs": 4.8,
+   "packPriceEur": 1.05,
+   "packGrams": 1000.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "MILK"
+   ],
+   "substitutes": [
+    "yogurt"
+   ]
+  },
+  {
+   "id": "spinach",
+   "emoji": "🥬",
+   "category": "VEGETABLES",
+   "kcal": 23.0,
+   "protein": 2.9,
+   "fat": 0.4,
+   "carbs": 3.6,
+   "packPriceEur": 1.89,
+   "packGrams": 200.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "broccoli"
+   ]
+  },
+  {
+   "id": "potatoes",
+   "emoji": "🥔",
+   "category": "VEGETABLES",
+   "kcal": 77.0,
+   "protein": 2.0,
+   "fat": 0.1,
+   "carbs": 17.0,
+   "packPriceEur": 1.99,
+   "packGrams": 2000.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "rice"
+   ]
+  },
+  {
+   "id": "bryndza",
+   "emoji": "🧀",
+   "category": "DAIRY",
+   "kcal": 283.0,
+   "protein": 17.0,
+   "fat": 23.0,
+   "carbs": 1.5,
+   "packPriceEur": 2.89,
+   "packGrams": 125.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "MILK"
+   ],
+   "substitutes": [
+    "feta",
+    "cream_cheese"
+   ]
+  },
+  {
+   "id": "bacon",
+   "emoji": "🥓",
+   "category": "MEAT_FISH",
+   "kcal": 393.0,
+   "protein": 14.0,
+   "fat": 37.0,
+   "carbs": 0.7,
+   "packPriceEur": 2.49,
+   "packGrams": 150.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "mushrooms"
+   ]
+  },
+  {
+   "id": "beetroot",
+   "emoji": "🟣",
+   "category": "VEGETABLES",
+   "kcal": 43.0,
+   "protein": 1.6,
+   "fat": 0.2,
+   "carbs": 9.6,
+   "packPriceEur": 1.19,
+   "packGrams": 500.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "carrot"
+   ]
+  },
+  {
+   "id": "cabbage",
+   "emoji": "🥬",
+   "category": "VEGETABLES",
+   "kcal": 25.0,
+   "protein": 1.3,
+   "fat": 0.1,
+   "carbs": 5.8,
+   "packPriceEur": 1.29,
+   "packGrams": 1000.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "spinach"
+   ]
+  },
+  {
+   "id": "onion",
+   "emoji": "🧅",
+   "category": "VEGETABLES",
+   "kcal": 40.0,
+   "protein": 1.1,
+   "fat": 0.1,
+   "carbs": 9.3,
+   "packPriceEur": 1.19,
+   "packGrams": 1000.0,
+   "gramsPerPiece": 100.0,
+   "allergens": [],
+   "substitutes": [
+    "spring_onion"
+   ]
+  },
+  {
+   "id": "beef",
+   "emoji": "🥩",
+   "category": "MEAT_FISH",
+   "kcal": 180.0,
+   "protein": 21.0,
+   "fat": 10.0,
+   "carbs": 0.0,
+   "packPriceEur": 6.99,
+   "packGrams": 500.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "chicken_breast",
+    "mushrooms"
+   ]
+  },
+  {
+   "id": "tomato_paste",
+   "emoji": "🥫",
+   "category": "PANTRY",
+   "kcal": 82.0,
+   "protein": 4.3,
+   "fat": 0.5,
+   "carbs": 15.0,
+   "packPriceEur": 0.99,
+   "packGrams": 140.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "cherry_tomatoes"
+   ]
+  },
+  {
+   "id": "sour_cream",
+   "emoji": "🥣",
+   "category": "DAIRY",
+   "kcal": 150.0,
+   "protein": 3.0,
+   "fat": 14.0,
+   "carbs": 4.0,
+   "packPriceEur": 0.99,
+   "packGrams": 200.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "MILK"
+   ],
+   "substitutes": [
+    "yogurt"
+   ]
+  },
+  {
+   "id": "red_lentils",
+   "emoji": "🫘",
+   "category": "GRAINS",
+   "kcal": 352.0,
+   "protein": 24.0,
+   "fat": 2.2,
+   "carbs": 56.0,
+   "packPriceEur": 1.99,
+   "packGrams": 500.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": []
+  },
+  {
+   "id": "cucumber",
+   "emoji": "🥒",
+   "category": "VEGETABLES",
+   "kcal": 15.0,
+   "protein": 0.7,
+   "fat": 0.1,
+   "carbs": 3.6,
+   "packPriceEur": 0.79,
+   "packGrams": 350.0,
+   "gramsPerPiece": 350.0,
+   "allergens": [],
+   "substitutes": []
+  },
+  {
+   "id": "feta",
+   "emoji": "🧀",
+   "category": "DAIRY",
+   "kcal": 264.0,
+   "protein": 14.0,
+   "fat": 21.0,
+   "carbs": 4.1,
+   "packPriceEur": 2.49,
+   "packGrams": 200.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "MILK"
+   ],
+   "substitutes": [
+    "bryndza",
+    "tofu"
+   ]
+  },
+  {
+   "id": "olives",
+   "emoji": "🫒",
+   "category": "PANTRY",
+   "kcal": 145.0,
+   "protein": 1.0,
+   "fat": 15.0,
+   "carbs": 3.8,
+   "packPriceEur": 1.99,
+   "packGrams": 150.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": []
+  },
+  {
+   "id": "oats",
+   "emoji": "🥣",
+   "category": "GRAINS",
+   "kcal": 372.0,
+   "protein": 13.5,
+   "fat": 7.0,
+   "carbs": 59.0,
+   "packPriceEur": 1.09,
+   "packGrams": 500.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "GLUTEN"
+   ],
+   "substitutes": []
+  },
+  {
+   "id": "banana",
+   "emoji": "🍌",
+   "category": "FRUIT",
+   "kcal": 89.0,
+   "protein": 1.1,
+   "fat": 0.3,
+   "carbs": 23.0,
+   "packPriceEur": 0.25,
+   "packGrams": 120.0,
+   "gramsPerPiece": 120.0,
+   "allergens": [],
+   "substitutes": [
+    "berries"
+   ]
+  },
+  {
+   "id": "yogurt",
+   "emoji": "🥣",
+   "category": "DAIRY",
+   "kcal": 61.0,
+   "protein": 3.5,
+   "fat": 3.3,
+   "carbs": 4.7,
+   "packPriceEur": 0.99,
+   "packGrams": 400.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "MILK"
+   ],
+   "substitutes": [
+    "sour_cream"
+   ]
+  },
+  {
+   "id": "tofu",
+   "emoji": "⬜",
+   "category": "MEAT_FISH",
+   "kcal": 120.0,
+   "protein": 13.0,
+   "fat": 7.0,
+   "carbs": 2.0,
+   "packPriceEur": 2.29,
+   "packGrams": 200.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "SOY"
+   ],
+   "substitutes": [
+    "chicken_breast"
+   ]
+  }
+ ],
+ "recipes": [
+  {
+   "id": "creamy_mushroom_pasta",
+   "cuisine": "ITALIAN",
+   "categories": [
+    "DINNER",
+    "LUNCH"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "servings": 2,
+   "equipment": [
+    "POT",
+    "PAN"
+   ],
+   "model": "pasta",
+   "ingredients": [
+    {
+     "id": "pasta",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "mushrooms",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cream",
+     "amount": 200.0,
+     "unit": "ML"
+    },
+    {
+     "id": "parmesan",
+     "amount": 50.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "garlic",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "butter",
+     "amount": 20.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "parsley",
+     "amount": 10.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "mushrooms",
+      "garlic",
+      "parsley"
+     ]
+    },
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 600,
+     "ingredients": [
+      "pasta"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 180,
+     "timerSeconds": 420,
+     "ingredients": [
+      "butter",
+      "mushrooms",
+      "garlic"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 90,
+     "timerSeconds": 180,
+     "ingredients": [
+      "cream",
+      "parmesan"
+     ]
+    },
+    {
+     "action": "MIX",
+     "timerSeconds": 60,
+     "ingredients": [
+      "pasta",
+      "parsley"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "garlic_noodles",
+   "cuisine": "ASIAN",
+   "categories": [
+    "DINNER",
+    "QUICK",
+    "BUDGET"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 8,
+   "cookMinutes": 12,
+   "servings": 2,
+   "equipment": [
+    "POT",
+    "PAN"
+   ],
+   "model": "noodles",
+   "ingredients": [
+    {
+     "id": "noodles",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "garlic",
+     "amount": 5.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "soy_sauce",
+     "amount": 3.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "chili",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "honey",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "sesame_oil",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "spring_onion",
+     "amount": 2.0,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "garlic",
+      "chili",
+      "spring_onion"
+     ]
+    },
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 240,
+     "ingredients": [
+      "noodles"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 140,
+     "timerSeconds": 90,
+     "ingredients": [
+      "sesame_oil",
+      "garlic",
+      "chili"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 120,
+     "timerSeconds": 60,
+     "ingredients": [
+      "soy_sauce",
+      "honey"
+     ]
+    },
+    {
+     "action": "MIX",
+     "timerSeconds": 60,
+     "ingredients": [
+      "noodles",
+      "spring_onion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "classic_cheesecake",
+   "cuisine": "AMERICAN",
+   "categories": [
+    "DESSERT"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 25,
+   "cookMinutes": 50,
+   "servings": 8,
+   "equipment": [
+    "OVEN",
+    "BLENDER"
+   ],
+   "model": "cheesecake",
+   "ingredients": [
+    {
+     "id": "biscuits",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "butter",
+     "amount": 100.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cream_cheese",
+     "amount": 600.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sugar",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "eggs",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "lemon",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "berries",
+     "amount": 200.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "biscuits",
+      "butter"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 170,
+     "timerSeconds": 600
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "cream_cheese",
+      "sugar",
+      "eggs",
+      "lemon"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 150,
+     "timerSeconds": 2700
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 3600
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "berries"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "honey_salmon",
+   "cuisine": "ASIAN",
+   "categories": [
+    "DINNER",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "servings": 2,
+   "equipment": [
+    "PAN",
+    "POT"
+   ],
+   "model": "salmon",
+   "ingredients": [
+    {
+     "id": "salmon",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "honey",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "soy_sauce",
+     "amount": 3.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "garlic",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "lemon",
+     "amount": 0.5,
+     "unit": "PIECE"
+    },
+    {
+     "id": "broccoli",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "rice",
+     "amount": 150.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "BOIL",
+     "temperatureC": 95,
+     "timerSeconds": 720,
+     "ingredients": [
+      "rice"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "honey",
+      "soy_sauce",
+      "garlic",
+      "lemon"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 180,
+     "timerSeconds": 240,
+     "ingredients": [
+      "salmon"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 140,
+     "timerSeconds": 150,
+     "ingredients": [
+      "salmon"
+     ]
+    },
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 240,
+     "ingredients": [
+      "broccoli"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "rice",
+      "broccoli",
+      "salmon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cherry_tomato_pasta",
+   "cuisine": "ITALIAN",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "QUICK",
+    "BUDGET",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 5,
+   "cookMinutes": 20,
+   "servings": 2,
+   "equipment": [
+    "POT",
+    "PAN"
+   ],
+   "model": "tomato_pasta",
+   "ingredients": [
+    {
+     "id": "pasta",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cherry_tomatoes",
+     "amount": 400.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "garlic",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "olive_oil",
+     "amount": 3.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "basil",
+     "amount": 15.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "parmesan",
+     "amount": 30.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 600,
+     "ingredients": [
+      "pasta"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 120,
+     "timerSeconds": 60,
+     "ingredients": [
+      "olive_oil",
+      "garlic"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 160,
+     "timerSeconds": 360,
+     "ingredients": [
+      "cherry_tomatoes"
+     ]
+    },
+    {
+     "action": "MIX",
+     "timerSeconds": 90,
+     "ingredients": [
+      "pasta"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "basil",
+      "parmesan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chicken_rice_bowl",
+   "cuisine": "ASIAN",
+   "categories": [
+    "LUNCH",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "servings": 2,
+   "equipment": [
+    "POT",
+    "PAN"
+   ],
+   "model": "bowl",
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "amount": 350.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "rice",
+     "amount": 160.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "broccoli",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "carrot",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "soy_sauce",
+     "amount": 3.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "sesame_oil",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "garlic",
+     "amount": 2.0,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "BOIL",
+     "temperatureC": 95,
+     "timerSeconds": 720,
+     "ingredients": [
+      "rice"
+     ]
+    },
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "chicken_breast",
+      "broccoli",
+      "carrot",
+      "garlic"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 190,
+     "timerSeconds": 480,
+     "ingredients": [
+      "sesame_oil",
+      "chicken_breast"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 180,
+     "timerSeconds": 240,
+     "ingredients": [
+      "broccoli",
+      "carrot",
+      "garlic",
+      "soy_sauce"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "rice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fluffy_pancakes",
+   "cuisine": "AMERICAN",
+   "categories": [
+    "BREAKFAST",
+    "DESSERT",
+    "BUDGET",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "servings": 3,
+   "equipment": [
+    "PAN"
+   ],
+   "model": "pancakes",
+   "ingredients": [
+    {
+     "id": "flour",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "milk",
+     "amount": 250.0,
+     "unit": "ML"
+    },
+    {
+     "id": "eggs",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "sugar",
+     "amount": 30.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "butter",
+     "amount": 40.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "berries",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "honey",
+     "amount": 2.0,
+     "unit": "TBSP"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "flour",
+      "sugar"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "milk",
+      "eggs",
+      "butter"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 300
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 170,
+     "timerSeconds": 120,
+     "ingredients": [
+      "butter"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "berries",
+      "honey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spinach_omelette",
+   "cuisine": "FRENCH",
+   "categories": [
+    "BREAKFAST",
+    "QUICK",
+    "HIGH_PROTEIN",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 5,
+   "cookMinutes": 8,
+   "servings": 1,
+   "equipment": [
+    "PAN"
+   ],
+   "model": "omelette",
+   "ingredients": [
+    {
+     "id": "eggs",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "spinach",
+     "amount": 60.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cherry_tomatoes",
+     "amount": 80.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "feta",
+     "amount": 40.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "butter",
+     "amount": 10.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "eggs"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 140,
+     "timerSeconds": 60,
+     "ingredients": [
+      "butter",
+      "spinach",
+      "cherry_tomatoes"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 130,
+     "timerSeconds": 120,
+     "ingredients": [
+      "eggs"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "feta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bryndza_halusky",
+   "cuisine": "SLOVAK",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "BUDGET"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "servings": 3,
+   "equipment": [
+    "POT",
+    "PAN",
+    "GRATER"
+   ],
+   "model": "halusky",
+   "ingredients": [
+    {
+     "id": "potatoes",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "flour",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "eggs",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "bryndza",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "bacon",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "spring_onion",
+     "amount": 2.0,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "potatoes"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "potatoes",
+      "flour",
+      "eggs"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 170,
+     "timerSeconds": 480,
+     "ingredients": [
+      "bacon"
+     ]
+    },
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 240
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "bryndza",
+      "bacon",
+      "spring_onion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "borscht",
+   "cuisine": "UKRAINIAN",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 25,
+   "cookMinutes": 95,
+   "servings": 6,
+   "equipment": [
+    "POT",
+    "PAN",
+    "GRATER"
+   ],
+   "model": "soup_red",
+   "ingredients": [
+    {
+     "id": "beef",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "beetroot",
+     "amount": 400.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cabbage",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "potatoes",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "carrot",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "tomato_paste",
+     "amount": 3.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "garlic",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "sour_cream",
+     "amount": 120.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 3600,
+     "ingredients": [
+      "beef"
+     ]
+    },
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "beetroot",
+      "carrot",
+      "onion",
+      "cabbage",
+      "potatoes"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 150,
+     "timerSeconds": 600,
+     "ingredients": [
+      "beetroot",
+      "carrot",
+      "onion",
+      "tomato_paste"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 900,
+     "ingredients": [
+      "potatoes",
+      "cabbage"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 900,
+     "ingredients": [
+      "garlic"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "sour_cream"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lentil_soup",
+   "cuisine": "TURKISH",
+   "categories": [
+    "LUNCH",
+    "BUDGET",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 10,
+   "cookMinutes": 30,
+   "servings": 4,
+   "equipment": [
+    "POT",
+    "BLENDER"
+   ],
+   "model": "soup_orange",
+   "ingredients": [
+    {
+     "id": "red_lentils",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "carrot",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "garlic",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "tomato_paste",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "olive_oil",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "lemon",
+     "amount": 1.0,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "onion",
+      "carrot",
+      "garlic"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 140,
+     "timerSeconds": 300,
+     "ingredients": [
+      "olive_oil",
+      "onion",
+      "carrot",
+      "garlic",
+      "tomato_paste"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 1200,
+     "ingredients": [
+      "red_lentils"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "lemon"
+     ]
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "greek_salad",
+   "cuisine": "GREEK",
+   "categories": [
+    "LUNCH",
+    "QUICK",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 12,
+   "cookMinutes": 0,
+   "servings": 2,
+   "equipment": [],
+   "model": "salad",
+   "ingredients": [
+    {
+     "id": "cherry_tomatoes",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cucumber",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "feta",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "olives",
+     "amount": 80.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 0.5,
+     "unit": "PIECE"
+    },
+    {
+     "id": "olive_oil",
+     "amount": 3.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "lemon",
+     "amount": 0.5,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "cherry_tomatoes",
+      "cucumber",
+      "onion"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "olive_oil",
+      "lemon"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "olives"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "feta"
+     ]
+    }
+   ]
+  }
+ ]
+}

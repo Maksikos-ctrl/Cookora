@@ -1,0 +1,331 @@
+{
+ "ingredients": {
+  "pasta": "Pasta",
+  "noodles": "Egg noodles",
+  "mushrooms": "Mushrooms",
+  "cream": "Cooking cream",
+  "parmesan": "Parmesan",
+  "garlic": "Garlic cloves",
+  "butter": "Butter",
+  "parsley": "Parsley",
+  "soy_sauce": "Soy sauce",
+  "chili": "Chilli pepper",
+  "spring_onion": "Spring onion",
+  "sesame_oil": "Sesame oil",
+  "honey": "Honey",
+  "cream_cheese": "Cream cheese",
+  "sugar": "Sugar",
+  "eggs": "Eggs",
+  "biscuits": "Butter biscuits",
+  "berries": "Mixed berries",
+  "salmon": "Salmon fillet",
+  "lemon": "Lemon",
+  "broccoli": "Broccoli",
+  "rice": "Rice",
+  "cherry_tomatoes": "Cherry tomatoes",
+  "olive_oil": "Olive oil",
+  "basil": "Fresh basil",
+  "chicken_breast": "Chicken breast",
+  "carrot": "Carrot",
+  "flour": "Plain flour",
+  "milk": "Milk",
+  "spinach": "Baby spinach",
+  "potatoes": "Potatoes",
+  "bryndza": "Bryndza cheese",
+  "bacon": "Smoked bacon",
+  "beetroot": "Beetroot",
+  "cabbage": "White cabbage",
+  "onion": "Onion",
+  "beef": "Stewing beef",
+  "tomato_paste": "Tomato paste",
+  "sour_cream": "Sour cream",
+  "red_lentils": "Red lentils",
+  "cucumber": "Cucumber",
+  "feta": "Feta",
+  "olives": "Olives",
+  "oats": "Rolled oats",
+  "banana": "Banana",
+  "yogurt": "Plain yogurt",
+  "tofu": "Tofu"
+ },
+ "recipes": {
+  "creamy_mushroom_pasta": {
+   "title": "Creamy Mushroom Pasta",
+   "description": "Silky cream, golden mushrooms and plenty of parmesan.",
+   "steps": [
+    {
+     "text": "Slice the mushrooms, finely chop the garlic and parsley."
+    },
+    {
+     "text": "Cook the pasta in well-salted boiling water until al dente.",
+     "tip": "Save a cup of pasta water: its starch will bind the sauce."
+    },
+    {
+     "text": "Melt the butter and fry the mushrooms without crowding the pan. Add the garlic for the last minute.",
+     "done": "Mushrooms are golden and the liquid has evaporated."
+    },
+    {
+     "text": "Pour in the cream, stir in the parmesan and simmer gently.",
+     "done": "The sauce coats the back of a spoon."
+    },
+    {
+     "text": "Toss the pasta in the sauce, loosen with pasta water and finish with parsley."
+    }
+   ]
+  },
+  "garlic_noodles": {
+   "title": "Spicy Garlic Noodles",
+   "description": "Glossy, sweet and hot. On the table in 20 minutes.",
+   "steps": [
+    {
+     "text": "Thinly slice the garlic, chilli and spring onion.",
+     "tip": "Remove the chilli seeds for a milder dish."
+    },
+    {
+     "text": "Boil the noodles, drain and keep a little of the water."
+    },
+    {
+     "text": "Warm the sesame oil on medium-low heat and gently sizzle the garlic and chilli.",
+     "done": "Garlic is pale gold and fragrant, not brown."
+    },
+    {
+     "text": "Add the soy sauce and honey and let them bubble into a glaze."
+    },
+    {
+     "text": "Toss the noodles in the glaze and top with spring onion."
+    }
+   ]
+  },
+  "classic_cheesecake": {
+   "title": "Classic Cheesecake",
+   "description": "Dense, velvety and topped with bright berries.",
+   "steps": [
+    {
+     "text": "Crush the biscuits, mix with melted butter and press into a lined tin."
+    },
+    {
+     "text": "Bake the base, then let it cool."
+    },
+    {
+     "text": "Beat the cream cheese with sugar, then add the eggs one by one and the lemon zest.",
+     "tip": "Use room-temperature ingredients and mix slowly: less air means no cracks."
+    },
+    {
+     "text": "Pour over the base and bake.",
+     "done": "Edges are set and the centre still wobbles slightly."
+    },
+    {
+     "text": "Turn off the oven and cool the cake inside with the door ajar, then chill for at least 4 hours."
+    },
+    {
+     "text": "Top with berries and slice with a hot, dry knife."
+    }
+   ]
+  },
+  "honey_salmon": {
+   "title": "Honey Garlic Salmon",
+   "description": "Crisp-edged salmon in a sticky glaze with rice and broccoli.",
+   "steps": [
+    {
+     "text": "Rinse the rice, cover with double the water and cook under a lid on low heat."
+    },
+    {
+     "text": "Whisk the honey, soy sauce, grated garlic and lemon juice."
+    },
+    {
+     "text": "Pat the salmon dry and fry it skin-side down.",
+     "tip": "Do not move the fillet: it releases on its own when crisp."
+    },
+    {
+     "text": "Flip, pour in the glaze and baste until thick.",
+     "done": "Flakes easily with a fork; 63 °C in the thickest part."
+    },
+    {
+     "text": "Blanch the broccoli until bright green."
+    },
+    {
+     "text": "Serve over rice with broccoli and spoon over the remaining glaze."
+    }
+   ]
+  },
+  "cherry_tomato_pasta": {
+   "title": "Burst Cherry Tomato Pasta",
+   "description": "Six ingredients, one pan of summer.",
+   "steps": [
+    {
+     "text": "Cook the pasta in salted boiling water and keep a cup of the water."
+    },
+    {
+     "text": "Warm the olive oil with sliced garlic."
+    },
+    {
+     "text": "Add the cherry tomatoes and cook until they start to soften.",
+     "tip": "Lightly crush the tomatoes with the back of a spoon for a richer sauce.",
+     "done": "Skins have split and the pan is saucy."
+    },
+    {
+     "text": "Add the pasta with a splash of its water and toss until glossy."
+    },
+    {
+     "text": "Tear in the basil and shower with parmesan."
+    }
+   ]
+  },
+  "chicken_rice_bowl": {
+   "title": "Protein Chicken Rice Bowl",
+   "description": "Meal-prep friendly and packed with protein.",
+   "steps": [
+    {
+     "text": "Cook the rice under a lid on low heat, then rest it off the heat."
+    },
+    {
+     "text": "Cut the vegetables first, then the chicken into bite-size cubes on a separate board.",
+     "tip": "Wash hands, knife and board after raw chicken."
+    },
+    {
+     "text": "Heat the oil and fry the chicken until browned and cooked through.",
+     "done": "74 °C inside, checked with a thermometer."
+    },
+    {
+     "text": "Add the vegetables, garlic and soy sauce and stir-fry until crisp-tender."
+    },
+    {
+     "text": "Fluff the rice with a fork and build the bowls."
+    }
+   ]
+  },
+  "fluffy_pancakes": {
+   "title": "Fluffy Berry Pancakes",
+   "description": "A slow-weekend stack with honey and berries.",
+   "steps": [
+    {
+     "text": "Whisk the flour, sugar and a pinch of salt."
+    },
+    {
+     "text": "Separate the eggs. Stir the yolks, milk and half the melted butter into the flour, then fold in the whipped whites.",
+     "tip": "Whipped egg whites do the lifting: fold, do not stir."
+    },
+    {
+     "text": "Let the batter rest."
+    },
+    {
+     "text": "Butter the pan and fry small ladles of batter for about 2 minutes, then flip and cook 1 minute more.",
+     "done": "Bubbles appear on top and the edges look matte."
+    },
+    {
+     "text": "Stack, scatter with berries and drizzle with honey."
+    }
+   ]
+  },
+  "spinach_omelette": {
+   "title": "Spinach & Feta Omelette",
+   "description": "A protein-rich breakfast in under 15 minutes.",
+   "steps": [
+    {
+     "text": "Beat the eggs with a pinch of salt and pepper."
+    },
+    {
+     "text": "Melt the butter, wilt the spinach with halved tomatoes and set aside."
+    },
+    {
+     "text": "Pour in the eggs and gently pull the edges to the centre.",
+     "done": "Set, with no liquid egg left."
+    },
+    {
+     "text": "Fill with the vegetables and crumbled feta, fold and serve."
+    }
+   ]
+  },
+  "bryndza_halusky": {
+   "title": "Bryndzové Halušky",
+   "description": "Slovakia's national dish: potato dumplings, sheep cheese, crisp bacon.",
+   "steps": [
+    {
+     "text": "Peel and finely grate the potatoes."
+    },
+    {
+     "text": "Mix the potatoes with flour, egg and salt into a sticky batter.",
+     "tip": "If the batter runs off the spoon, add a little flour."
+    },
+    {
+     "text": "Dice the bacon and render until crisp. Keep the fat."
+    },
+    {
+     "text": "Push the batter through a halušky sieve into salted boiling water.",
+     "done": "Dumplings float to the surface."
+    },
+    {
+     "text": "Drain, fold in the bryndza and top with bacon, a little fat and spring onion."
+    }
+   ]
+  },
+  "borscht": {
+   "title": "Ukrainian Borscht",
+   "description": "Deep ruby soup that tastes even better tomorrow.",
+   "steps": [
+    {
+     "text": "Cover the beef with plenty of cold water, bring to the boil, skim and simmer.",
+     "done": "The beef is fork-tender."
+    },
+    {
+     "text": "Grate the beetroot and carrot, dice the onion and potatoes, shred the cabbage."
+    },
+    {
+     "text": "Fry the onion and carrot, then add the beetroot and tomato paste and braise.",
+     "tip": "A splash of vinegar or lemon keeps the colour bright."
+    },
+    {
+     "text": "Add the potatoes and cabbage to the broth, then the beetroot base. Simmer."
+    },
+    {
+     "text": "Stir in crushed garlic, cover and rest off the heat."
+    },
+    {
+     "text": "Serve hot with a spoon of sour cream."
+    }
+   ]
+  },
+  "lentil_soup": {
+   "title": "Red Lentil Soup",
+   "description": "Cheap, warming and vegan by nature.",
+   "steps": [
+    {
+     "text": "Chop the onion, carrots and garlic."
+    },
+    {
+     "text": "Soften the vegetables in olive oil, then toast the tomato paste."
+    },
+    {
+     "text": "Add the rinsed lentils, pour in water to about 3 cm above them and simmer.",
+     "done": "Lentils have collapsed completely."
+    },
+    {
+     "text": "Blend until smooth and season with lemon juice and salt.",
+     "tip": "Never fill the blender to the top with hot soup."
+    },
+    {
+     "text": "Ladle into bowls and finish with olive oil."
+    }
+   ]
+  },
+  "greek_salad": {
+   "title": "Greek Salad",
+   "description": "Crunchy, salty, fresh. No cooking needed.",
+   "steps": [
+    {
+     "text": "Cut the tomatoes and cucumber into chunks and thinly slice the onion.",
+     "tip": "Soak the onion in cold water for 5 minutes to soften its bite."
+    },
+    {
+     "text": "Whisk the olive oil with lemon juice, salt and pepper."
+    },
+    {
+     "text": "Toss the vegetables and olives with the dressing."
+    },
+    {
+     "text": "Lay the feta on top in one slab and serve at once."
+    }
+   ]
+  }
+ }
+}

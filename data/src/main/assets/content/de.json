@@ -1,0 +1,331 @@
+{
+ "ingredients": {
+  "pasta": "Pasta",
+  "noodles": "Eiernudeln",
+  "mushrooms": "Champignons",
+  "cream": "Kochsahne",
+  "parmesan": "Parmesan",
+  "garlic": "Knoblauchzehen",
+  "butter": "Butter",
+  "parsley": "Petersilie",
+  "soy_sauce": "Sojasauce",
+  "chili": "Chilischote",
+  "spring_onion": "Frühlingszwiebel",
+  "sesame_oil": "Sesamöl",
+  "honey": "Honig",
+  "cream_cheese": "Frischkäse",
+  "sugar": "Zucker",
+  "eggs": "Eier",
+  "biscuits": "Butterkekse",
+  "berries": "Beeren",
+  "salmon": "Lachsfilet",
+  "lemon": "Zitrone",
+  "broccoli": "Brokkoli",
+  "rice": "Reis",
+  "cherry_tomatoes": "Kirschtomaten",
+  "olive_oil": "Olivenöl",
+  "basil": "Frisches Basilikum",
+  "chicken_breast": "Hähnchenbrust",
+  "carrot": "Karotte",
+  "flour": "Weizenmehl",
+  "milk": "Milch",
+  "spinach": "Babyspinat",
+  "potatoes": "Kartoffeln",
+  "bryndza": "Brimsen",
+  "bacon": "Räucherspeck",
+  "beetroot": "Rote Bete",
+  "cabbage": "Weißkohl",
+  "onion": "Zwiebel",
+  "beef": "Rindfleisch zum Schmoren",
+  "tomato_paste": "Tomatenmark",
+  "sour_cream": "Saure Sahne",
+  "red_lentils": "Rote Linsen",
+  "cucumber": "Gurke",
+  "feta": "Feta",
+  "olives": "Oliven",
+  "oats": "Haferflocken",
+  "banana": "Banane",
+  "yogurt": "Naturjoghurt",
+  "tofu": "Tofu"
+ },
+ "recipes": {
+  "creamy_mushroom_pasta": {
+   "title": "Cremige Pilzpasta",
+   "description": "Seidige Sahne, goldbraune Pilze und reichlich Parmesan.",
+   "steps": [
+    {
+     "text": "Pilze in Scheiben schneiden, Knoblauch und Petersilie fein hacken."
+    },
+    {
+     "text": "Pasta in gut gesalzenem, kochendem Wasser al dente garen.",
+     "tip": "Eine Tasse Nudelwasser aufheben, die Stärke bindet die Sauce."
+    },
+    {
+     "text": "Butter zerlassen und die Pilze in einer Lage braten. In der letzten Minute Knoblauch zugeben.",
+     "done": "Die Pilze sind goldbraun, die Flüssigkeit ist verdampft."
+    },
+    {
+     "text": "Sahne angießen, Parmesan einrühren und sanft köcheln lassen.",
+     "done": "Die Sauce überzieht einen Löffelrücken."
+    },
+    {
+     "text": "Pasta in der Sauce schwenken, mit Nudelwasser lockern und Petersilie darüberstreuen."
+    }
+   ]
+  },
+  "garlic_noodles": {
+   "title": "Scharfe Knoblauchnudeln",
+   "description": "Glänzend, süß und scharf. In 20 Minuten auf dem Tisch.",
+   "steps": [
+    {
+     "text": "Knoblauch, Chili und Frühlingszwiebel fein schneiden.",
+     "tip": "Für mildere Nudeln die Chilikerne entfernen."
+    },
+    {
+     "text": "Nudeln kochen, abgießen und etwas Wasser aufheben."
+    },
+    {
+     "text": "Sesamöl bei mittlerer bis niedriger Hitze erwärmen, Knoblauch und Chili sanft anbraten.",
+     "done": "Der Knoblauch ist hellgolden und duftet, nicht braun."
+    },
+    {
+     "text": "Sojasauce und Honig zugeben und zu einer Glasur einkochen."
+    },
+    {
+     "text": "Nudeln in der Glasur schwenken und mit Frühlingszwiebel bestreuen."
+    }
+   ]
+  },
+  "classic_cheesecake": {
+   "title": "Klassischer Cheesecake",
+   "description": "Dicht, samtig und mit frischen Beeren.",
+   "steps": [
+    {
+     "text": "Kekse zerbröseln, mit zerlassener Butter mischen und in eine ausgelegte Form drücken."
+    },
+    {
+     "text": "Den Boden vorbacken, dann abkühlen lassen."
+    },
+    {
+     "text": "Frischkäse mit Zucker verrühren, Eier einzeln und Zitronenabrieb zugeben.",
+     "tip": "Zimmerwarme Zutaten langsam rühren: weniger Luft, weniger Risse."
+    },
+    {
+     "text": "Auf den Boden gießen und backen.",
+     "done": "Der Rand ist fest, die Mitte wackelt noch leicht."
+    },
+    {
+     "text": "Ofen ausschalten, bei leicht geöffneter Tür abkühlen lassen, dann mindestens 4 Stunden kühlen."
+    },
+    {
+     "text": "Mit Beeren belegen und mit einem heißen, trockenen Messer schneiden."
+    }
+   ]
+  },
+  "honey_salmon": {
+   "title": "Honig-Knoblauch-Lachs",
+   "description": "Knuspriger Lachs in klebriger Glasur mit Reis und Brokkoli.",
+   "steps": [
+    {
+     "text": "Reis waschen, mit doppelter Menge Wasser zugedeckt bei kleiner Hitze garen."
+    },
+    {
+     "text": "Honig, Sojasauce, geriebenen Knoblauch und Zitronensaft verrühren."
+    },
+    {
+     "text": "Lachs trocken tupfen und auf der Hautseite braten.",
+     "tip": "Nicht bewegen: Ist die Haut knusprig, löst sich das Filet von selbst."
+    },
+    {
+     "text": "Wenden, Glasur angießen und den Lachs damit begießen, bis sie dick ist.",
+     "done": "Zerfällt leicht mit der Gabel, 63 °C an der dicksten Stelle."
+    },
+    {
+     "text": "Brokkoli blanchieren, bis er leuchtend grün ist."
+    },
+    {
+     "text": "Auf Reis mit Brokkoli servieren und mit der restlichen Glasur beträufeln."
+    }
+   ]
+  },
+  "cherry_tomato_pasta": {
+   "title": "Pasta mit geschmolzenen Kirschtomaten",
+   "description": "Sechs Zutaten, eine Pfanne voll Sommer.",
+   "steps": [
+    {
+     "text": "Pasta in Salzwasser kochen, eine Tasse Wasser aufheben."
+    },
+    {
+     "text": "Olivenöl mit Knoblauchscheiben erwärmen."
+    },
+    {
+     "text": "Kirschtomaten zugeben und garen, bis sie weich werden.",
+     "tip": "Tomaten leicht mit dem Löffel zerdrücken, das macht die Sauce kräftiger.",
+     "done": "Die Haut ist geplatzt und es hat sich Sauce gebildet."
+    },
+    {
+     "text": "Pasta mit einem Schuss Kochwasser zugeben und schwenken, bis sie glänzt."
+    },
+    {
+     "text": "Basilikum zupfen und Parmesan darüberstreuen."
+    }
+   ]
+  },
+  "chicken_rice_bowl": {
+   "title": "Protein-Bowl mit Hähnchen und Reis",
+   "description": "Ideal zum Vorkochen und voller Protein.",
+   "steps": [
+    {
+     "text": "Reis zugedeckt bei kleiner Hitze garen, dann ruhen lassen."
+    },
+    {
+     "text": "Erst das Gemüse, dann das Hähnchen auf einem eigenen Brett würfeln.",
+     "tip": "Nach rohem Hähnchen Hände, Messer und Brett waschen."
+    },
+    {
+     "text": "Öl erhitzen und das Hähnchen braun und durch braten.",
+     "done": "74 °C im Kern, mit Thermometer geprüft."
+    },
+    {
+     "text": "Gemüse, Knoblauch und Sojasauce zugeben und bissfest braten."
+    },
+    {
+     "text": "Reis mit der Gabel lockern und die Bowls anrichten."
+    }
+   ]
+  },
+  "fluffy_pancakes": {
+   "title": "Fluffige Pancakes mit Beeren",
+   "description": "Ein Stapel fürs Wochenende mit Honig und Beeren.",
+   "steps": [
+    {
+     "text": "Mehl, Zucker und eine Prise Salz mischen."
+    },
+    {
+     "text": "Eier trennen. Eigelb, Milch und die Hälfte der Butter unter das Mehl rühren, dann den Eischnee unterheben.",
+     "tip": "Der Eischnee macht sie luftig: unterheben, nicht rühren."
+    },
+    {
+     "text": "Den Teig ruhen lassen."
+    },
+    {
+     "text": "Pfanne buttern, kleine Kellen Teig etwa 2 Minuten backen, wenden und 1 Minute weiterbacken.",
+     "done": "Oben bilden sich Blasen, der Rand ist matt."
+    },
+    {
+     "text": "Stapeln, mit Beeren bestreuen und mit Honig beträufeln."
+    }
+   ]
+  },
+  "spinach_omelette": {
+   "title": "Omelett mit Spinat und Feta",
+   "description": "Proteinreiches Frühstück in unter 15 Minuten.",
+   "steps": [
+    {
+     "text": "Eier mit einer Prise Salz und Pfeffer verquirlen."
+    },
+    {
+     "text": "Butter zerlassen, Spinat mit halbierten Tomaten zusammenfallen lassen und beiseitestellen."
+    },
+    {
+     "text": "Eier eingießen und die Ränder sanft zur Mitte ziehen.",
+     "done": "Gestockt, kein flüssiges Ei mehr."
+    },
+    {
+     "text": "Mit Gemüse und zerbröseltem Feta füllen, falten und servieren."
+    }
+   ]
+  },
+  "bryndza_halusky": {
+   "title": "Brimsennocken (Halušky)",
+   "description": "Das slowakische Nationalgericht: Kartoffelnocken, Schafskäse, knuspriger Speck.",
+   "steps": [
+    {
+     "text": "Kartoffeln schälen und fein reiben."
+    },
+    {
+     "text": "Kartoffeln mit Mehl, Ei und Salz zu einem klebrigen Teig mischen.",
+     "tip": "Läuft der Teig vom Löffel, etwas Mehl zugeben."
+    },
+    {
+     "text": "Speck würfeln und knusprig auslassen. Das Fett aufheben."
+    },
+    {
+     "text": "Teig durch ein Spätzlesieb in kochendes Salzwasser drücken.",
+     "done": "Die Nocken schwimmen oben."
+    },
+    {
+     "text": "Abgießen, Brimsen unterheben und mit Speck, etwas Fett und Frühlingszwiebel anrichten."
+    }
+   ]
+  },
+  "borscht": {
+   "title": "Ukrainischer Borschtsch",
+   "description": "Rubinrote Suppe, die morgen noch besser schmeckt.",
+   "steps": [
+    {
+     "text": "Fleisch mit reichlich kaltem Wasser aufkochen, abschäumen und sanft köcheln.",
+     "done": "Das Fleisch ist gabelzart."
+    },
+    {
+     "text": "Rote Bete und Karotte raspeln, Zwiebel und Kartoffeln würfeln, Kohl hobeln."
+    },
+    {
+     "text": "Zwiebel und Karotte anbraten, Rote Bete und Tomatenmark zugeben und schmoren.",
+     "tip": "Ein Schuss Essig oder Zitrone erhält die Farbe."
+    },
+    {
+     "text": "Kartoffeln und Kohl in die Brühe geben, dann die Rote-Bete-Basis. Köcheln."
+    },
+    {
+     "text": "Zerdrückten Knoblauch einrühren, zudecken und ruhen lassen."
+    },
+    {
+     "text": "Heiß mit einem Löffel saurer Sahne servieren."
+    }
+   ]
+  },
+  "lentil_soup": {
+   "title": "Rote-Linsen-Suppe",
+   "description": "Günstig, wärmend und von Natur aus vegan.",
+   "steps": [
+    {
+     "text": "Zwiebel, Karotten und Knoblauch hacken."
+    },
+    {
+     "text": "Gemüse in Olivenöl weich dünsten, dann Tomatenmark anrösten."
+    },
+    {
+     "text": "Gewaschene Linsen zugeben, etwa 3 cm hoch mit Wasser bedecken und köcheln.",
+     "done": "Die Linsen sind ganz zerfallen."
+    },
+    {
+     "text": "Fein pürieren und mit Zitronensaft und Salz abschmecken.",
+     "tip": "Den Mixer nie randvoll mit heißer Suppe füllen."
+    },
+    {
+     "text": "In Schalen füllen und mit Olivenöl beträufeln."
+    }
+   ]
+  },
+  "greek_salad": {
+   "title": "Griechischer Salat",
+   "description": "Knackig, salzig, frisch. Ganz ohne Kochen.",
+   "steps": [
+    {
+     "text": "Tomaten und Gurke in Stücke, Zwiebel in feine Ringe schneiden.",
+     "tip": "Zwiebel 5 Minuten in kaltes Wasser legen, das macht sie milder."
+    },
+    {
+     "text": "Olivenöl mit Zitronensaft, Salz und Pfeffer verrühren."
+    },
+    {
+     "text": "Gemüse und Oliven mit dem Dressing mischen."
+    },
+    {
+     "text": "Feta am Stück darauflegen und sofort servieren."
+    }
+   ]
+  }
+ }
+}

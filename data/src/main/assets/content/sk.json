@@ -1,0 +1,331 @@
+{
+ "ingredients": {
+  "pasta": "Cestoviny",
+  "noodles": "Vaječné rezance",
+  "mushrooms": "Šampiňóny",
+  "cream": "Smotana na varenie",
+  "parmesan": "Parmezán",
+  "garlic": "Strúčiky cesnaku",
+  "butter": "Maslo",
+  "parsley": "Petržlenová vňať",
+  "soy_sauce": "Sójová omáčka",
+  "chili": "Čili paprička",
+  "spring_onion": "Jarná cibuľka",
+  "sesame_oil": "Sezamový olej",
+  "honey": "Med",
+  "cream_cheese": "Krémový syr",
+  "sugar": "Cukor",
+  "eggs": "Vajcia",
+  "biscuits": "Maslové sušienky",
+  "berries": "Lesné ovocie",
+  "salmon": "Filet z lososa",
+  "lemon": "Citrón",
+  "broccoli": "Brokolica",
+  "rice": "Ryža",
+  "cherry_tomatoes": "Cherry paradajky",
+  "olive_oil": "Olivový olej",
+  "basil": "Čerstvá bazalka",
+  "chicken_breast": "Kuracie prsia",
+  "carrot": "Mrkva",
+  "flour": "Hladká múka",
+  "milk": "Mlieko",
+  "spinach": "Baby špenát",
+  "potatoes": "Zemiaky",
+  "bryndza": "Bryndza",
+  "bacon": "Údená slanina",
+  "beetroot": "Cvikla",
+  "cabbage": "Biela kapusta",
+  "onion": "Cibuľa",
+  "beef": "Hovädzie na dusenie",
+  "tomato_paste": "Paradajkový pretlak",
+  "sour_cream": "Kyslá smotana",
+  "red_lentils": "Červená šošovica",
+  "cucumber": "Uhorka",
+  "feta": "Feta",
+  "olives": "Olivy",
+  "oats": "Ovsené vločky",
+  "banana": "Banán",
+  "yogurt": "Biely jogurt",
+  "tofu": "Tofu"
+ },
+ "recipes": {
+  "creamy_mushroom_pasta": {
+   "title": "Krémové hubové cestoviny",
+   "description": "Hodvábna smotana, zlatisté huby a poriadna dávka parmezánu.",
+   "steps": [
+    {
+     "text": "Huby nakrájajte na plátky, cesnak a petržlenovú vňať nasekajte nadrobno."
+    },
+    {
+     "text": "Cestoviny uvarte v dobre osolenej vriacej vode do al dente.",
+     "tip": "Odložte si šálku vody z cestovín, škrob spojí omáčku."
+    },
+    {
+     "text": "Rozpustite maslo a opečte huby v jednej vrstve. V poslednej minúte pridajte cesnak.",
+     "done": "Huby sú zlatisté a tekutina sa odparila."
+    },
+    {
+     "text": "Prilejte smotanu, vmiešajte parmezán a zľahka povarte.",
+     "done": "Omáčka obalí zadnú stranu lyžice."
+    },
+    {
+     "text": "Premiešajte cestoviny s omáčkou, zrieďte vodou z cestovín a posypte vňaťou."
+    }
+   ]
+  },
+  "garlic_noodles": {
+   "title": "Pikantné cesnakové rezance",
+   "description": "Lesklé, sladké a pálivé. Na stole za 20 minút.",
+   "steps": [
+    {
+     "text": "Cesnak, čili a jarnú cibuľku nakrájajte na tenko.",
+     "tip": "Pre jemnejšiu chuť odstráňte semienka z čili."
+    },
+    {
+     "text": "Rezance uvarte, sceďte a odložte si trochu vody."
+    },
+    {
+     "text": "Na miernom ohni zohrejte sezamový olej a zľahka opražte cesnak a čili.",
+     "done": "Cesnak je svetlozlatý a voňavý, nie hnedý."
+    },
+    {
+     "text": "Pridajte sójovú omáčku a med a nechajte zredukovať na glazúru."
+    },
+    {
+     "text": "Rezance premiešajte v glazúre a posypte jarnou cibuľkou."
+    }
+   ]
+  },
+  "classic_cheesecake": {
+   "title": "Klasický cheesecake",
+   "description": "Hutný, zamatový a ozdobený lesným ovocím.",
+   "steps": [
+    {
+     "text": "Sušienky rozdrvte, zmiešajte s rozpusteným maslom a vtlačte do vystlanej formy."
+    },
+    {
+     "text": "Korpus predpečte a nechajte vychladnúť."
+    },
+    {
+     "text": "Krémový syr vymiešajte s cukrom, potom po jednom pridajte vajcia a citrónovú kôru.",
+     "tip": "Použite suroviny izbovej teploty a miešajte pomaly, menej vzduchu znamená žiadne praskliny."
+    },
+    {
+     "text": "Vylejte na korpus a pečte.",
+     "done": "Okraje sú pevné a stred sa ešte mierne chveje."
+    },
+    {
+     "text": "Vypnite rúru a nechajte koláč chladnúť pri pootvorených dvierkach, potom aspoň 4 hodiny v chladničke."
+    },
+    {
+     "text": "Ozdobte ovocím a krájajte horúcim suchým nožom."
+    }
+   ]
+  },
+  "honey_salmon": {
+   "title": "Losos na mede a cesnaku",
+   "description": "Chrumkavý losos v lepkavej glazúre s ryžou a brokolicou.",
+   "steps": [
+    {
+     "text": "Ryžu prepláchnite, zalejte dvojnásobkom vody a varte pod pokrievkou na miernom ohni."
+    },
+    {
+     "text": "Vyšľahajte med, sójovú omáčku, strúhaný cesnak a citrónovú šťavu."
+    },
+    {
+     "text": "Lososa osušte a opekajte kožou nadol.",
+     "tip": "Filetom nehýbte, keď je chrumkavý, sám sa uvoľní."
+    },
+    {
+     "text": "Otočte, prilejte glazúru a polievajte, kým nezhustne.",
+     "done": "Ľahko sa oddeľuje vidličkou, 63 °C v najhrubšej časti."
+    },
+    {
+     "text": "Brokolicu blanšírujte, kým nie je sýtozelená."
+    },
+    {
+     "text": "Podávajte na ryži s brokolicou a polejte zvyšnou glazúrou."
+    }
+   ]
+  },
+  "cherry_tomato_pasta": {
+   "title": "Cestoviny s cherry paradajkami",
+   "description": "Šesť surovín, jedna panvica leta.",
+   "steps": [
+    {
+     "text": "Cestoviny uvarte v osolenej vode a šálku vody si odložte."
+    },
+    {
+     "text": "Zohrejte olivový olej s plátkami cesnaku."
+    },
+    {
+     "text": "Pridajte cherry paradajky a varte, kým nezačnú mäknúť.",
+     "tip": "Paradajky zľahka roztlačte lyžicou, omáčka bude bohatšia.",
+     "done": "Šupky popraskali a v panvici je omáčka."
+    },
+    {
+     "text": "Pridajte cestoviny s trochou vody a premiešajte do lesku."
+    },
+    {
+     "text": "Natrhajte bazalku a posypte parmezánom."
+    }
+   ]
+  },
+  "chicken_rice_bowl": {
+   "title": "Proteínová miska s kuraťom a ryžou",
+   "description": "Ideálna na prípravu dopredu a plná bielkovín.",
+   "steps": [
+    {
+     "text": "Ryžu varte pod pokrievkou na miernom ohni, potom ju nechajte odstáť."
+    },
+    {
+     "text": "Najprv nakrájajte zeleninu, potom kura na kocky na samostatnej doske.",
+     "tip": "Po surovom kuracom mäse umyte ruky, nôž aj dosku."
+    },
+    {
+     "text": "Zohrejte olej a kura opečte do zlatista a úplného prepečenia.",
+     "done": "74 °C vnútri, overené teplomerom."
+    },
+    {
+     "text": "Pridajte zeleninu, cesnak a sójovú omáčku a restujte do chrumkava."
+    },
+    {
+     "text": "Ryžu prekyprite vidličkou a naservírujte do misiek."
+    }
+   ]
+  },
+  "fluffy_pancakes": {
+   "title": "Nadýchané lievance s ovocím",
+   "description": "Pomalé víkendové ráno s medom a ovocím.",
+   "steps": [
+    {
+     "text": "Zmiešajte múku, cukor a štipku soli."
+    },
+    {
+     "text": "Oddeľte vajcia. Do múky vmiešajte žĺtky, mlieko a polovicu rozpusteného masla, potom vyšľahané bielka.",
+     "tip": "Nadýchanosť robia bielka, preto ich iba zľahka vmiešajte."
+    },
+    {
+     "text": "Cesto nechajte odstáť."
+    },
+    {
+     "text": "Panvicu potrite maslom, malé lievance opekajte asi 2 minúty, otočte a ešte 1 minútu.",
+     "done": "Na povrchu sú bublinky a okraje sú matné."
+    },
+    {
+     "text": "Poukladajte na seba, posypte ovocím a pokvapkajte medom."
+    }
+   ]
+  },
+  "spinach_omelette": {
+   "title": "Omeleta so špenátom a fetou",
+   "description": "Raňajky plné bielkovín do 15 minút.",
+   "steps": [
+    {
+     "text": "Vajcia rozšľahajte so štipkou soli a korenia."
+    },
+    {
+     "text": "Rozpustite maslo, nechajte zavädnúť špenát s rozpolenými paradajkami a odložte."
+    },
+    {
+     "text": "Vlejte vajcia a okraje jemne sťahujte do stredu.",
+     "done": "Pevná, bez tekutého vajca."
+    },
+    {
+     "text": "Naplňte zeleninou a rozdrobenou fetou, preložte a podávajte."
+    }
+   ]
+  },
+  "bryndza_halusky": {
+   "title": "Bryndzové halušky",
+   "description": "Slovenské národné jedlo: zemiakové halušky, bryndza a chrumkavá slanina.",
+   "steps": [
+    {
+     "text": "Zemiaky ošúpte a nastrúhajte najemno."
+    },
+    {
+     "text": "Zemiaky zmiešajte s múkou, vajcom a soľou na lepkavé cesto.",
+     "tip": "Ak cesto steká z lyžice, pridajte trochu múky."
+    },
+    {
+     "text": "Slaninu nakrájajte na kocky a vypražte dochrumkava. Masť si odložte."
+    },
+    {
+     "text": "Cesto pretláčajte cez haluškár do vriacej osolenej vody.",
+     "done": "Halušky vyplávajú na povrch."
+    },
+    {
+     "text": "Sceďte, vmiešajte bryndzu a posypte slaninou, trochou masti a cibuľkou."
+    }
+   ]
+  },
+  "borscht": {
+   "title": "Ukrajinský boršč",
+   "description": "Rubínová polievka, ktorá zajtra chutí ešte lepšie.",
+   "steps": [
+    {
+     "text": "Mäso zalejte dostatkom studenej vody, priveďte do varu, zoberte penu a mierne varte.",
+     "done": "Mäso je mäkké na vidličku."
+    },
+    {
+     "text": "Cviklu a mrkvu nastrúhajte, cibuľu a zemiaky nakrájajte na kocky, kapustu nakrájajte na rezance."
+    },
+    {
+     "text": "Opražte cibuľu s mrkvou, pridajte cviklu a pretlak a poduste.",
+     "tip": "Kvapka octu alebo citróna udrží sýtu farbu."
+    },
+    {
+     "text": "Do vývaru pridajte zemiaky a kapustu, potom cviklový základ. Povarte."
+    },
+    {
+     "text": "Vmiešajte pretlačený cesnak, prikryte a nechajte odstáť."
+    },
+    {
+     "text": "Podávajte horúci s lyžicou kyslej smotany."
+    }
+   ]
+  },
+  "lentil_soup": {
+   "title": "Polievka z červenej šošovice",
+   "description": "Lacná, hrejivá a prirodzene vegánska.",
+   "steps": [
+    {
+     "text": "Nakrájajte cibuľu, mrkvu a cesnak."
+    },
+    {
+     "text": "Zeleninu orestujte na olivovom oleji, potom opražte pretlak."
+    },
+    {
+     "text": "Pridajte prepláchnutú šošovicu, zalejte vodou asi 3 cm nad ňu a varte.",
+     "done": "Šošovica je úplne rozvarená."
+    },
+    {
+     "text": "Rozmixujte dohladka a dochuťte citrónom a soľou.",
+     "tip": "Mixér nikdy neplňte horúcou polievkou až po okraj."
+    },
+    {
+     "text": "Nalejte do misiek a pokvapkajte olivovým olejom."
+    }
+   ]
+  },
+  "greek_salad": {
+   "title": "Grécky šalát",
+   "description": "Chrumkavý, slaný, svieži. Bez varenia.",
+   "steps": [
+    {
+     "text": "Paradajky a uhorku nakrájajte na kúsky, cibuľu na tenko.",
+     "tip": "Cibuľu namočte na 5 minút do studenej vody, bude jemnejšia."
+    },
+    {
+     "text": "Vyšľahajte olivový olej s citrónovou šťavou, soľou a korením."
+    },
+    {
+     "text": "Zeleninu a olivy premiešajte s dresingom."
+    },
+    {
+     "text": "Navrch položte fetu vcelku a hneď podávajte."
+    }
+   ]
+  }
+ }
+}

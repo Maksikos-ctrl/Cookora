@@ -1,0 +1,331 @@
+{
+ "ingredients": {
+  "pasta": "Massa",
+  "noodles": "Noodles de ovo",
+  "mushrooms": "Cogumelos",
+  "cream": "Natas para cozinhar",
+  "parmesan": "Parmesão",
+  "garlic": "Dentes de alho",
+  "butter": "Manteiga",
+  "parsley": "Salsa",
+  "soy_sauce": "Molho de soja",
+  "chili": "Malagueta",
+  "spring_onion": "Cebolinho",
+  "sesame_oil": "Óleo de sésamo",
+  "honey": "Mel",
+  "cream_cheese": "Queijo creme",
+  "sugar": "Açúcar",
+  "eggs": "Ovos",
+  "biscuits": "Bolachas de manteiga",
+  "berries": "Frutos vermelhos",
+  "salmon": "Filete de salmão",
+  "lemon": "Limão",
+  "broccoli": "Brócolos",
+  "rice": "Arroz",
+  "cherry_tomatoes": "Tomates-cereja",
+  "olive_oil": "Azeite",
+  "basil": "Manjericão fresco",
+  "chicken_breast": "Peito de frango",
+  "carrot": "Cenoura",
+  "flour": "Farinha de trigo",
+  "milk": "Leite",
+  "spinach": "Espinafres baby",
+  "potatoes": "Batatas",
+  "bryndza": "Queijo bryndza",
+  "bacon": "Bacon fumado",
+  "beetroot": "Beterraba",
+  "cabbage": "Couve branca",
+  "onion": "Cebola",
+  "beef": "Carne de vaca para guisar",
+  "tomato_paste": "Concentrado de tomate",
+  "sour_cream": "Natas azedas",
+  "red_lentils": "Lentilhas vermelhas",
+  "cucumber": "Pepino",
+  "feta": "Queijo feta",
+  "olives": "Azeitonas",
+  "oats": "Flocos de aveia",
+  "banana": "Banana",
+  "yogurt": "Iogurte natural",
+  "tofu": "Tofu"
+ },
+ "recipes": {
+  "creamy_mushroom_pasta": {
+   "title": "Massa cremosa com cogumelos",
+   "description": "Natas sedosas, cogumelos dourados e muito parmesão.",
+   "steps": [
+    {
+     "text": "Corte os cogumelos em fatias e pique finamente o alho e a salsa."
+    },
+    {
+     "text": "Coza a massa al dente em água a ferver bem salgada.",
+     "tip": "Guarde uma chávena da água da cozedura: o amido liga o molho."
+    },
+    {
+     "text": "Derreta a manteiga e salteie os cogumelos numa só camada. Junte o alho no último minuto.",
+     "done": "Os cogumelos estão dourados e o líquido evaporou."
+    },
+    {
+     "text": "Deite as natas, envolva o parmesão e deixe ferver em lume brando.",
+     "done": "O molho cobre as costas de uma colher."
+    },
+    {
+     "text": "Envolva a massa no molho, solte com água da cozedura e termine com salsa."
+    }
+   ]
+  },
+  "garlic_noodles": {
+   "title": "Noodles picantes com alho",
+   "description": "Brilhantes, doces e picantes. Na mesa em 20 minutos.",
+   "steps": [
+    {
+     "text": "Corte finamente o alho, a malagueta e o cebolinho.",
+     "tip": "Retire as sementes para um prato mais suave."
+    },
+    {
+     "text": "Coza os noodles, escorra e guarde um pouco da água."
+    },
+    {
+     "text": "Aqueça o óleo de sésamo em lume médio-baixo e refogue o alho e a malagueta.",
+     "done": "O alho está dourado claro e aromático, não castanho."
+    },
+    {
+     "text": "Junte o molho de soja e o mel e deixe reduzir até glacear."
+    },
+    {
+     "text": "Envolva os noodles no glacé e cubra com cebolinho."
+    }
+   ]
+  },
+  "classic_cheesecake": {
+   "title": "Cheesecake clássico",
+   "description": "Denso, aveludado e com frutos vermelhos.",
+   "steps": [
+    {
+     "text": "Triture as bolachas, misture com manteiga derretida e calque numa forma forrada."
+    },
+    {
+     "text": "Leve a base ao forno e deixe arrefecer."
+    },
+    {
+     "text": "Bata o queijo com o açúcar, junte os ovos um a um e a raspa de limão.",
+     "tip": "Ingredientes à temperatura ambiente e mexa devagar: menos ar, menos fendas."
+    },
+    {
+     "text": "Deite sobre a base e leve ao forno.",
+     "done": "As bordas estão firmes e o centro ainda treme."
+    },
+    {
+     "text": "Desligue o forno, deixe arrefecer com a porta entreaberta e refrigere pelo menos 4 horas."
+    },
+    {
+     "text": "Cubra com frutos vermelhos e corte com uma faca quente e seca."
+    }
+   ]
+  },
+  "honey_salmon": {
+   "title": "Salmão com mel e alho",
+   "description": "Salmão estaladiço com glacé, arroz e brócolos.",
+   "steps": [
+    {
+     "text": "Lave o arroz, cubra com o dobro da água e coza tapado em lume brando."
+    },
+    {
+     "text": "Misture o mel, o molho de soja, o alho ralado e o sumo de limão."
+    },
+    {
+     "text": "Seque o salmão e frite com a pele para baixo.",
+     "tip": "Não mexa: solta-se sozinho quando estiver estaladiço."
+    },
+    {
+     "text": "Vire, junte o glacé e regue até engrossar.",
+     "done": "Lasca com o garfo, 63 °C na parte mais grossa."
+    },
+    {
+     "text": "Escalde os brócolos até ficarem verde vivo."
+    },
+    {
+     "text": "Sirva sobre o arroz com brócolos e o resto do glacé."
+    }
+   ]
+  },
+  "cherry_tomato_pasta": {
+   "title": "Massa com tomate-cereja",
+   "description": "Seis ingredientes, uma frigideira de verão.",
+   "steps": [
+    {
+     "text": "Coza a massa em água com sal e guarde uma chávena da água."
+    },
+    {
+     "text": "Aqueça o azeite com o alho laminado."
+    },
+    {
+     "text": "Junte os tomates e cozinhe até começarem a amolecer.",
+     "tip": "Esmague ligeiramente os tomates com a colher para um molho mais rico.",
+     "done": "As peles rebentaram e formou-se molho."
+    },
+    {
+     "text": "Junte a massa com um pouco da água e envolva até brilhar."
+    },
+    {
+     "text": "Junte manjericão rasgado e parmesão."
+    }
+   ]
+  },
+  "chicken_rice_bowl": {
+   "title": "Taça proteica de frango e arroz",
+   "description": "Ideal para preparar com antecedência e rica em proteína.",
+   "steps": [
+    {
+     "text": "Coza o arroz tapado em lume brando e deixe repousar."
+    },
+    {
+     "text": "Corte primeiro os legumes e depois o frango em cubos noutra tábua.",
+     "tip": "Lave as mãos, a faca e a tábua depois do frango cru."
+    },
+    {
+     "text": "Aqueça o óleo e frite o frango até estar bem passado.",
+     "done": "74 °C no interior, verificado com termómetro."
+    },
+    {
+     "text": "Junte os legumes, o alho e o molho de soja e salteie até ficarem al dente."
+    },
+    {
+     "text": "Solte o arroz com um garfo e monte as taças."
+    }
+   ]
+  },
+  "fluffy_pancakes": {
+   "title": "Panquecas fofas com frutos vermelhos",
+   "description": "Uma pilha de fim de semana com mel e frutos vermelhos.",
+   "steps": [
+    {
+     "text": "Misture a farinha, o açúcar e uma pitada de sal."
+    },
+    {
+     "text": "Separe os ovos. Junte as gemas, o leite e metade da manteiga à farinha e envolva as claras em castelo.",
+     "tip": "As claras dão volume: envolva sem bater."
+    },
+    {
+     "text": "Deixe a massa repousar."
+    },
+    {
+     "text": "Unte a frigideira, cozinhe pequenas porções 2 minutos, vire e mais 1 minuto.",
+     "done": "Surgem bolhas e as bordas ficam mate."
+    },
+    {
+     "text": "Empilhe, espalhe os frutos e regue com mel."
+    }
+   ]
+  },
+  "spinach_omelette": {
+   "title": "Omelete de espinafres e feta",
+   "description": "Um pequeno-almoço proteico em menos de 15 minutos.",
+   "steps": [
+    {
+     "text": "Bata os ovos com uma pitada de sal e pimenta."
+    },
+    {
+     "text": "Derreta a manteiga, salteie os espinafres com os tomates cortados e reserve."
+    },
+    {
+     "text": "Deite os ovos e puxe as bordas para o centro.",
+     "done": "Firme, sem ovo líquido."
+    },
+    {
+     "text": "Recheie com os legumes e feta esfarelado, dobre e sirva."
+    }
+   ]
+  },
+  "bryndza_halusky": {
+   "title": "Halušky com queijo bryndza",
+   "description": "Prato nacional eslovaco: nhoques de batata, queijo de ovelha e bacon estaladiço.",
+   "steps": [
+    {
+     "text": "Descasque e rale finamente as batatas."
+    },
+    {
+     "text": "Misture com farinha, ovo e sal até uma massa pegajosa.",
+     "tip": "Se a massa escorrer da colher, junte um pouco de farinha."
+    },
+    {
+     "text": "Corte o bacon em cubos e frite até estalar. Guarde a gordura."
+    },
+    {
+     "text": "Passe a massa por um passador de spätzle para água a ferver com sal.",
+     "done": "Os nhoques vêm à superfície."
+    },
+    {
+     "text": "Escorra, envolva o queijo e cubra com bacon, um pouco de gordura e cebolinho."
+    }
+   ]
+  },
+  "borscht": {
+   "title": "Borscht ucraniano",
+   "description": "Sopa rubi que amanhã sabe ainda melhor.",
+   "steps": [
+    {
+     "text": "Cubra a carne com bastante água fria, ferva, retire a espuma e coza em lume brando.",
+     "done": "A carne está tenra ao garfo."
+    },
+    {
+     "text": "Rale a beterraba e a cenoura, corte a cebola e as batatas em cubos e a couve em juliana."
+    },
+    {
+     "text": "Refogue a cebola e a cenoura, junte a beterraba e o concentrado e estufe.",
+     "tip": "Um fio de vinagre ou limão mantém a cor."
+    },
+    {
+     "text": "Junte ao caldo as batatas e a couve, depois a base de beterraba. Coza."
+    },
+    {
+     "text": "Junte o alho esmagado, tape e deixe repousar."
+    },
+    {
+     "text": "Sirva quente com uma colher de natas azedas."
+    }
+   ]
+  },
+  "lentil_soup": {
+   "title": "Sopa de lentilhas vermelhas",
+   "description": "Barata, reconfortante e naturalmente vegana.",
+   "steps": [
+    {
+     "text": "Pique a cebola, as cenouras e o alho."
+    },
+    {
+     "text": "Amoleça os legumes no azeite e toste o concentrado."
+    },
+    {
+     "text": "Junte as lentilhas lavadas, cubra com água 3 cm acima e coza.",
+     "done": "As lentilhas desfizeram-se."
+    },
+    {
+     "text": "Triture e tempere com limão e sal.",
+     "tip": "Nunca encha o liquidificador até cima com sopa quente."
+    },
+    {
+     "text": "Sirva em taças com um fio de azeite."
+    }
+   ]
+  },
+  "greek_salad": {
+   "title": "Salada grega",
+   "description": "Crocante, salgada, fresca. Sem cozinhar.",
+   "steps": [
+    {
+     "text": "Corte os tomates e o pepino em pedaços e a cebola fina.",
+     "tip": "Demolhe a cebola 5 minutos em água fria para suavizar."
+    },
+    {
+     "text": "Misture o azeite com sumo de limão, sal e pimenta."
+    },
+    {
+     "text": "Envolva os legumes e as azeitonas no molho."
+    },
+    {
+     "text": "Coloque o feta inteiro por cima e sirva de imediato."
+    }
+   ]
+  }
+ }
+}

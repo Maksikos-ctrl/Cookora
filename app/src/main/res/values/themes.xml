@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="forest_deep">#1B4332</color>
+    <color name="cream">#F8F5EC</color>
+
+    <style name="Theme.Cookora" parent="Theme.AppCompat.DayNight.NoActionBar" />
+
+    <style name="Theme.Cookora.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/forest_deep</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Cookora</item>
+    </style>
+</resources>

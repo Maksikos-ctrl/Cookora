@@ -1,0 +1,331 @@
+{
+ "ingredients": {
+  "pasta": "Pâtes",
+  "noodles": "Nouilles aux œufs",
+  "mushrooms": "Champignons",
+  "cream": "Crème liquide",
+  "parmesan": "Parmesan",
+  "garlic": "Gousses d'ail",
+  "butter": "Beurre",
+  "parsley": "Persil",
+  "soy_sauce": "Sauce soja",
+  "chili": "Piment",
+  "spring_onion": "Oignon vert",
+  "sesame_oil": "Huile de sésame",
+  "honey": "Miel",
+  "cream_cheese": "Fromage frais",
+  "sugar": "Sucre",
+  "eggs": "Œufs",
+  "biscuits": "Biscuits au beurre",
+  "berries": "Fruits rouges",
+  "salmon": "Filet de saumon",
+  "lemon": "Citron",
+  "broccoli": "Brocoli",
+  "rice": "Riz",
+  "cherry_tomatoes": "Tomates cerises",
+  "olive_oil": "Huile d'olive",
+  "basil": "Basilic frais",
+  "chicken_breast": "Blanc de poulet",
+  "carrot": "Carotte",
+  "flour": "Farine de blé",
+  "milk": "Lait",
+  "spinach": "Pousses d'épinards",
+  "potatoes": "Pommes de terre",
+  "bryndza": "Bryndza",
+  "bacon": "Lard fumé",
+  "beetroot": "Betterave",
+  "cabbage": "Chou blanc",
+  "onion": "Oignon",
+  "beef": "Bœuf à mijoter",
+  "tomato_paste": "Concentré de tomate",
+  "sour_cream": "Crème aigre",
+  "red_lentils": "Lentilles corail",
+  "cucumber": "Concombre",
+  "feta": "Feta",
+  "olives": "Olives",
+  "oats": "Flocons d'avoine",
+  "banana": "Banane",
+  "yogurt": "Yaourt nature",
+  "tofu": "Tofu"
+ },
+ "recipes": {
+  "creamy_mushroom_pasta": {
+   "title": "Pâtes crémeuses aux champignons",
+   "description": "Crème soyeuse, champignons dorés et beaucoup de parmesan.",
+   "steps": [
+    {
+     "text": "Émincez les champignons, hachez finement l'ail et le persil."
+    },
+    {
+     "text": "Faites cuire les pâtes al dente dans l'eau bouillante bien salée.",
+     "tip": "Gardez une tasse d'eau de cuisson : l'amidon liera la sauce."
+    },
+    {
+     "text": "Faites fondre le beurre et dorez les champignons en une seule couche. Ajoutez l'ail la dernière minute.",
+     "done": "Les champignons sont dorés et le liquide évaporé."
+    },
+    {
+     "text": "Versez la crème, incorporez le parmesan et laissez frémir.",
+     "done": "La sauce nappe le dos d'une cuillère."
+    },
+    {
+     "text": "Mélangez les pâtes à la sauce, détendez avec l'eau de cuisson et parsemez de persil."
+    }
+   ]
+  },
+  "garlic_noodles": {
+   "title": "Nouilles épicées à l'ail",
+   "description": "Brillantes, sucrées et relevées. Prêtes en 20 minutes.",
+   "steps": [
+    {
+     "text": "Émincez finement l'ail, le piment et l'oignon vert.",
+     "tip": "Retirez les graines du piment pour un plat plus doux."
+    },
+    {
+     "text": "Faites cuire les nouilles, égouttez et gardez un peu d'eau."
+    },
+    {
+     "text": "Chauffez l'huile de sésame à feu doux-moyen et faites revenir l'ail et le piment.",
+     "done": "L'ail est blond et parfumé, pas brun."
+    },
+    {
+     "text": "Ajoutez la sauce soja et le miel, laissez réduire en glaçage."
+    },
+    {
+     "text": "Enrobez les nouilles de glaçage et parsemez d'oignon vert."
+    }
+   ]
+  },
+  "classic_cheesecake": {
+   "title": "Cheesecake classique",
+   "description": "Dense, velouté et couvert de fruits rouges.",
+   "steps": [
+    {
+     "text": "Écrasez les biscuits, mélangez au beurre fondu et tassez dans un moule chemisé."
+    },
+    {
+     "text": "Précuisez la base puis laissez refroidir."
+    },
+    {
+     "text": "Travaillez le fromage avec le sucre, ajoutez les œufs un à un et le zeste de citron.",
+     "tip": "Ingrédients à température ambiante et mélange lent : moins d'air, pas de fissures."
+    },
+    {
+     "text": "Versez sur la base et enfournez.",
+     "done": "Les bords sont pris, le centre tremble encore un peu."
+    },
+    {
+     "text": "Éteignez le four, laissez refroidir porte entrouverte, puis au moins 4 h au frais."
+    },
+    {
+     "text": "Garnissez de fruits et tranchez avec un couteau chaud et sec."
+    }
+   ]
+  },
+  "honey_salmon": {
+   "title": "Saumon au miel et à l'ail",
+   "description": "Saumon croustillant au glaçage sirupeux, riz et brocoli.",
+   "steps": [
+    {
+     "text": "Rincez le riz, couvrez du double d'eau et cuisez à couvert à feu doux."
+    },
+    {
+     "text": "Fouettez le miel, la sauce soja, l'ail râpé et le jus de citron."
+    },
+    {
+     "text": "Séchez le saumon et saisissez-le côté peau.",
+     "tip": "Ne le bougez pas : il se décolle seul quand la peau est croustillante."
+    },
+    {
+     "text": "Retournez, versez le glaçage et arrosez jusqu'à épaississement.",
+     "done": "S'effeuille à la fourchette, 63 °C à cœur."
+    },
+    {
+     "text": "Blanchissez le brocoli jusqu'à ce qu'il soit bien vert."
+    },
+    {
+     "text": "Servez sur le riz avec le brocoli et nappez du reste de glaçage."
+    }
+   ]
+  },
+  "cherry_tomato_pasta": {
+   "title": "Pâtes aux tomates cerises confites",
+   "description": "Six ingrédients, une poêle d'été.",
+   "steps": [
+    {
+     "text": "Cuisez les pâtes à l'eau salée et gardez une tasse d'eau."
+    },
+    {
+     "text": "Chauffez l'huile d'olive avec l'ail émincé."
+    },
+    {
+     "text": "Ajoutez les tomates cerises et cuisez jusqu'à ce qu'elles s'attendrissent.",
+     "tip": "Écrasez légèrement les tomates à la cuillère pour une sauce plus riche.",
+     "done": "Les peaux ont éclaté et une sauce s'est formée."
+    },
+    {
+     "text": "Ajoutez les pâtes avec un peu d'eau et mélangez jusqu'à ce que ça brille."
+    },
+    {
+     "text": "Ajoutez le basilic déchiré et le parmesan."
+    }
+   ]
+  },
+  "chicken_rice_bowl": {
+   "title": "Bol protéiné poulet et riz",
+   "description": "Parfait à préparer d'avance et riche en protéines.",
+   "steps": [
+    {
+     "text": "Cuisez le riz à couvert à feu doux puis laissez reposer."
+    },
+    {
+     "text": "Coupez d'abord les légumes, puis le poulet en dés sur une autre planche.",
+     "tip": "Lavez mains, couteau et planche après le poulet cru."
+    },
+    {
+     "text": "Chauffez l'huile et faites dorer le poulet à cœur.",
+     "done": "74 °C à cœur, vérifié au thermomètre."
+    },
+    {
+     "text": "Ajoutez légumes, ail et sauce soja, sautez en gardant du croquant."
+    },
+    {
+     "text": "Aérez le riz à la fourchette et dressez les bols."
+    }
+   ]
+  },
+  "fluffy_pancakes": {
+   "title": "Pancakes moelleux aux fruits rouges",
+   "description": "Une pile de week-end, miel et fruits rouges.",
+   "steps": [
+    {
+     "text": "Mélangez la farine, le sucre et une pincée de sel."
+    },
+    {
+     "text": "Séparez les œufs. Incorporez jaunes, lait et moitié du beurre fondu, puis les blancs en neige.",
+     "tip": "Ce sont les blancs qui font lever : incorporez délicatement."
+    },
+    {
+     "text": "Laissez reposer la pâte."
+    },
+    {
+     "text": "Beurrez la poêle, cuisez de petites louches 2 minutes, retournez et 1 minute de plus.",
+     "done": "Des bulles apparaissent et les bords deviennent mats."
+    },
+    {
+     "text": "Empilez, parsemez de fruits et arrosez de miel."
+    }
+   ]
+  },
+  "spinach_omelette": {
+   "title": "Omelette épinards et feta",
+   "description": "Un petit-déjeuner protéiné en moins de 15 minutes.",
+   "steps": [
+    {
+     "text": "Battez les œufs avec une pincée de sel et de poivre."
+    },
+    {
+     "text": "Faites fondre le beurre, faites tomber les épinards avec les tomates coupées et réservez."
+    },
+    {
+     "text": "Versez les œufs et ramenez doucement les bords vers le centre.",
+     "done": "Prise, sans œuf liquide."
+    },
+    {
+     "text": "Garnissez de légumes et de feta émiettée, pliez et servez."
+    }
+   ]
+  },
+  "bryndza_halusky": {
+   "title": "Halušky à la bryndza",
+   "description": "Plat national slovaque : gnocchis de pomme de terre, fromage de brebis, lard croustillant.",
+   "steps": [
+    {
+     "text": "Épluchez et râpez finement les pommes de terre."
+    },
+    {
+     "text": "Mélangez avec la farine, l'œuf et le sel pour une pâte collante.",
+     "tip": "Si la pâte coule de la cuillère, ajoutez un peu de farine."
+    },
+    {
+     "text": "Coupez le lard en dés et faites-le croustiller. Gardez la graisse."
+    },
+    {
+     "text": "Passez la pâte à travers une passoire à spätzle dans l'eau bouillante salée.",
+     "done": "Les halušky remontent à la surface."
+    },
+    {
+     "text": "Égouttez, incorporez la bryndza, garnissez de lard, d'un peu de graisse et d'oignon vert."
+    }
+   ]
+  },
+  "borscht": {
+   "title": "Bortsch ukrainien",
+   "description": "Une soupe rubis encore meilleure le lendemain.",
+   "steps": [
+    {
+     "text": "Couvrez le bœuf d'eau froide en abondance, portez à ébullition, écumez et laissez mijoter.",
+     "done": "La viande est fondante à la fourchette."
+    },
+    {
+     "text": "Râpez betterave et carotte, coupez oignon et pommes de terre en dés, émincez le chou."
+    },
+    {
+     "text": "Faites revenir oignon et carotte, ajoutez betterave et concentré, puis étuvez.",
+     "tip": "Un trait de vinaigre ou de citron garde la couleur vive."
+    },
+    {
+     "text": "Ajoutez au bouillon pommes de terre et chou, puis la base de betterave. Laissez mijoter."
+    },
+    {
+     "text": "Ajoutez l'ail écrasé, couvrez et laissez reposer hors du feu."
+    },
+    {
+     "text": "Servez chaud avec une cuillère de crème aigre."
+    }
+   ]
+  },
+  "lentil_soup": {
+   "title": "Soupe de lentilles corail",
+   "description": "Économique, réconfortante et naturellement végane.",
+   "steps": [
+    {
+     "text": "Hachez l'oignon, les carottes et l'ail."
+    },
+    {
+     "text": "Faites suer les légumes à l'huile d'olive puis torréfiez le concentré."
+    },
+    {
+     "text": "Ajoutez les lentilles rincées, couvrez d'eau à 3 cm au-dessus et laissez mijoter.",
+     "done": "Les lentilles sont complètement défaites."
+    },
+    {
+     "text": "Mixez et assaisonnez de jus de citron et de sel.",
+     "tip": "Ne remplissez jamais le mixeur à ras bord de soupe chaude."
+    },
+    {
+     "text": "Servez en bols avec un filet d'huile d'olive."
+    }
+   ]
+  },
+  "greek_salad": {
+   "title": "Salade grecque",
+   "description": "Croquante, salée, fraîche. Sans cuisson.",
+   "steps": [
+    {
+     "text": "Coupez tomates et concombre en morceaux, émincez l'oignon.",
+     "tip": "Trempez l'oignon 5 minutes dans l'eau froide pour l'adoucir."
+    },
+    {
+     "text": "Émulsionnez l'huile d'olive, le citron, le sel et le poivre."
+    },
+    {
+     "text": "Mélangez légumes et olives avec la vinaigrette."
+    },
+    {
+     "text": "Posez la feta en un seul morceau et servez aussitôt."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,331 @@
+{
+ "ingredients": {
+  "pasta": "Tészta",
+  "noodles": "Tojásos tészta",
+  "mushrooms": "Csiperkegomba",
+  "cream": "Főzőtejszín",
+  "parmesan": "Parmezán",
+  "garlic": "Fokhagymagerezd",
+  "butter": "Vaj",
+  "parsley": "Petrezselyem",
+  "soy_sauce": "Szójaszósz",
+  "chili": "Csilipaprika",
+  "spring_onion": "Újhagyma",
+  "sesame_oil": "Szezámolaj",
+  "honey": "Méz",
+  "cream_cheese": "Krémsajt",
+  "sugar": "Cukor",
+  "eggs": "Tojás",
+  "biscuits": "Vajas keksz",
+  "berries": "Bogyós gyümölcs",
+  "salmon": "Lazacfilé",
+  "lemon": "Citrom",
+  "broccoli": "Brokkoli",
+  "rice": "Rizs",
+  "cherry_tomatoes": "Koktélparadicsom",
+  "olive_oil": "Olívaolaj",
+  "basil": "Friss bazsalikom",
+  "chicken_breast": "Csirkemell",
+  "carrot": "Sárgarépa",
+  "flour": "Finomliszt",
+  "milk": "Tej",
+  "spinach": "Bébispenót",
+  "potatoes": "Burgonya",
+  "bryndza": "Juhtúró",
+  "bacon": "Füstölt szalonna",
+  "beetroot": "Cékla",
+  "cabbage": "Fejes káposzta",
+  "onion": "Vöröshagyma",
+  "beef": "Marhalábszár",
+  "tomato_paste": "Sűrített paradicsom",
+  "sour_cream": "Tejföl",
+  "red_lentils": "Vöröslencse",
+  "cucumber": "Uborka",
+  "feta": "Feta",
+  "olives": "Olívabogyó",
+  "oats": "Zabpehely",
+  "banana": "Banán",
+  "yogurt": "Natúr joghurt",
+  "tofu": "Tofu"
+ },
+ "recipes": {
+  "creamy_mushroom_pasta": {
+   "title": "Krémes gombás tészta",
+   "description": "Selymes tejszín, aranybarna gomba és bőséges parmezán.",
+   "steps": [
+    {
+     "text": "Szeleteld fel a gombát, aprítsd finomra a fokhagymát és a petrezselymet."
+    },
+    {
+     "text": "Főzd a tésztát al dentére jól sózott, forrásban lévő vízben.",
+     "tip": "Tegyél félre egy csésze főzővizet, a keményítő összefogja a szószt."
+    },
+    {
+     "text": "Olvaszd fel a vajat, és pirítsd a gombát egy rétegben. Az utolsó percben add hozzá a fokhagymát.",
+     "done": "A gomba aranybarna, és a leve elpárolgott."
+    },
+    {
+     "text": "Öntsd hozzá a tejszínt, keverd bele a parmezánt, és gyöngyöztesd.",
+     "done": "A szósz bevonja a kanál hátát."
+    },
+    {
+     "text": "Forgasd össze a tésztát a szósszal, lazítsd főzővízzel, és szórd meg petrezselyemmel."
+    }
+   ]
+  },
+  "garlic_noodles": {
+   "title": "Csípős fokhagymás tészta",
+   "description": "Fényes, édes és csípős. 20 perc alatt az asztalon.",
+   "steps": [
+    {
+     "text": "Szeleteld vékonyra a fokhagymát, a csilit és az újhagymát.",
+     "tip": "Enyhébb ízhez távolítsd el a csili magjait."
+    },
+    {
+     "text": "Főzd ki a tésztát, szűrd le, és tarts meg egy kevés vizet."
+    },
+    {
+     "text": "Mérsékelt lángon melegítsd fel a szezámolajat, és finoman pirítsd meg a fokhagymát és a csilit.",
+     "done": "A fokhagyma halvány aranyszínű és illatos, nem barna."
+    },
+    {
+     "text": "Add hozzá a szójaszószt és a mézet, és forrald mázzá."
+    },
+    {
+     "text": "Forgasd meg a tésztát a mázban, és szórd meg újhagymával."
+    }
+   ]
+  },
+  "classic_cheesecake": {
+   "title": "Klasszikus sajttorta",
+   "description": "Tömör, bársonyos, friss bogyós gyümölccsel.",
+   "steps": [
+    {
+     "text": "Törd össze a kekszet, keverd el az olvasztott vajjal, és nyomkodd kibélelt formába."
+    },
+    {
+     "text": "Süsd elő az alapot, majd hagyd kihűlni."
+    },
+    {
+     "text": "Keverd ki a krémsajtot a cukorral, majd egyenként add hozzá a tojásokat és a citromhéjat.",
+     "tip": "Szobahőmérsékletű alapanyagokkal, lassan keverj: kevesebb levegő, kevesebb repedés."
+    },
+    {
+     "text": "Öntsd az alapra, és süsd meg.",
+     "done": "A széle megszilárdult, a közepe még enyhén remeg."
+    },
+    {
+     "text": "Kapcsold ki a sütőt, hagyd hűlni résnyire nyitott ajtónál, majd hűtsd legalább 4 órát."
+    },
+    {
+     "text": "Díszítsd gyümölccsel, és forró, száraz késsel szeleteld."
+    }
+   ]
+  },
+  "honey_salmon": {
+   "title": "Mézes-fokhagymás lazac",
+   "description": "Ropogós lazac ragacsos mázban, rizzsel és brokkolival.",
+   "steps": [
+    {
+     "text": "Öblítsd át a rizst, önts rá kétszeres vizet, és fedő alatt, kis lángon főzd."
+    },
+    {
+     "text": "Keverd össze a mézet, a szójaszószt, a reszelt fokhagymát és a citromlevet."
+    },
+    {
+     "text": "Töröld szárazra a lazacot, és süsd a bőrös felén.",
+     "tip": "Ne mozgasd: ha ropogós, magától elválik."
+    },
+    {
+     "text": "Fordítsd meg, öntsd rá a mázat, és locsolgasd, amíg besűrűsödik.",
+     "done": "Villával könnyen szétválik, a legvastagabb részén 63 °C."
+    },
+    {
+     "text": "Blansírozd a brokkolit élénkzöldre."
+    },
+    {
+     "text": "Tálald rizsen, brokkolival, a maradék mázzal meglocsolva."
+    }
+   ]
+  },
+  "cherry_tomato_pasta": {
+   "title": "Koktélparadicsomos tészta",
+   "description": "Hat hozzávaló, egy serpenyőnyi nyár.",
+   "steps": [
+    {
+     "text": "Főzd meg a tésztát sós vízben, és tegyél félre egy csésze vizet."
+    },
+    {
+     "text": "Melegítsd fel az olívaolajat a szeletelt fokhagymával."
+    },
+    {
+     "text": "Add hozzá a paradicsomot, és süsd, amíg puhulni kezd.",
+     "tip": "Kanállal nyomkodd össze kissé a paradicsomot, gazdagabb lesz a szósz.",
+     "done": "A héjuk felrepedt, és szósz képződött."
+    },
+    {
+     "text": "Add hozzá a tésztát egy kevés vízzel, és forgasd fényesre."
+    },
+    {
+     "text": "Tépkedd rá a bazsalikomot, és szórd meg parmezánnal."
+    }
+   ]
+  },
+  "chicken_rice_bowl": {
+   "title": "Fehérjedús csirkés rizstál",
+   "description": "Előre elkészíthető és tele van fehérjével.",
+   "steps": [
+    {
+     "text": "Főzd a rizst fedő alatt, kis lángon, majd pihentesd."
+    },
+    {
+     "text": "Előbb a zöldséget vágd fel, majd külön deszkán kockázd fel a csirkét.",
+     "tip": "Nyers csirke után mosd meg a kezed, a kést és a deszkát."
+    },
+    {
+     "text": "Hevítsd fel az olajat, és süsd a csirkét pirosra, teljesen átsütve.",
+     "done": "Belül 74 °C, hőmérővel ellenőrizve."
+    },
+    {
+     "text": "Add hozzá a zöldséget, a fokhagymát és a szójaszószt, és pirítsd roppanósra."
+    },
+    {
+     "text": "Lazítsd fel a rizst villával, és állítsd össze a tálakat."
+    }
+   ]
+  },
+  "fluffy_pancakes": {
+   "title": "Pihe-puha palacsinta gyümölccsel",
+   "description": "Lusta hétvégi torony mézzel és gyümölccsel.",
+   "steps": [
+    {
+     "text": "Keverd össze a lisztet, a cukrot és egy csipet sót."
+    },
+    {
+     "text": "Válaszd szét a tojásokat. Keverd a liszthez a sárgáját, a tejet és a vaj felét, majd forgasd bele a felvert fehérjét.",
+     "tip": "A tojáshab emeli meg: forgasd, ne keverd."
+    },
+    {
+     "text": "Pihentesd a tésztát."
+    },
+    {
+     "text": "Vajazd ki a serpenyőt, süsd a kis adagokat kb. 2 percig, fordítsd meg, és még 1 percig.",
+     "done": "Buborékok jelennek meg, a széle matt."
+    },
+    {
+     "text": "Rakd egymásra, szórd meg gyümölccsel, és csorgasd meg mézzel."
+    }
+   ]
+  },
+  "spinach_omelette": {
+   "title": "Spenótos-fetás omlett",
+   "description": "Fehérjedús reggeli 15 percen belül.",
+   "steps": [
+    {
+     "text": "Verd fel a tojást egy csipet sóval és borssal."
+    },
+    {
+     "text": "Olvaszd fel a vajat, fonnyaszd meg a spenótot a félbevágott paradicsommal, és tedd félre."
+    },
+    {
+     "text": "Öntsd bele a tojást, és óvatosan húzd a szélét középre.",
+     "done": "Megszilárdult, nincs folyós tojás."
+    },
+    {
+     "text": "Töltsd meg a zöldséggel és morzsolt fetával, hajtsd félbe, és tálald."
+    }
+   ]
+  },
+  "bryndza_halusky": {
+   "title": "Juhtúrós sztrapacska",
+   "description": "Szlovákia nemzeti étele: burgonyás galuska, juhtúró, ropogós szalonna.",
+   "steps": [
+    {
+     "text": "Hámozd meg és reszeld finomra a burgonyát."
+    },
+    {
+     "text": "Keverd össze liszttel, tojással és sóval ragacsos tésztává.",
+     "tip": "Ha a tészta lefolyik a kanálról, adj hozzá egy kis lisztet."
+    },
+    {
+     "text": "Kockázd fel a szalonnát, és süsd ropogósra. A zsírját tartsd meg."
+    },
+    {
+     "text": "Szaggasd a tésztát galuskaszaggatón át forrásban lévő sós vízbe.",
+     "done": "A galuskák feljönnek a víz tetejére."
+    },
+    {
+     "text": "Szűrd le, keverd bele a juhtúrót, és tedd rá a szalonnát, kevés zsírt és újhagymát."
+    }
+   ]
+  },
+  "borscht": {
+   "title": "Ukrán borscs",
+   "description": "Rubinvörös leves, holnap még finomabb.",
+   "steps": [
+    {
+     "text": "Öntsd fel a húst bőséges hideg vízzel, forrald fel, habozd le, és gyöngyöztesd.",
+     "done": "A hús villával puha."
+    },
+    {
+     "text": "Reszeld le a céklát és a répát, kockázd fel a hagymát és a burgonyát, gyaluld le a káposztát."
+    },
+    {
+     "text": "Pirítsd meg a hagymát és a répát, add hozzá a céklát és a paradicsomot, és párold.",
+     "tip": "Egy csepp ecet vagy citrom megőrzi a színét."
+    },
+    {
+     "text": "Tedd a levesbe a burgonyát és a káposztát, majd a céklás alapot. Főzd tovább."
+    },
+    {
+     "text": "Keverd bele a zúzott fokhagymát, fedd le, és pihentesd."
+    },
+    {
+     "text": "Forrón, egy kanál tejföllel tálald."
+    }
+   ]
+  },
+  "lentil_soup": {
+   "title": "Vöröslencse-leves",
+   "description": "Olcsó, melengető és természetesen vegán.",
+   "steps": [
+    {
+     "text": "Aprítsd fel a hagymát, a répát és a fokhagymát."
+    },
+    {
+     "text": "Párold puhára a zöldséget olívaolajon, majd pirítsd meg a paradicsomot."
+    },
+    {
+     "text": "Add hozzá az átöblített lencsét, önts rá annyi vizet, hogy 3 cm-rel ellepje, és főzd.",
+     "done": "A lencse teljesen szétfőtt."
+    },
+    {
+     "text": "Turmixold simára, ízesítsd citromlével és sóval.",
+     "tip": "Soha ne töltsd színültig a turmixgépet forró levessel."
+    },
+    {
+     "text": "Merd tálakba, és csorgasd meg olívaolajjal."
+    }
+   ]
+  },
+  "greek_salad": {
+   "title": "Görög saláta",
+   "description": "Ropogós, sós, friss. Főzés nélkül.",
+   "steps": [
+    {
+     "text": "Vágd darabokra a paradicsomot és az uborkát, a hagymát vékonyra.",
+     "tip": "Áztasd a hagymát 5 percig hideg vízben, enyhébb lesz."
+    },
+    {
+     "text": "Keverd ki az olívaolajat citromlével, sóval és borssal."
+    },
+    {
+     "text": "Forgasd össze a zöldséget és az olívát az öntettel."
+    },
+    {
+     "text": "Tedd a tetejére egyben a fetát, és azonnal tálald."
+    }
+   ]
+  }
+ }
+}
