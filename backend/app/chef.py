@@ -6,7 +6,9 @@ from collections.abc import AsyncIterator
 from functools import lru_cache
 from typing import TypeVar
 
-import anthropic
+import httpx2
+from google import genai
+from google.genai import types
 from pydantic import BaseModel, ValidationError
 
 from .config import get_settings
@@ -23,9 +25,6 @@ from .schemas import (
 
 log = logging.getLogger(__name__)
 Output = TypeVar("Output", bound=BaseModel)
-
-# If a safety classifier declines a harmless cooking question, the API retries it on another model.
-FALLBACK_BETA = "server-side-fallback-2026-07-01"
 
 SAFETY = """Food safety rules:
 - Never judge from a photo whether meat, poultry, fish, eggs or mushrooms are safe to eat. Say that a photo cannot
@@ -50,13 +49,13 @@ class ChefError(Exception):
 
 
 @lru_cache
-def client() -> anthropic.AsyncAnthropic:
-    # An empty key would shadow other credential sources, so pass None and let the SDK resolve them.
-    return anthropic.AsyncAnthropic(api_key=get_settings().anthropic_api_key or None)
+def client() -> genai.Client:
+    options = types.HttpOptions(timeout=120_000, retry_options=types.HttpRetryOptions(attempts=3))
+    return genai.Client(api_key=get_settings().gemini_api_key, http_options=options)
 
 
-def image_block(image: Image) -> dict:
-    return {"type": "image", "source": {"type": "base64", "media_type": image.media_type, "data": image.data}}
+def image_part(image: Image) -> dict:
+    return {"inline_data": {"mime_type": image.media_type, "data": image.data}}
 
 
 def app_data(context: ChefContext) -> str:
@@ -65,47 +64,54 @@ def app_data(context: ChefContext) -> str:
     return f"<app_data>{payload}</app_data>\nAnswer in the language with code: {context.language}"
 
 
+async def generate(contents: list[dict], **config) -> AsyncIterator[str]:
+    """Streams the answer and raises ChefError unless the model finished it normally."""
+    finish_reason = None
+    try:
+        stream = await client().aio.models.generate_content_stream(
+            model=get_settings().gemini_model, contents=contents, config=config
+        )
+        async for chunk in stream:
+            if chunk.text:
+                yield chunk.text
+            if chunk.candidates and chunk.candidates[0].finish_reason:
+                finish_reason = chunk.candidates[0].finish_reason
+    except httpx2.HTTPError as error:
+        log.error("AI connection failed: %s", type(error).__name__)
+        raise ChefError("connection_failed") from error
+    if finish_reason != types.FinishReason.STOP:
+        # A blocked prompt has no candidates and therefore no finish reason.
+        raise ChefError(finish_reason.value if finish_reason else "blocked")
+
+
 async def chat(request: ChatRequest) -> AsyncIterator[str]:
-    messages = []
+    contents = []
     for turn in request.turns:
-        content = [image_block(turn.image)] if turn.image else []
-        content.append({"type": "text", "text": turn.text or "What do you see?"})
-        messages.append({"role": turn.role, "content": content})
-    messages[-1]["content"].insert(0, {"type": "text", "text": app_data(request.context)})
+        parts = [image_part(turn.image)] if turn.image else []
+        parts.append({"text": turn.text or "What do you see?"})
+        contents.append({"role": "model" if turn.role == "assistant" else "user", "parts": parts})
+    contents[-1]["parts"].insert(0, {"text": app_data(request.context)})
 
-    async with client().beta.messages.stream(
-        model=get_settings().anthropic_model,
-        max_tokens=16000,
-        system=CHEF,
-        messages=messages,
-        output_config={"effort": "low"},
-        betas=[FALLBACK_BETA],
-        fallbacks="default",
-    ) as stream:
-        async for text in stream.text_stream:
-            yield text
-        final = await stream.get_final_message()
-    if final.stop_reason != "end_turn":
-        raise ChefError(final.stop_reason)
+    answer = generate(
+        contents,
+        system_instruction=CHEF,
+        max_output_tokens=16000,
+        thinking_config={"thinking_level": "low"},
+    )
+    async for text in answer:
+        yield text
 
 
-async def structured(system: str, content: list[dict], output: type[Output], effort: str) -> Output:
-    async with client().beta.messages.stream(
-        model=get_settings().anthropic_model,
-        max_tokens=32000,
-        system=f"{system}\n\n{SAFETY}",
-        messages=[{"role": "user", "content": content}],
-        output_config={
-            "effort": effort,
-            "format": {"type": "json_schema", "schema": anthropic.transform_schema(output)},
-        },
-        betas=[FALLBACK_BETA],
-        fallbacks="default",
-    ) as stream:
-        final = await stream.get_final_message()
-    if final.stop_reason != "end_turn":
-        raise ChefError(final.stop_reason)
-    text = next((block.text for block in reversed(final.content) if block.type == "text"), "")
+async def structured(system: str, parts: list[dict], output: type[Output], thinking_level: str) -> Output:
+    answer = generate(
+        [{"role": "user", "parts": parts}],
+        system_instruction=f"{system}\n\n{SAFETY}",
+        max_output_tokens=32000,
+        thinking_config={"thinking_level": thinking_level},
+        response_mime_type="application/json",
+        response_json_schema=output.model_json_schema(),
+    )
+    text = "".join([part async for part in answer])
     try:
         return output.model_validate_json(text)
     except ValidationError as error:
@@ -122,8 +128,8 @@ async def generate_recipe(request: RecipeRequest) -> GeneratedRecipe:
     )
     limits = request.model_dump(exclude={"context"}, exclude_none=True)
     payload = json.dumps(limits, ensure_ascii=False).replace("<", "\\u003c")
-    content = [{"type": "text", "text": f"<app_data>{payload}</app_data>\n{app_data(request.context)}"}]
-    return await structured(system, content, GeneratedRecipe, "medium")
+    parts = [{"text": f"<app_data>{payload}</app_data>\n{app_data(request.context)}"}]
+    return await structured(system, parts, GeneratedRecipe, "medium")
 
 
 async def detect_ingredients(request: VisionRequest) -> DetectedIngredients:
@@ -133,11 +139,11 @@ async def detect_ingredients(request: VisionRequest) -> DetectedIngredients:
         "The user confirms every item, so do not guess at things you cannot see."
     )
     known = json.dumps(request.known_ingredients, ensure_ascii=False).replace("<", "\\u003c")
-    content = [
-        image_block(request.image),
-        {"type": "text", "text": f"<app_data>{known}</app_data>\nWrite names in language: {request.language}"},
+    parts = [
+        image_part(request.image),
+        {"text": f"<app_data>{known}</app_data>\nWrite names in language: {request.language}"},
     ]
-    return await structured(system, content, DetectedIngredients, "low")
+    return await structured(system, parts, DetectedIngredients, "low")
 
 
 async def review_dish(request: VisionRequest) -> DishReview:
@@ -147,8 +153,8 @@ async def review_dish(request: VisionRequest) -> DishReview:
         "improvements for next time. If the photo shows no food, set is_food to false and all scores to 0."
     )
     recipe = json.dumps(request.recipe or "", ensure_ascii=False).replace("<", "\\u003c")
-    content = [
-        image_block(request.image),
-        {"type": "text", "text": f"<app_data>{recipe}</app_data>\nAnswer in language: {request.language}"},
+    parts = [
+        image_part(request.image),
+        {"text": f"<app_data>{recipe}</app_data>\nAnswer in language: {request.language}"},
     ]
-    return await structured(system, content, DishReview, "medium")
+    return await structured(system, parts, DishReview, "medium")

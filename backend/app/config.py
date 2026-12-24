@@ -8,9 +8,8 @@ class Settings(BaseSettings):
 
     database_url: str = "postgresql+psycopg://cookora:cookora@localhost:5432/cookora"
 
-    # Read by the Anthropic SDK itself; kept here only to report whether AI is available.
-    anthropic_api_key: str = ""
-    anthropic_model: str = "claude-opus-5-6"
+    gemini_api_key: str = ""
+    gemini_model: str = "gemini-3.8-flash"
     ai_daily_limit: int = 100
 
     google_maps_api_key: str = ""
