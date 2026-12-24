@@ -27,6 +27,8 @@ import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.core.content.edit
+import com.cookora.BuildConfig
 import com.cookora.R
 import com.cookora.ui.theme.LocalMotion
 import com.google.android.filament.EntityManager
@@ -102,7 +104,9 @@ private fun Model3d(
     var failed by remember { mutableStateOf(false) }
     var visible by remember(asset) { mutableStateOf(false) }
 
-    if (enabled) {
+    val use3d = enabled && remember { CrashGuard.allows3d(context) }
+
+    if (use3d) {
         LaunchedEffect(asset) {
             bytes = withContext(Dispatchers.IO) { context.assets.open("models/$asset.glb").use { it.readBytes() } }
         }
@@ -110,13 +114,19 @@ private fun Model3d(
 
     Box(modifier.semantics { contentDescription?.let { this.contentDescription = it } }) {
         // The picture stays until the first 3D frame is ready, so there is never an empty hole.
-        if (!visible || !enabled || failed) {
+        if (!visible || !use3d || failed) {
             Image(painterResource(still), null, Modifier.matchParentSize(), contentScale = ContentScale.Fit)
         }
         val data = bytes
-        if (enabled && !failed && data != null) {
+        if (use3d && !failed && data != null) {
             val scene = remember(asset) {
-                runCatching { FilamentScene(context, data, camera, interactive, spin) { visible = true } }
+                CrashGuard.starting(context)
+                runCatching {
+                    FilamentScene(context, data, camera, interactive, spin) {
+                        CrashGuard.succeeded(context)
+                        visible = true
+                    }
+                }
                     .onFailure { Log.w("Model3d", "3D is unavailable, showing a picture", it) }
                     .getOrNull()
             }
@@ -140,6 +150,29 @@ private fun Model3d(
             }
         }
     }
+}
+
+/**
+ * A broken graphics driver kills the whole process and cannot be caught. When the app has died twice in a row before
+ * the first 3D frame, this version of the app shows pictures instead.
+ */
+private object CrashGuard {
+    private const val MAX_ATTEMPTS = 2
+    private const val KEY = "attempts_${BuildConfig.VERSION_CODE}"
+    private var counted = false
+
+    private fun store(context: Context) = context.getSharedPreferences("graphics", Context.MODE_PRIVATE)
+
+    fun allows3d(context: Context): Boolean = counted || store(context).getInt(KEY, 0) < MAX_ATTEMPTS
+
+    /** Written to disk at once, because the next line may be the last one that runs. */
+    fun starting(context: Context) {
+        if (counted) return
+        counted = true
+        store(context).edit(commit = true) { putInt(KEY, store(context).getInt(KEY, 0) + 1) }
+    }
+
+    fun succeeded(context: Context) = store(context).edit { remove(KEY) }
 }
 
 /** Owns one Filament viewer. [ModelViewer] frees all native resources itself when its view is detached. */
