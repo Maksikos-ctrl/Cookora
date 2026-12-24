@@ -1,0 +1,54 @@
+Photographs of the dishes (app/src/main/res/drawable-nodpi/photo_*.webp)
+
+Published on Unsplash and used under the Unsplash License: https://unsplash.com/license
+Cropped to a square and converted to WebP.
+
+shakshuka: Yoav Aziz, https://unsplash.com/photos/422N7Nwq5XY
+syrniki: Valeriya Avdeeva, https://unsplash.com/photos/zoCJUIiu32Y
+overnight_oats: Alisha Hieb, https://unsplash.com/photos/LzrMzmVWhJw
+avocado_toast: Imad 786, https://unsplash.com/photos/w1NiWDrp68M
+french_toast: Joseph Gonzalez, https://unsplash.com/photos/zcUgjyqEwe8
+crepes: Svitlana, https://unsplash.com/photos/0MuOPAOFjrc
+apple_porridge: K8, https://unsplash.com/photos/4zG050fMarw
+smoothie_bowl: Vicky Ng, https://unsplash.com/photos/yIh0i6TYGrs
+chicken_noodle_soup: Karolina Kołodziejczak, https://unsplash.com/photos/-m0du_taY4g
+tomato_soup: Karolina Kołodziejczak, https://unsplash.com/photos/x7hMzWxZa78
+pumpkin_soup: Cala, https://unsplash.com/photos/w6ftFbPCs9I
+mushroom_soup: Choi sungwoo, https://unsplash.com/photos/4kFexr8iJuU
+beef_goulash: Laura Ohlman, https://unsplash.com/photos/y_7KLDoPlAc
+pork_ramen: Anna Jakutajc-Wojtalik, https://unsplash.com/photos/NHEL1M1Cv-A
+carbonara: Rob Wicks, https://unsplash.com/photos/fDLBn8X_IlU
+bolognese: Homescreenify, https://unsplash.com/photos/sA3wymYqyaI
+lasagna: Karolina Kołodziejczak, https://unsplash.com/photos/OSMAK8b74ls
+pizza_margherita: Aurélien Lemasson-Théobald, https://unsplash.com/photos/x00CzBt4Dfk
+mushroom_risotto: Corryn Burtenshaw, https://unsplash.com/photos/MT_aSIwT-wU
+chicken_curry: Raman, https://unsplash.com/photos/sqcH2q7lkvo
+egg_fried_rice: Christopher Alvarenga, https://unsplash.com/photos/rQX9eVpSFz8
+beef_tacos: Tai's Captures, https://unsplash.com/photos/JiRSy0GfqPA
+cheeseburger: amirali mirhashemian, https://unsplash.com/photos/MNHQqLNEvow
+chili_con_carne: Leanna Myers, https://unsplash.com/photos/omP-kDbTc8w
+roast_chicken: Cisco Lin, https://unsplash.com/photos/YMkX5NjURhk
+schnitzel: Mark König, https://unsplash.com/photos/MyfbM2QYF4o
+chicken_souvlaki: Mario Verduzco, https://unsplash.com/photos/_wDfBXHIjtY
+varenyky: Victoria Shes, https://unsplash.com/photos/mr1o568mdEc
+holubtsi: Karolina Kołodziejczak, https://unsplash.com/photos/pgOIplh_jcg
+deruny: tommao wang, https://unsplash.com/photos/Dut3u5zJ0vE
+ratatouille: Marjan Sadeghi, https://unsplash.com/photos/3vDJ--i7w88
+stuffed_peppers: Compagnons, https://unsplash.com/photos/OWVF8-s-RYs
+hummus: Ludovic Avice, https://unsplash.com/photos/yr-sW_x9aHk
+caesar_salad: Monika Grabkowska, https://unsplash.com/photos/pCxJvSeSB5A
+brownies: Anna Przepiorka, https://unsplash.com/photos/LjtviHokbr4
+apple_pie: stephanie monfette, https://unsplash.com/photos/FdqwmqKudOs
+tiramisu: Jay, https://unsplash.com/photos/Rjc0kwgs1ps
+banana_bread: Cody Chan, https://unsplash.com/photos/a0fBbS8RZAo
+creamy_mushroom_pasta: engin akyurt, https://unsplash.com/photos/o7KD3rwAcVI
+garlic_noodles: Mustafa Fatemi, https://unsplash.com/photos/pT_xSJPAW-4
+classic_cheesecake: Kelsey Todd, https://unsplash.com/photos/O5_Y3BmTl5Y
+honey_salmon: Camara Negra, https://unsplash.com/photos/RZV1-tNbHy4
+cherry_tomato_pasta: Filipp Romanovski, https://unsplash.com/photos/4HnWRpLmRKk
+chicken_rice_bowl: James Frewin, https://unsplash.com/photos/CzD0EHabuzE
+fluffy_pancakes: Tatiana Rodriguez, https://unsplash.com/photos/iuKj0rRRddA
+spinach_omelette: Melissia Ohol, https://unsplash.com/photos/ll--JgIgKb8
+borscht: Anna Bratiychuk, https://unsplash.com/photos/fgc7Ulvmn-0
+lentil_soup: Jezebel Rose, https://unsplash.com/photos/KGw62KtHzxA
+greek_salad: Loes Klinker, https://unsplash.com/photos/JXcgx_U7eh4

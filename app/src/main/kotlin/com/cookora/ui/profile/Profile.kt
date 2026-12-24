@@ -328,7 +328,7 @@ private fun DiaryRow(entry: DiaryEntry, recipe: Recipe?, onClick: () -> Unit, mo
             val frame = Modifier.size(84.dp).clip(MaterialTheme.shapes.medium)
             when {
                 entry.photoPath != null -> AsyncImage(entry.photoPath, null, frame, contentScale = ContentScale.Crop)
-                recipe != null -> DishImage(recipe, frame.background(dishBrush(recipe)).padding(4.dp))
+                recipe != null -> DishImage(recipe, frame.background(dishBrush(recipe)), 4.dp)
                 else -> Box(frame.background(MaterialTheme.colorScheme.surfaceVariant), Alignment.Center) { Text("🍽️") }
             }
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {

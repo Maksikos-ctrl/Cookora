@@ -138,6 +138,9 @@
     <string name="nothing_missing">У вас уже все є</string>
     <string name="start_cooking">Почати готувати</string>
     <string name="rotate_hint">Проведіть, щоб повернути</string>
+    <string name="show_3d">Показати в 3D</string>
+    <string name="show_photo">Показати фото</string>
+    <string name="photo_credit">Фото: %1$s / Unsplash</string>
     <string name="ai_recipe">Рецепт від ШІ: перевірте кількість і алергени</string>
     <string name="step_of">Крок %1$d з %2$d</string>
     <string name="tip">Порада</string>

@@ -138,6 +138,9 @@
     <string name="nothing_missing">Já tem tudo</string>
     <string name="start_cooking">Começar a cozinhar</string>
     <string name="rotate_hint">Arraste para rodar</string>
+    <string name="show_3d">Ver em 3D</string>
+    <string name="show_photo">Ver a foto</string>
+    <string name="photo_credit">Foto: %1$s / Unsplash</string>
     <string name="ai_recipe">Receita de IA: verifique quantidades e alergénios</string>
     <string name="step_of">Passo %1$d de %2$d</string>
     <string name="tip">Dica</string>

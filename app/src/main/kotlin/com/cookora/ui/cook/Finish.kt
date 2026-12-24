@@ -80,6 +80,7 @@ import com.cookora.ui.components.PrimaryButton
 import com.cookora.ui.components.ProgressRing
 import com.cookora.ui.components.SecondaryButton
 import com.cookora.ui.components.dishBrush
+import com.cookora.ui.components.dishPhoto
 import com.cookora.ui.messageRes
 import com.cookora.ui.theme.Brand
 import com.cookora.ui.theme.LocalMotion
@@ -269,7 +270,8 @@ private fun DishCard(recipe: Recipe, photo: String?, rating: Int, score: Int?, m
         if (photo != null) {
             AsyncImage(photo, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
         } else {
-            DishImage(recipe, Modifier.fillMaxWidth().aspectRatio(1f).padding(20.dp))
+            val frame = if (dishPhoto(recipe.id) != null) Modifier.fillMaxSize() else Modifier.fillMaxWidth().aspectRatio(1f)
+            DishImage(recipe, frame, 20.dp)
         }
         Box(Modifier.fillMaxSize().background(Brush.verticalGradient(0.5f to Color.Transparent, 1f to Brand.Ink.copy(alpha = 0.92f))))
         Column(Modifier.align(Alignment.BottomStart).padding(24.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {

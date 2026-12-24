@@ -28,7 +28,7 @@ An AI cooking companion for Android. Pick a dish, shop for it, cook it step by s
 
 ## Features
 
-- **Recipes** with 3D dishes, nutrition, and portions and cost that recalculate together
+- **50 recipes** with photos, nutrition, and portions and cost that recalculate together
 - **Step-by-step cooking** with timers, spoken instructions and voice commands
 - **AI chef** for chat, new recipes, recognising ingredients in a photo and feedback on your dish
 - **Smart fridge** with expiry dates and barcode scanning
@@ -245,9 +245,9 @@ A release needs an HTTPS backend and Firebase, because the developer token is ne
 - **Meat safety is never judged from a photo.** The app recommends a thermometer.
 - **Allergen settings** hide dishes from recommendations and the menu. Always check the label of packaged food.
 - **Photos stay on the phone** and are not synced. They leave it only when you send one for analysis or share it.
-- **Dish pictures** are renders of the project's own 3D models, not photographs.
+- **Dish photos** show the same dish cooked by someone else, so details can differ from the recipe. Bryndzové halušky has only a 3D render, and the first 12 dishes can also be viewed in 3D.
 - **Before publishing**, have native speakers review the translations and add your own privacy policy.
 
-## Fonts
+## Fonts and photos
 
-Manrope and Source Serif are distributed under the OFL. The license texts are in [`licenses`](licenses).
+Manrope and Source Serif are distributed under the OFL. Dish photos come from Unsplash under the [Unsplash License](https://unsplash.com/license). The license texts and the list of photographers are in [`licenses`](licenses).

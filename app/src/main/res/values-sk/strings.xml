@@ -138,6 +138,9 @@
     <string name="nothing_missing">Všetko už máte</string>
     <string name="start_cooking">Začať variť</string>
     <string name="rotate_hint">Otáčajte ťahaním</string>
+    <string name="show_3d">Zobraziť v 3D</string>
+    <string name="show_photo">Zobraziť fotku</string>
+    <string name="photo_credit">Foto: %1$s / Unsplash</string>
     <string name="ai_recipe">AI recept: množstvá a alergény si overte</string>
     <string name="step_of">Krok %1$d z %2$d</string>
     <string name="tip">Tip</string>

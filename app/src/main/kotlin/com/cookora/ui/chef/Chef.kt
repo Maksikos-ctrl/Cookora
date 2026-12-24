@@ -295,7 +295,7 @@ private fun ChatRecipe(recipe: Recipe, onClick: () -> Unit) {
             .clickable(role = Role.Button, onClick = onClick),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        DishImage(recipe, Modifier.background(dishBrush(recipe)).size(100.dp).padding(6.dp))
+        DishImage(recipe, Modifier.background(dishBrush(recipe)).size(100.dp), 6.dp)
         Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text(recipe.title, style = MaterialTheme.typography.titleSmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
             Tag(stringResource(R.string.minutes_short, recipe.totalMinutes))

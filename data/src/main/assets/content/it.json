@@ -46,7 +46,50 @@
   "oats": "Fiocchi d'avena",
   "banana": "Banana",
   "yogurt": "Yogurt bianco",
-  "tofu": "Tofu"
+  "tofu": "Tofu",
+  "tomatoes": "Pomodori",
+  "canned_tomatoes": "Pomodori pelati",
+  "bell_pepper": "Peperone",
+  "zucchini": "Zucchina",
+  "eggplant": "Melanzana",
+  "pumpkin": "Zucca",
+  "avocado": "Avocado",
+  "lettuce": "Lattuga romana",
+  "peas": "Piselli",
+  "apple": "Mela",
+  "ginger": "Zenzero fresco",
+  "bread": "Fette di pane",
+  "breadcrumbs": "Pangrattato",
+  "burger_buns": "Panini burger",
+  "tortillas": "Tortillas di grano",
+  "lasagna_sheets": "Sfoglie di lasagna",
+  "risotto_rice": "Riso arborio",
+  "chickpeas": "Ceci in scatola",
+  "kidney_beans": "Fagioli rossi in scatola",
+  "curd_cheese": "Formaggio fresco quark",
+  "mozzarella": "Mozzarella",
+  "cheddar": "Cheddar",
+  "mascarpone": "Mascarpone",
+  "ground_beef": "Macinato di manzo",
+  "pork_loin": "Lonza di maiale",
+  "whole_chicken": "Pollo intero",
+  "anchovies": "Filetti d'acciuga",
+  "broth": "Brodo vegetale",
+  "coconut_milk": "Latte di cocco",
+  "curry_powder": "Curry in polvere",
+  "paprika": "Paprika dolce",
+  "cumin": "Cumino macinato",
+  "oregano": "Origano secco",
+  "cinnamon": "Cannella",
+  "sunflower_oil": "Olio di girasole",
+  "tahini": "Tahina",
+  "dark_chocolate": "Cioccolato fondente",
+  "cocoa": "Cacao in polvere",
+  "baking_powder": "Lievito chimico",
+  "yeast": "Lievito di birra secco",
+  "coffee": "Caffè macinato",
+  "ladyfingers": "Savoiardi",
+  "walnuts": "Noci"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -324,6 +367,911 @@
     },
     {
      "text": "Adagia la feta intera e servi subito."
+    }
+   ]
+  },
+  "shakshuka": {
+   "title": "Shakshuka",
+   "description": "Uova in una salsa speziata di pomodoro e peperone.",
+   "steps": [
+    {
+     "text": "Taglia a cubetti il peperone e la cipolla, trita fini aglio e prezzemolo."
+    },
+    {
+     "text": "Scalda l'olio e fai appassire cipolla e peperone."
+    },
+    {
+     "text": "Unisci aglio, cumino e paprika, poi i pomodori, e fai addensare.",
+     "tip": "Assaggia ora la salsa: un pizzico di zucchero smorza l'acidità."
+    },
+    {
+     "text": "Crea quattro incavi, rompici le uova, copri e cuoci a fuoco dolce.",
+     "done": "L'albume è ben rappreso, il tuorlo a piacere."
+    },
+    {
+     "text": "Cospargi di prezzemolo e porta in tavola la padella."
+    }
+   ]
+  },
+  "syrniki": {
+   "title": "Syrniki",
+   "description": "Frittelle ucraine al formaggio fresco con frutti di bosco.",
+   "steps": [
+    {
+     "text": "Schiaccia il formaggio con l'uovo, lo zucchero, un pizzico di sale e due terzi della farina.",
+     "tip": "Scegli un formaggio asciutto. Se è umido, scolalo prima in un colino."
+    },
+    {
+     "text": "Forma 8 palline, passale nella farina rimasta e schiacciale in dischi spessi."
+    },
+    {
+     "text": "Scalda l'olio e cuoci a fuoco medio.",
+     "done": "Il fondo è ben dorato."
+    },
+    {
+     "text": "Gira, copri e cuoci l'altro lato.",
+     "done": "Sono elastiche al tatto e calde al centro."
+    },
+    {
+     "text": "Servi tiepide con panna acida e frutti di bosco."
+    }
+   ]
+  },
+  "overnight_oats": {
+   "title": "Overnight oats ai frutti di bosco",
+   "description": "Mescoli la sera, mangi al mattino. Senza cottura.",
+   "steps": [
+    {
+     "text": "Mescola i fiocchi, il latte, lo yogurt e metà del miele."
+    },
+    {
+     "text": "Distribuisci a strati con quasi tutti i frutti di bosco in due vasetti."
+    },
+    {
+     "text": "Chiudi e lascia in frigo tutta la notte, almeno 6 ore.",
+     "tip": "I vasetti si conservano in frigo fino a 2 giorni."
+    },
+    {
+     "text": "Completa con i frutti di bosco e il miele rimasti."
+    }
+   ]
+  },
+  "avocado_toast": {
+   "title": "Toast con avocado e uovo in camicia",
+   "description": "Pane croccante, avocado cremoso e tuorlo morbido.",
+   "steps": [
+    {
+     "text": "Tosta il pane in una padella asciutta da entrambi i lati."
+    },
+    {
+     "text": "Affetta l'avocado, condisci con limone e sale, trita fine il peperoncino."
+    },
+    {
+     "text": "Fai scivolare le uova in acqua che sobbolle appena e cuocile.",
+     "tip": "Rompi prima ogni uovo in una tazza: scivolerà in acqua intero.",
+     "done": "L'albume è sodo. Cuoci di più se preferisci il tuorlo rappreso."
+    },
+    {
+     "text": "Disponi avocado e uova sul pane, irrora d'olio e cospargi di peperoncino."
+    }
+   ]
+  },
+  "french_toast": {
+   "title": "French toast",
+   "description": "Dorato fuori, morbido dentro, con banana e frutti di bosco.",
+   "steps": [
+    {
+     "text": "Sbatti le uova con il latte, la cannella e un pizzico di sale."
+    },
+    {
+     "text": "Immergi il pane e giralo una volta.",
+     "tip": "Il pane un po' raffermo assorbe meglio e non si rompe."
+    },
+    {
+     "text": "Sciogli il burro e dora il primo lato a fuoco medio.",
+     "done": "Il fondo è ben dorato."
+    },
+    {
+     "text": "Gira e dora l'altro lato.",
+     "done": "Premendo non esce uovo liquido."
+    },
+    {
+     "text": "Impila con banana e frutti di bosco e irrora di miele."
+    }
+   ]
+  },
+  "crepes": {
+   "title": "Crêpes sottili",
+   "description": "Crêpes di pizzo per una mattina lenta.",
+   "steps": [
+    {
+     "text": "Sbatti farina, zucchero e uova, poi versa poco a poco il latte e metà del burro fuso.",
+     "tip": "Versa il latte lentamente e non ci saranno grumi."
+    },
+    {
+     "text": "Lascia riposare la pastella."
+    },
+    {
+     "text": "Imburra una padella calda, versa un velo di pastella e distribuiscilo.",
+     "done": "I bordi sono asciutti e si staccano facilmente."
+    },
+    {
+     "text": "Gira e cuoci un momento. Ripeti con la pastella rimasta."
+    },
+    {
+     "text": "Piega e servi con panna acida e frutti di bosco."
+    }
+   ]
+  },
+  "apple_porridge": {
+   "title": "Porridge mela e cannella",
+   "description": "Una ciotola calda che sa di torta di mele.",
+   "steps": [
+    {
+     "text": "Sbuccia le mele e tagliale a cubetti piccoli."
+    },
+    {
+     "text": "Sciogli il burro e ammorbidisci metà delle mele con la cannella."
+    },
+    {
+     "text": "Unisci i fiocchi e il latte e fai sobbollire mescolando.",
+     "done": "Il porridge è denso e cremoso."
+    },
+    {
+     "text": "Completa con la mela fresca e il miele."
+    }
+   ]
+  },
+  "smoothie_bowl": {
+   "title": "Smoothie bowl ai frutti di bosco",
+   "description": "Denso, freddo e rosa, con una nota croccante.",
+   "steps": [
+    {
+     "text": "Tosta i fiocchi con il miele in una padella asciutta, mescolando, e lascia raffreddare.",
+     "done": "I fiocchi sono dorati e profumano di nocciola."
+    },
+    {
+     "text": "Affetta le banane e tieni da parte qualche rondella."
+    },
+    {
+     "text": "Frulla quasi tutti i frutti di bosco con banana e yogurt.",
+     "tip": "Usa frutti surgelati: verrà così denso da mangiarlo col cucchiaio."
+    },
+    {
+     "text": "Versa nelle ciotole e completa con fiocchi, rondelle di banana e frutti di bosco."
+    }
+   ]
+  },
+  "chicken_noodle_soup": {
+   "title": "Zuppa di pollo con noodles",
+   "description": "Un brodo limpido della domenica, come dalla nonna.",
+   "steps": [
+    {
+     "text": "Copri il pollo e la cipolla tagliata a metà con 1,5 litri d'acqua fredda, porta a bollore, schiuma e fai sobbollire.",
+     "tip": "Deve fremere appena: così il brodo resta limpido.",
+     "done": "74 °C al cuore del pollo."
+    },
+    {
+     "text": "Affetta carote e aglio, trita il prezzemolo."
+    },
+    {
+     "text": "Togli pollo e cipolla. Cuoci carote e aglio nel brodo e sala."
+    },
+    {
+     "text": "Lessa i noodles a parte in acqua salata e scola."
+    },
+    {
+     "text": "Sfilaccia il pollo e servi nel brodo con noodles e prezzemolo."
+    }
+   ]
+  },
+  "tomato_soup": {
+   "title": "Vellutata di pomodoro",
+   "description": "Una vellutata con i barattoli della dispensa.",
+   "steps": [
+    {
+     "text": "Trita cipolla e aglio."
+    },
+    {
+     "text": "Falli appassire nell'olio d'oliva."
+    },
+    {
+     "text": "Unisci i pomodori, lo zucchero e il brodo e fai sobbollire."
+    },
+    {
+     "text": "Aggiungi la panna e metà del basilico e frulla fino a renderla liscia.",
+     "tip": "Se la zuppa è calda, lascia uscire il vapore dal frullatore."
+    },
+    {
+     "text": "Servi con pane tostato e il basilico rimasto."
+    }
+   ]
+  },
+  "pumpkin_soup": {
+   "title": "Vellutata di zucca e zenzero",
+   "description": "Una luminosa zuppa d'autunno con feta saporita.",
+   "steps": [
+    {
+     "text": "Sbuccia la zucca, togli i semi e tagliala a cubetti. Trita cipolla, aglio e zenzero.",
+     "tip": "La zucca hokkaido non va sbucciata."
+    },
+    {
+     "text": "Fai appassire cipolla, aglio e zenzero nell'olio."
+    },
+    {
+     "text": "Unisci la zucca e il brodo e fai sobbollire.",
+     "done": "Il coltello entra nella zucca senza sforzo."
+    },
+    {
+     "text": "Versa la panna e frulla fino a ottenere una crema."
+    },
+    {
+     "text": "Servi con feta sbriciolata e pepe nero."
+    }
+   ]
+  },
+  "mushroom_soup": {
+   "title": "Crema di funghi",
+   "description": "Sapore intenso di funghi e crostini croccanti.",
+   "steps": [
+    {
+     "text": "Affetta i funghi, trita cipolla, aglio e prezzemolo, taglia il pane a cubetti."
+    },
+    {
+     "text": "Rosola cipolla, funghi e aglio in quasi tutto il burro.",
+     "done": "Il liquido è evaporato e i funghi sono dorati."
+    },
+    {
+     "text": "Incorpora la farina, versa il brodo e fai sobbollire."
+    },
+    {
+     "text": "Rosola i cubetti di pane nel burro rimasto finché sono croccanti."
+    },
+    {
+     "text": "Unisci la panna, frulla e scalda senza far bollire."
+    },
+    {
+     "text": "Servi con i crostini e il prezzemolo."
+    }
+   ]
+  },
+  "beef_goulash": {
+   "title": "Gulasch di manzo",
+   "description": "Manzo a cottura lenta in una ricca salsa alla paprika.",
+   "steps": [
+    {
+     "text": "Taglia il manzo a cubi di 3 cm, cipolle, patate e carote a cubetti, schiaccia l'aglio."
+    },
+    {
+     "text": "Rosola lentamente le cipolle nell'olio finché sono dorate.",
+     "tip": "Non avere fretta: sono le cipolle ad addensare la salsa."
+    },
+    {
+     "text": "Alza il fuoco e rosola il manzo."
+    },
+    {
+     "text": "Fuori dal fuoco unisci paprika, aglio, cumino e concentrato. Copri d'acqua e stufa col coperchio.",
+     "tip": "La paprika brucia in pochi secondi e diventa amara.",
+     "done": "La carne è quasi tenera."
+    },
+    {
+     "text": "Aggiungi patate e carote e continua a stufare.",
+     "done": "La carne si sfalda con la forchetta."
+    },
+    {
+     "text": "Sala, lascia riposare qualche minuto e servi."
+    }
+   ]
+  },
+  "pork_ramen": {
+   "title": "Ramen con maiale",
+   "description": "Brodo alla soia, noodles elastici e un uovo morbido.",
+   "steps": [
+    {
+     "text": "Lessa le uova, raffreddale in acqua fredda e sgusciale."
+    },
+    {
+     "text": "Rosola il maiale intero nell'olio di sesamo, girandolo. Lascialo riposare e affettalo sottile.",
+     "done": "Almeno 70 °C al centro."
+    },
+    {
+     "text": "Fai sobbollire il brodo con la salsa di soia e fettine di aglio e zenzero.",
+     "tip": "Filtralo se lo preferisci limpido."
+    },
+    {
+     "text": "Lessa i noodles e scola."
+    },
+    {
+     "text": "Dividi noodles e spinaci nelle ciotole, versa il brodo caldo e completa con maiale, mezze uova e cipollotto."
+    }
+   ]
+  },
+  "carbonara": {
+   "title": "Spaghetti alla carbonara",
+   "description": "Pancetta, uova e formaggio. Niente panna.",
+   "steps": [
+    {
+     "text": "Cuoci la pasta in acqua poco salata e tieni da parte una tazza d'acqua."
+    },
+    {
+     "text": "Taglia la pancetta a cubetti, rendila croccante e togli la padella dal fuoco."
+    },
+    {
+     "text": "Sbatti le uova con quasi tutto il parmigiano e abbondante pepe nero.",
+     "tip": "Le uova si scaldano appena: usale freschissime o pastorizzate."
+    },
+    {
+     "text": "Fuori dal fuoco mescola la pasta calda con la pancetta, poi con le uova e un po' d'acqua di cottura.",
+     "done": "La salsa è lucida e cremosa, non strapazzata."
+    },
+    {
+     "text": "Servi subito con il parmigiano rimasto."
+    }
+   ]
+  },
+  "bolognese": {
+   "title": "Spaghetti alla bolognese",
+   "description": "Il classico di famiglia con un ragù lento.",
+   "steps": [
+    {
+     "text": "Trita fini cipolla e carota, trita l'aglio."
+    },
+    {
+     "text": "Fai appassire le verdure nell'olio d'oliva."
+    },
+    {
+     "text": "Alza il fuoco, rosola il macinato, poi unisci il concentrato.",
+     "done": "Non resta carne rosa."
+    },
+    {
+     "text": "Aggiungi i pomodori e un po' d'acqua e cuoci a fuoco basso.",
+     "tip": "Più a lungo è meglio: mezz'ora in più fa solo bene."
+    },
+    {
+     "text": "Cuoci la pasta in acqua salata e scola."
+    },
+    {
+     "text": "Condisci con il ragù e completa con parmigiano e basilico."
+    }
+   ]
+  },
+  "lasagna": {
+   "title": "Lasagne",
+   "description": "Strati di ragù, besciamella e formaggio filante.",
+   "steps": [
+    {
+     "text": "Trita cipolla e aglio e rosolali nell'olio con il macinato."
+    },
+    {
+     "text": "Unisci i pomodori, condisci e fai addensare il ragù."
+    },
+    {
+     "text": "In un'altra pentola sciogli il burro, unisci la farina, versa il latte e fai sobbollire.",
+     "tip": "Mescola sempre con la frusta mentre versi il latte.",
+     "done": "La besciamella vela il cucchiaio."
+    },
+    {
+     "text": "Alterna in una teglia ragù, sfoglie e besciamella. Termina con besciamella, mozzarella e parmigiano."
+    },
+    {
+     "text": "Inforna.",
+     "done": "La superficie è dorata e il coltello entra facilmente."
+    },
+    {
+     "text": "Lascia riposare, così le porzioni tengono la forma."
+    }
+   ]
+  },
+  "pizza_margherita": {
+   "title": "Pizza Margherita",
+   "description": "Pomodoro, mozzarella, basilico e bordo ben cotto.",
+   "steps": [
+    {
+     "text": "Mescola farina, lievito, un cucchiaino di sale, metà dell'olio e 190 ml di acqua tiepida. Impasta per 10 minuti.",
+     "done": "L'impasto è liscio ed elastico."
+    },
+    {
+     "text": "Copri e lascia in un luogo caldo.",
+     "done": "L'impasto è raddoppiato."
+    },
+    {
+     "text": "Schiaccia i pomodori con origano e sale. Stendi l'impasto in due dischi e coprili di salsa."
+    },
+    {
+     "text": "Distribuisci la mozzarella a pezzi e inforna su una teglia rovente.",
+     "tip": "Scalda il forno con la teglia dentro per almeno 20 minuti.",
+     "done": "Il bordo è dorato e il formaggio fa le bolle."
+    },
+    {
+     "text": "Completa con il basilico e l'olio rimasto."
+    }
+   ]
+  },
+  "mushroom_risotto": {
+   "title": "Risotto ai funghi",
+   "description": "Un riso cremoso che premia la pazienza.",
+   "steps": [
+    {
+     "text": "Affetta i funghi, trita fini cipolla, aglio e prezzemolo. Scalda il brodo."
+    },
+    {
+     "text": "Rosola i funghi in un terzo del burro, unisci l'aglio alla fine e metti da parte."
+    },
+    {
+     "text": "Fai appassire la cipolla in un altro terzo del burro, unisci il riso e mescola.",
+     "done": "I bordi dei chicchi sono traslucidi."
+    },
+    {
+     "text": "Versa il brodo caldo un mestolo alla volta, mescolando e aspettando che si assorba.",
+     "done": "Il riso è tenero ma al dente."
+    },
+    {
+     "text": "Fuori dal fuoco manteca con funghi, burro rimasto e parmigiano.",
+     "tip": "Mescola con energia per un minuto: è questo a renderlo cremoso."
+    },
+    {
+     "text": "Servi subito con il prezzemolo."
+    }
+   ]
+  },
+  "chicken_curry": {
+   "title": "Curry di pollo al cocco",
+   "description": "Delicato, dorato e pronto in meno di un'ora.",
+   "steps": [
+    {
+     "text": "Sciacqua il riso, coprilo col doppio d'acqua e cuoci coperto a fuoco basso."
+    },
+    {
+     "text": "Trita cipolla, aglio e zenzero. Taglia il pollo a cubi su un altro tagliere.",
+     "tip": "Lava mani, coltello e tagliere dopo il pollo crudo."
+    },
+    {
+     "text": "Fai appassire cipolla, aglio e zenzero nell'olio, poi tosta il curry per un minuto."
+    },
+    {
+     "text": "Unisci il pollo e cuoci finché è bianco su tutti i lati."
+    },
+    {
+     "text": "Versa il latte di cocco e i pomodori e fai sobbollire.",
+     "done": "74 °C al cuore del pollo, la salsa è densa."
+    },
+    {
+     "text": "Sala e servi con il riso."
+    }
+   ]
+  },
+  "egg_fried_rice": {
+   "title": "Riso fritto con uova",
+   "description": "L'idea migliore per il riso di ieri.",
+   "steps": [
+    {
+     "text": "Lessa il riso, scolalo e stendilo su una teglia a raffreddare.",
+     "tip": "Il riso del giorno prima è ideale. Raffreddalo in fretta e tienilo in frigo."
+    },
+    {
+     "text": "Taglia la carota a cubetti, affetta cipollotto e aglio."
+    },
+    {
+     "text": "Strapazza le uova in metà dell'olio di sesamo e metti da parte."
+    },
+    {
+     "text": "Salta a fuoco vivo carota, piselli e aglio nell'olio rimasto."
+    },
+    {
+     "text": "Unisci riso, salsa di soia e uova e salta tutto.",
+     "done": "Il riso è bollente e i chicchi sono sgranati."
+    },
+    {
+     "text": "Cospargi di cipollotto."
+    }
+   ]
+  },
+  "beef_tacos": {
+   "title": "Tacos di manzo",
+   "description": "Il venerdì sera in 25 minuti.",
+   "steps": [
+    {
+     "text": "Trita cipolla e aglio, taglia i pomodori a cubetti e la lattuga a striscioline."
+    },
+    {
+     "text": "Rosola il macinato con la cipolla nell'olio a fuoco vivo.",
+     "done": "La carne è dorata, senza parti rosa."
+    },
+    {
+     "text": "Unisci aglio, cumino, paprika e un po' d'acqua e fai insaporire."
+    },
+    {
+     "text": "Scalda le tortillas in una padella asciutta.",
+     "tip": "Avvolgile in un canovaccio e resteranno morbide."
+    },
+    {
+     "text": "Farcisci con carne, verdure e cheddar grattugiato e spremi il limone."
+    }
+   ]
+  },
+  "cheeseburger": {
+   "title": "Cheeseburger fatto in casa",
+   "description": "Carne succosa, cheddar fuso e una salsa veloce.",
+   "steps": [
+    {
+     "text": "Forma 2 hamburger poco più larghi dei panini, senza impastare la carne.",
+     "tip": "Premi una fossetta al centro e resteranno piatti."
+    },
+    {
+     "text": "Affetta pomodoro e cipolla, lava la lattuga, mescola lo yogurt con il concentrato."
+    },
+    {
+     "text": "Sala gli hamburger e rosola il primo lato a fuoco vivo."
+    },
+    {
+     "text": "Gira, adagia il cheddar e termina la cottura.",
+     "done": "71 °C al centro."
+    },
+    {
+     "text": "Tosta i panini dal lato del taglio."
+    },
+    {
+     "text": "Spalma la salsa sui panini e farcisci con lattuga, carne, pomodoro e cipolla."
+    }
+   ]
+  },
+  "chili_con_carne": {
+   "title": "Chili con carne",
+   "description": "Una pentola sola, piccante dolce, ancora più buono domani.",
+   "steps": [
+    {
+     "text": "Taglia a cubetti peperoni e cipolla, trita aglio e peperoncino.",
+     "tip": "Dopo il peperoncino non toccarti gli occhi."
+    },
+    {
+     "text": "Rosola il macinato nell'olio.",
+     "done": "Non resta carne rosa."
+    },
+    {
+     "text": "Unisci le verdure, il cumino e la paprika e rosola."
+    },
+    {
+     "text": "Aggiungi i pomodori e i fagioli scolati e fai sobbollire.",
+     "done": "La salsa è densa e lucida."
+    },
+    {
+     "text": "Sala e servi ben caldo."
+    }
+   ]
+  },
+  "roast_chicken": {
+   "title": "Pollo arrosto con patate",
+   "description": "Pelle croccante, limone e aglio in un'unica teglia.",
+   "steps": [
+    {
+     "text": "Taglia le patate a pezzi e il limone a metà."
+    },
+    {
+     "text": "Mescola il burro morbido con paprika, sale e due spicchi d'aglio schiacciati. Asciuga il pollo e massaggialo tutto.",
+     "tip": "Non lavare il pollo crudo: gli schizzi diffondono batteri."
+    },
+    {
+     "text": "Metti mezzo limone all'interno, disponi intorno patate, olio e aglio rimasto e arrostisci.",
+     "done": "74 °C nel punto più spesso della coscia, succo chiaro."
+    },
+    {
+     "text": "Togli il pollo e lascialo riposare.",
+     "tip": "Lascia le patate nel forno spento."
+    },
+    {
+     "text": "Taglia e servi con le patate e il limone rimasto."
+    }
+   ]
+  },
+  "schnitzel": {
+   "title": "Cotoletta di maiale",
+   "description": "La cotoletta dorata della domenica con patate al prezzemolo.",
+   "steps": [
+    {
+     "text": "Lessa le patate in acqua salata.",
+     "done": "Il coltello entra facilmente."
+    },
+    {
+     "text": "Taglia il maiale in 4 fette, battile a 5 mm e sala."
+    },
+    {
+     "text": "Passale nella farina, poi nell'uovo sbattuto, poi nel pangrattato.",
+     "tip": "Non premere il pangrattato: la panatura resterà ariosa."
+    },
+    {
+     "text": "Friggi poche alla volta in olio caldo, circa 3 minuti per lato.",
+     "done": "Ben dorata fuori, non rosa dentro."
+    },
+    {
+     "text": "Condisci le patate con burro e prezzemolo e servi con il limone."
+    }
+   ]
+  },
+  "chicken_souvlaki": {
+   "title": "Souvlaki di pollo",
+   "description": "Spiedini greci con una fresca salsa allo yogurt.",
+   "steps": [
+    {
+     "text": "Taglia a pezzi peperoni e zucchina, poi il pollo a cubi di 3 cm su un altro tagliere."
+    },
+    {
+     "text": "Mescola olio, succo di mezzo limone, origano e due spicchi d'aglio schiacciati. Condisci il pollo e metti in frigo.",
+     "tip": "Intanto bagna gli stecchi di legno, così non bruciano."
+    },
+    {
+     "text": "Grattugia il cetriolo, strizzalo e mescolalo con lo yogurt, l'aglio rimasto e sale."
+    },
+    {
+     "text": "Infilza pollo e verdure e cuoci sulla piastra girando.",
+     "done": "74 °C al cuore del pollo."
+    },
+    {
+     "text": "Servi con la salsa e spicchi di limone."
+    }
+   ]
+  },
+  "varenyky": {
+   "title": "Varenyky di patate",
+   "description": "Ravioli ucraini con cipolle dorate.",
+   "steps": [
+    {
+     "text": "Impasta farina, uovo, un pizzico di sale e circa 180 ml di acqua tiepida fino a ottenere un impasto morbido. Coprilo mentre cuociono le patate."
+    },
+    {
+     "text": "Sbuccia le patate, lessale in acqua salata, scola e schiaccia."
+    },
+    {
+     "text": "Rosola lentamente le cipolle a cubetti nel burro.",
+     "done": "Le cipolle sono dorate e dolci."
+    },
+    {
+     "text": "Mescola le patate con metà delle cipolle. Stendi l'impasto, ritaglia dei dischi, farcisci e chiudi.",
+     "tip": "Niente farina sui bordi, o non si sigillano."
+    },
+    {
+     "text": "Lessa pochi alla volta in acqua salata.",
+     "done": "Galleggiano da 2 a 3 minuti."
+    },
+    {
+     "text": "Servi con le cipolle rimaste e panna acida."
+    }
+   ]
+  },
+  "holubtsi": {
+   "title": "Holubtsi",
+   "description": "Involtini di cavolo con manzo e riso al pomodoro.",
+   "steps": [
+    {
+     "text": "Togli il torsolo, lessa il cavolo e stacca le foglie ammorbidite.",
+     "tip": "Assottiglia le nervature spesse e le foglie si arrotoleranno bene."
+    },
+    {
+     "text": "Lessa il riso a metà cottura e scola."
+    },
+    {
+     "text": "Rosola nell'olio la cipolla a cubetti e la carota grattugiata."
+    },
+    {
+     "text": "Mescola macinato, riso, verdure, aglio e sale. Avvolgi porzioni di ripieno nelle foglie."
+    },
+    {
+     "text": "Disponi gli involtini stretti in una pentola, versa i pomodori e un bicchiere d'acqua e stufa col coperchio.",
+     "done": "Le foglie sono tenere, 71 °C all'interno."
+    },
+    {
+     "text": "Servi con panna acida."
+    }
+   ]
+  },
+  "deruny": {
+   "title": "Deruny",
+   "description": "Croccanti frittelle ucraine di patate.",
+   "steps": [
+    {
+     "text": "Sbuccia e grattugia fini patate e cipolla, poi strizza il liquido.",
+     "tip": "La cipolla evita che le patate scuriscano."
+    },
+    {
+     "text": "Mescola con l'uovo, la farina e il sale."
+    },
+    {
+     "text": "Scalda l'olio e versa il composto a cucchiaiate.",
+     "done": "I bordi sono bruni e croccanti."
+    },
+    {
+     "text": "Gira e cuoci l'altro lato.",
+     "done": "Il centro è morbido, senza sapore di patata cruda."
+    },
+    {
+     "text": "Scola su carta da cucina e servi calde con panna acida."
+    }
+   ]
+  },
+  "ratatouille": {
+   "title": "Ratatouille",
+   "description": "Verdure provenzali al forno in una spirale.",
+   "steps": [
+    {
+     "text": "Taglia a fette sottili melanzana, zucchine e pomodori. Taglia a cubetti peperone e cipolla, trita l'aglio."
+    },
+    {
+     "text": "Fai appassire cipolla, peperone e aglio in metà dell'olio."
+    },
+    {
+     "text": "Unisci i pomodori pelati e fai restringere in una salsa."
+    },
+    {
+     "text": "Stendi la salsa in una teglia, disponi le fette a spirale, spennella d'olio e inforna.",
+     "tip": "Copri con carta forno la prima mezz'ora, così le verdure non si seccano.",
+     "done": "Le verdure sono morbide e leggermente dorate."
+    },
+    {
+     "text": "Cospargi di basilico e servi con il pane."
+    }
+   ]
+  },
+  "stuffed_peppers": {
+   "title": "Peperoni ripieni gratinati",
+   "description": "Peperoni dolci al forno con manzo, riso e formaggio.",
+   "steps": [
+    {
+     "text": "Lessa il riso quasi del tutto e scola."
+    },
+    {
+     "text": "Dividi i peperoni per il lungo e togli i semi. Trita cipolla e aglio."
+    },
+    {
+     "text": "Rosola cipolla, aglio e macinato nell'olio, unisci i pomodori e fai addensare.",
+     "done": "Non resta carne rosa."
+    },
+    {
+     "text": "Unisci il riso, riempi i peperoni e copri di cheddar grattugiato."
+    },
+    {
+     "text": "Inforna.",
+     "done": "I peperoni sono teneri e il formaggio dorato."
+    },
+    {
+     "text": "Lascia riposare 5 minuti e servi."
+    }
+   ]
+  },
+  "hummus": {
+   "title": "Hummus con pane tostato",
+   "description": "Una setosa crema di ceci in 15 minuti.",
+   "steps": [
+    {
+     "text": "Frulla tahina, succo di limone, aglio e 3 cucchiai di acqua ghiacciata.",
+     "done": "La pasta è chiara e spumosa."
+    },
+    {
+     "text": "Unisci i ceci scolati, il cumino e il sale e frulla per diversi minuti.",
+     "tip": "Togli la pellicina ai ceci per un hummus ancora più liscio."
+    },
+    {
+     "text": "Tosta il pane in una padella asciutta."
+    },
+    {
+     "text": "Stendi l'hummus su un piatto, irrora con l'olio d'oliva e servi con il pane."
+    }
+   ]
+  },
+  "caesar_salad": {
+   "title": "Caesar salad con pollo",
+   "description": "Foglie croccanti, pollo tiepido e salsa leggera allo yogurt.",
+   "steps": [
+    {
+     "text": "Sala il pollo e rosolalo in metà dell'olio, girandolo una volta.",
+     "done": "74 °C al centro."
+    },
+    {
+     "text": "Taglia il pane a cubetti e friggilo nell'olio rimasto finché è croccante."
+    },
+    {
+     "text": "Schiaccia le acciughe con l'aglio e mescola con yogurt, succo di limone e metà del parmigiano.",
+     "tip": "Se non mangi pesce, ometti le acciughe e aggiungi sale."
+    },
+    {
+     "text": "Spezzetta la lattuga, dividi i pomodorini a metà e affetta il pollo."
+    },
+    {
+     "text": "Condisci la lattuga e completa con pollo, pomodorini, crostini e parmigiano."
+    }
+   ]
+  },
+  "brownies": {
+   "title": "Brownies morbidi",
+   "description": "Crosticina screpolata e cuore umido di cioccolato.",
+   "steps": [
+    {
+     "text": "Sciogli cioccolato e burro sopra una pentola d'acqua che sobbolle appena."
+    },
+    {
+     "text": "Incorpora lo zucchero, poi le uova una alla volta.",
+     "tip": "Sbatti per 2 minuti: così si forma la crosticina lucida."
+    },
+    {
+     "text": "Unisci farina, cacao e un pizzico di sale e versa in uno stampo foderato di 20 cm."
+    },
+    {
+     "text": "Inforna.",
+     "done": "Lo stecchino esce con briciole umide."
+    },
+    {
+     "text": "Lascia raffreddare del tutto nello stampo e taglia a quadrotti."
+    }
+   ]
+  },
+  "apple_pie": {
+   "title": "Crostata di mele a griglia",
+   "description": "Pasta al burro e mele alla cannella.",
+   "steps": [
+    {
+     "text": "Sfrega il burro freddo con la farina e un pizzico di sale. Unisci 5 cucchiai di acqua ghiacciata e compatta l'impasto.",
+     "tip": "Lavora in fretta: con il burro freddo la pasta resta friabile."
+    },
+    {
+     "text": "Dividi in due, avvolgi e raffredda."
+    },
+    {
+     "text": "Sbuccia e affetta le mele e mescolale con succo di limone, zucchero e cannella."
+    },
+    {
+     "text": "Fodera uno stampo di 24 cm con metà dell'impasto, unisci le mele, copri con strisce di pasta e spennella con l'uovo sbattuto."
+    },
+    {
+     "text": "Inforna.",
+     "done": "La crosta è dorata e il succo fa le bolle."
+    },
+    {
+     "text": "Lascia raffreddare prima di tagliare, così il ripieno si rassoda."
+    }
+   ]
+  },
+  "tiramisu": {
+   "title": "Tiramisù",
+   "description": "Caffè, mascarpone e cacao a strati soffici.",
+   "steps": [
+    {
+     "text": "Prepara il caffè con 300 ml d'acqua e lascialo raffreddare."
+    },
+    {
+     "text": "Monta uova e zucchero in una ciotola sopra acqua che sobbolle.",
+     "tip": "Scaldare le uova rende il dolce sicuro senza appesantirlo.",
+     "done": "Schiuma densa e chiara, 72 °C."
+    },
+    {
+     "text": "Togli dal fuoco, monta finché è fredda e incorpora il mascarpone poco alla volta."
+    },
+    {
+     "text": "Inzuppa velocemente i savoiardi nel caffè e alternali alla crema in una pirofila.",
+     "tip": "Basta un secondo per lato, o si inzuppano troppo."
+    },
+    {
+     "text": "Lascia in frigo almeno 4 ore."
+    },
+    {
+     "text": "Spolvera di cacao appena prima di servire."
+    }
+   ]
+  },
+  "banana_bread": {
+   "title": "Banana bread alle noci",
+   "description": "La sorte migliore per le banane troppo mature.",
+   "steps": [
+    {
+     "text": "Schiaccia tre banane e mescolale con burro fuso, zucchero e uova.",
+     "tip": "Più scure sono le banane, più dolce è il pane."
+    },
+    {
+     "text": "Unisci farina, lievito chimico, cannella e noci tritate e mescola appena."
+    },
+    {
+     "text": "Versa in uno stampo da plumcake foderato, disponi sopra la quarta banana a rondelle e inforna.",
+     "done": "Lo stecchino esce pulito."
+    },
+    {
+     "text": "Lascia raffreddare nello stampo e affetta."
     }
    ]
   }

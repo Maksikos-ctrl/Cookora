@@ -46,7 +46,50 @@
   "oats": "Flocos de aveia",
   "banana": "Banana",
   "yogurt": "Iogurte natural",
-  "tofu": "Tofu"
+  "tofu": "Tofu",
+  "tomatoes": "Tomates",
+  "canned_tomatoes": "Tomate em lata",
+  "bell_pepper": "Pimento",
+  "zucchini": "Curgete",
+  "eggplant": "Beringela",
+  "pumpkin": "Abóbora",
+  "avocado": "Abacate",
+  "lettuce": "Alface romana",
+  "peas": "Ervilhas",
+  "apple": "Maçã",
+  "ginger": "Gengibre fresco",
+  "bread": "Fatias de pão",
+  "breadcrumbs": "Pão ralado",
+  "burger_buns": "Pães de hambúrguer",
+  "tortillas": "Tortilhas de trigo",
+  "lasagna_sheets": "Folhas de lasanha",
+  "risotto_rice": "Arroz arbóreo",
+  "chickpeas": "Grão cozido",
+  "kidney_beans": "Feijão encarnado cozido",
+  "curd_cheese": "Requeijão seco",
+  "mozzarella": "Mozarela",
+  "cheddar": "Cheddar",
+  "mascarpone": "Mascarpone",
+  "ground_beef": "Carne de vaca picada",
+  "pork_loin": "Lombo de porco",
+  "whole_chicken": "Frango inteiro",
+  "anchovies": "Filetes de anchova",
+  "broth": "Caldo de legumes",
+  "coconut_milk": "Leite de coco",
+  "curry_powder": "Caril em pó",
+  "paprika": "Colorau doce",
+  "cumin": "Cominhos moídos",
+  "oregano": "Orégãos secos",
+  "cinnamon": "Canela",
+  "sunflower_oil": "Óleo de girassol",
+  "tahini": "Tahini",
+  "dark_chocolate": "Chocolate negro",
+  "cocoa": "Cacau em pó",
+  "baking_powder": "Fermento em pó",
+  "yeast": "Fermento seco de padeiro",
+  "coffee": "Café moído",
+  "ladyfingers": "Palitos La Reine",
+  "walnuts": "Nozes"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -324,6 +367,911 @@
     },
     {
      "text": "Coloque o feta inteiro por cima e sirva de imediato."
+    }
+   ]
+  },
+  "shakshuka": {
+   "title": "Shakshuka",
+   "description": "Ovos escalfados num molho condimentado de tomate e pimento.",
+   "steps": [
+    {
+     "text": "Corte o pimento e a cebola em cubos, pique finamente o alho e a salsa."
+    },
+    {
+     "text": "Aqueça o azeite e refogue a cebola com o pimento até amolecerem."
+    },
+    {
+     "text": "Junte o alho, os cominhos e o colorau, depois o tomate, e deixe engrossar.",
+     "tip": "Prove o molho agora: uma pitada de açúcar suaviza o tomate ácido."
+    },
+    {
+     "text": "Abra quatro covas, parta os ovos lá dentro, tape e cozinhe em lume brando.",
+     "done": "A clara está bem cozida e a gema a seu gosto."
+    },
+    {
+     "text": "Polvilhe com salsa e sirva na própria frigideira."
+    }
+   ]
+  },
+  "syrniki": {
+   "title": "Syrniki",
+   "description": "Panquecas ucranianas de requeijão com frutos vermelhos.",
+   "steps": [
+    {
+     "text": "Esmague o requeijão com o ovo, o açúcar, uma pitada de sal e dois terços da farinha.",
+     "tip": "Escolha requeijão seco. Se estiver húmido, escorra-o primeiro num passador."
+    },
+    {
+     "text": "Forme 8 bolas, passe-as pela restante farinha e achate-as em discos grossos."
+    },
+    {
+     "text": "Aqueça o óleo e frite em lume médio.",
+     "done": "A base está bem dourada."
+    },
+    {
+     "text": "Vire, tape e cozinhe o outro lado.",
+     "done": "Voltam à forma ao toque e estão quentes por dentro."
+    },
+    {
+     "text": "Sirva mornas com as natas azedas e os frutos vermelhos."
+    }
+   ]
+  },
+  "overnight_oats": {
+   "title": "Aveia de véspera com frutos vermelhos",
+   "description": "Misture à noite, coma de manhã. Sem cozinhar.",
+   "steps": [
+    {
+     "text": "Misture a aveia, o leite, o iogurte e metade do mel."
+    },
+    {
+     "text": "Disponha em camadas com quase todos os frutos vermelhos em dois frascos."
+    },
+    {
+     "text": "Feche e deixe no frigorífico durante a noite, pelo menos 6 horas.",
+     "tip": "Os frascos conservam-se até 2 dias no frigorífico."
+    },
+    {
+     "text": "Termine com os restantes frutos vermelhos e o mel."
+    }
+   ]
+  },
+  "avocado_toast": {
+   "title": "Tosta de abacate com ovo escalfado",
+   "description": "Pão estaladiço, abacate cremoso e gema líquida.",
+   "steps": [
+    {
+     "text": "Toste o pão numa frigideira seca, dos dois lados."
+    },
+    {
+     "text": "Fatie o abacate, tempere com limão e sal e pique finamente a malagueta."
+    },
+    {
+     "text": "Deite os ovos em água quase a ferver e escalfe-os.",
+     "tip": "Parta primeiro cada ovo para uma chávena: entrará inteiro na água.",
+     "done": "A clara está firme. Cozinhe mais se preferir a gema cozida."
+    },
+    {
+     "text": "Ponha o abacate e os ovos sobre o pão, regue com azeite e espalhe a malagueta."
+    }
+   ]
+  },
+  "french_toast": {
+   "title": "Rabanadas de frigideira",
+   "description": "Douradas por fora, macias por dentro, com banana e frutos vermelhos.",
+   "steps": [
+    {
+     "text": "Bata os ovos com o leite, a canela e uma pitada de sal."
+    },
+    {
+     "text": "Demolhe o pão, virando uma vez.",
+     "tip": "O pão do dia anterior absorve melhor e não se desfaz."
+    },
+    {
+     "text": "Derreta a manteiga e doure o primeiro lado em lume médio.",
+     "done": "A base está bem dourada."
+    },
+    {
+     "text": "Vire e doure o outro lado.",
+     "done": "Ao pressionar não sai ovo líquido."
+    },
+    {
+     "text": "Empilhe com a banana e os frutos vermelhos e regue com mel."
+    }
+   ]
+  },
+  "crepes": {
+   "title": "Crepes finos",
+   "description": "Crepes rendados para uma manhã calma.",
+   "steps": [
+    {
+     "text": "Bata a farinha, o açúcar e os ovos e junte aos poucos o leite e metade da manteiga derretida.",
+     "tip": "Deite o leite devagar e não haverá grumos."
+    },
+    {
+     "text": "Deixe a massa repousar."
+    },
+    {
+     "text": "Unte uma frigideira quente com manteiga, deite uma camada fina de massa e espalhe-a.",
+     "done": "As bordas estão secas e soltam-se facilmente."
+    },
+    {
+     "text": "Vire e cozinhe um instante. Repita com a restante massa."
+    },
+    {
+     "text": "Dobre e sirva com as natas azedas e os frutos vermelhos."
+    }
+   ]
+  },
+  "apple_porridge": {
+   "title": "Papas de aveia com maçã e canela",
+   "description": "Uma taça quente com sabor a tarte de maçã.",
+   "steps": [
+    {
+     "text": "Descasque as maçãs e corte-as em cubos pequenos."
+    },
+    {
+     "text": "Derreta a manteiga e amoleça metade da maçã com a canela."
+    },
+    {
+     "text": "Junte a aveia e o leite e cozinhe, mexendo.",
+     "done": "As papas estão espessas e cremosas."
+    },
+    {
+     "text": "Termine com a maçã fresca e o mel."
+    }
+   ]
+  },
+  "smoothie_bowl": {
+   "title": "Taça de batido de frutos vermelhos",
+   "description": "Espessa, fresca e rosada, com um toque crocante.",
+   "steps": [
+    {
+     "text": "Toste a aveia com o mel numa frigideira seca, mexendo, e deixe arrefecer.",
+     "done": "A aveia está dourada e cheira a frutos secos."
+    },
+    {
+     "text": "Fatie as bananas e reserve algumas rodelas."
+    },
+    {
+     "text": "Triture quase todos os frutos vermelhos com a banana e o iogurte.",
+     "tip": "Use fruta congelada: fica tão espesso que se come à colher."
+    },
+    {
+     "text": "Deite em taças e cubra com a aveia, as rodelas de banana e os frutos vermelhos."
+    }
+   ]
+  },
+  "chicken_noodle_soup": {
+   "title": "Canja de frango com massa",
+   "description": "Um caldo límpido de domingo, como o da avó.",
+   "steps": [
+    {
+     "text": "Cubra o frango e a cebola cortada ao meio com 1,5 litros de água fria, leve à fervura, retire a espuma e cozinhe em lume brando.",
+     "tip": "Deve borbulhar muito pouco: assim o caldo fica límpido.",
+     "done": "74 °C no interior do frango."
+    },
+    {
+     "text": "Corte as cenouras e o alho, pique a salsa."
+    },
+    {
+     "text": "Retire o frango e a cebola. Coza as cenouras e o alho no caldo e tempere com sal."
+    },
+    {
+     "text": "Coza a massa à parte em água com sal e escorra."
+    },
+    {
+     "text": "Desfie o frango e sirva no caldo com a massa e a salsa."
+    }
+   ]
+  },
+  "tomato_soup": {
+   "title": "Creme de tomate",
+   "description": "Um creme aveludado feito com latas da despensa.",
+   "steps": [
+    {
+     "text": "Pique a cebola e o alho."
+    },
+    {
+     "text": "Refogue-os no azeite até ficarem macios."
+    },
+    {
+     "text": "Junte o tomate, o açúcar e o caldo e cozinhe em lume brando."
+    },
+    {
+     "text": "Acrescente as natas e metade do manjericão e triture até ficar liso.",
+     "tip": "Se a sopa estiver quente, deixe sair o vapor do liquidificador."
+    },
+    {
+     "text": "Sirva com pão torrado e o restante manjericão."
+    }
+   ]
+  },
+  "pumpkin_soup": {
+   "title": "Creme de abóbora com gengibre",
+   "description": "Uma sopa de outono luminosa com feta salgado.",
+   "steps": [
+    {
+     "text": "Descasque a abóbora, retire as sementes e corte-a em cubos. Pique a cebola, o alho e o gengibre.",
+     "tip": "A abóbora hokkaido não precisa de ser descascada."
+    },
+    {
+     "text": "Refogue a cebola, o alho e o gengibre no azeite."
+    },
+    {
+     "text": "Junte a abóbora e o caldo e cozinhe.",
+     "done": "A faca entra na abóbora sem esforço."
+    },
+    {
+     "text": "Deite as natas e triture até ficar aveludado."
+    },
+    {
+     "text": "Sirva com feta esfarelado e pimenta preta."
+    }
+   ]
+  },
+  "mushroom_soup": {
+   "title": "Creme de cogumelos",
+   "description": "Sabor intenso a cogumelos e croutons estaladiços.",
+   "steps": [
+    {
+     "text": "Fatie os cogumelos, pique a cebola, o alho e a salsa e corte o pão em cubos."
+    },
+    {
+     "text": "Salteie a cebola, os cogumelos e o alho em quase toda a manteiga.",
+     "done": "O líquido evaporou e os cogumelos estão dourados."
+    },
+    {
+     "text": "Envolva a farinha, deite o caldo e cozinhe em lume brando."
+    },
+    {
+     "text": "Frite os cubos de pão na restante manteiga até ficarem estaladiços."
+    },
+    {
+     "text": "Junte as natas, triture e aqueça sem deixar ferver."
+    },
+    {
+     "text": "Sirva com os croutons e a salsa."
+    }
+   ]
+  },
+  "beef_goulash": {
+   "title": "Goulash de vaca",
+   "description": "Vaca cozinhada devagar num rico molho de colorau.",
+   "steps": [
+    {
+     "text": "Corte a carne em cubos de 3 cm, as cebolas, batatas e cenouras em cubos e esmague o alho."
+    },
+    {
+     "text": "Doure lentamente as cebolas no óleo.",
+     "tip": "Não apresse as cebolas: são elas que engrossam o molho."
+    },
+    {
+     "text": "Aumente o lume e doure a carne."
+    },
+    {
+     "text": "Fora do lume junte o colorau, o alho, os cominhos e o concentrado. Cubra com água e estufe tapado.",
+     "tip": "O colorau queima em segundos e fica amargo.",
+     "done": "A carne está quase tenra."
+    },
+    {
+     "text": "Junte as batatas e as cenouras e continue a estufar.",
+     "done": "A carne desfaz-se com o garfo."
+    },
+    {
+     "text": "Tempere com sal, deixe repousar uns minutos e sirva."
+    }
+   ]
+  },
+  "pork_ramen": {
+   "title": "Ramen de porco",
+   "description": "Caldo de soja, massa firme e um ovo macio.",
+   "steps": [
+    {
+     "text": "Coza os ovos, arrefeça-os em água fria e descasque-os."
+    },
+    {
+     "text": "Doure o porco inteiro no óleo de sésamo, virando-o. Deixe repousar e corte em fatias finas.",
+     "done": "Pelo menos 70 °C no centro."
+    },
+    {
+     "text": "Cozinhe o caldo com o molho de soja e lâminas de alho e gengibre.",
+     "tip": "Coe-o se o preferir límpido."
+    },
+    {
+     "text": "Coza a massa e escorra."
+    },
+    {
+     "text": "Divida a massa e os espinafres por taças, deite o caldo quente e cubra com o porco, os ovos em metades e o cebolinho."
+    }
+   ]
+  },
+  "carbonara": {
+   "title": "Esparguete à carbonara",
+   "description": "Bacon, ovos e queijo. Sem natas.",
+   "steps": [
+    {
+     "text": "Coza a massa em água com pouco sal e guarde uma chávena da água."
+    },
+    {
+     "text": "Corte o bacon em cubos, frite até ficar estaladiço e retire a frigideira do lume."
+    },
+    {
+     "text": "Bata os ovos com quase todo o parmesão e bastante pimenta preta.",
+     "tip": "O ovo cozinha muito pouco: use ovos muito frescos ou pasteurizados."
+    },
+    {
+     "text": "Fora do lume envolva a massa quente no bacon e depois nos ovos, com um pouco da água da cozedura.",
+     "done": "O molho está brilhante e cremoso, sem talhar."
+    },
+    {
+     "text": "Sirva de imediato com o restante parmesão."
+    }
+   ]
+  },
+  "bolognese": {
+   "title": "Esparguete à bolonhesa",
+   "description": "O clássico da família com molho de carne em lume brando.",
+   "steps": [
+    {
+     "text": "Pique finamente a cebola e a cenoura, pique o alho."
+    },
+    {
+     "text": "Refogue os legumes no azeite."
+    },
+    {
+     "text": "Aumente o lume, doure a carne e junte o concentrado.",
+     "done": "Já não há carne rosada."
+    },
+    {
+     "text": "Junte o tomate e um pouco de água e cozinhe em lume brando.",
+     "tip": "Quanto mais tempo, melhor: mais meia hora só lhe faz bem."
+    },
+    {
+     "text": "Coza a massa em água com sal e escorra."
+    },
+    {
+     "text": "Envolva no molho e termine com parmesão e manjericão."
+    }
+   ]
+  },
+  "lasagna": {
+   "title": "Lasanha",
+   "description": "Camadas de carne, bechamel e queijo derretido.",
+   "steps": [
+    {
+     "text": "Pique a cebola e o alho e refogue-os no azeite com a carne."
+    },
+    {
+     "text": "Junte o tomate, tempere e cozinhe até obter um molho espesso."
+    },
+    {
+     "text": "Noutro tacho derreta a manteiga, junte a farinha, deite o leite e cozinhe.",
+     "tip": "Bata sem parar enquanto deita o leite.",
+     "done": "O bechamel cobre a colher."
+    },
+    {
+     "text": "Disponha num tabuleiro camadas de carne, folhas e bechamel. Termine com bechamel, mozarela e parmesão."
+    },
+    {
+     "text": "Leve ao forno.",
+     "done": "O topo está dourado e a faca entra facilmente."
+    },
+    {
+     "text": "Deixe repousar para as fatias manterem a forma."
+    }
+   ]
+  },
+  "pizza_margherita": {
+   "title": "Piza Margherita",
+   "description": "Tomate, mozarela, manjericão e uma côdea bem tostada.",
+   "steps": [
+    {
+     "text": "Misture a farinha, o fermento, uma colher de chá de sal, metade do azeite e 190 ml de água morna. Amasse durante 10 minutos.",
+     "done": "A massa está lisa e elástica."
+    },
+    {
+     "text": "Tape e deixe num local quente.",
+     "done": "A massa duplicou de volume."
+    },
+    {
+     "text": "Esmague o tomate com os orégãos e sal. Estique a massa em dois discos e cubra com o molho."
+    },
+    {
+     "text": "Espalhe a mozarela em pedaços e leve ao forno num tabuleiro muito quente.",
+     "tip": "Aqueça o forno com o tabuleiro lá dentro pelo menos 20 minutos.",
+     "done": "A borda está tostada e o queijo borbulha."
+    },
+    {
+     "text": "Termine com o manjericão e o restante azeite."
+    }
+   ]
+  },
+  "mushroom_risotto": {
+   "title": "Risoto de cogumelos",
+   "description": "Um arroz cremoso que recompensa a paciência.",
+   "steps": [
+    {
+     "text": "Fatie os cogumelos e pique finamente a cebola, o alho e a salsa. Aqueça o caldo."
+    },
+    {
+     "text": "Doure os cogumelos num terço da manteiga, junte o alho no fim e reserve."
+    },
+    {
+     "text": "Refogue a cebola noutro terço da manteiga, junte o arroz e mexa.",
+     "done": "As bordas dos grãos estão translúcidas."
+    },
+    {
+     "text": "Deite o caldo quente concha a concha, mexendo e esperando que seja absorvido.",
+     "done": "O arroz está tenro, com alguma firmeza."
+    },
+    {
+     "text": "Fora do lume envolva os cogumelos, a restante manteiga e o parmesão.",
+     "tip": "Mexa com energia durante um minuto: é isso que o torna cremoso."
+    },
+    {
+     "text": "Sirva de imediato com a salsa."
+    }
+   ]
+  },
+  "chicken_curry": {
+   "title": "Caril de frango com coco",
+   "description": "Suave, dourado e pronto em menos de uma hora.",
+   "steps": [
+    {
+     "text": "Lave o arroz, cubra com o dobro da água e coza tapado em lume brando."
+    },
+    {
+     "text": "Pique a cebola, o alho e o gengibre. Corte o frango em cubos noutra tábua.",
+     "tip": "Lave as mãos, a faca e a tábua depois do frango cru."
+    },
+    {
+     "text": "Refogue a cebola, o alho e o gengibre no óleo e toste o caril um minuto."
+    },
+    {
+     "text": "Junte o frango e cozinhe até ficar branco de todos os lados."
+    },
+    {
+     "text": "Deite o leite de coco e o tomate e cozinhe em lume brando.",
+     "done": "74 °C no interior do frango, o molho está espesso."
+    },
+    {
+     "text": "Tempere com sal e sirva com o arroz."
+    }
+   ]
+  },
+  "egg_fried_rice": {
+   "title": "Arroz frito com ovo",
+   "description": "O melhor destino para o arroz de ontem.",
+   "steps": [
+    {
+     "text": "Coza o arroz, escorra e espalhe-o num tabuleiro para arrefecer.",
+     "tip": "O arroz do dia anterior é ideal. Arrefeça-o depressa e guarde-o no frigorífico."
+    },
+    {
+     "text": "Corte a cenoura em cubos, fatie o cebolinho e o alho."
+    },
+    {
+     "text": "Mexa os ovos em metade do óleo de sésamo e reserve."
+    },
+    {
+     "text": "Salteie em lume forte a cenoura, as ervilhas e o alho no restante óleo."
+    },
+    {
+     "text": "Junte o arroz, o molho de soja e os ovos e salteie.",
+     "done": "O arroz está muito quente e solto."
+    },
+    {
+     "text": "Polvilhe com o cebolinho."
+    }
+   ]
+  },
+  "beef_tacos": {
+   "title": "Tacos de vaca",
+   "description": "A noite de sexta em 25 minutos.",
+   "steps": [
+    {
+     "text": "Pique a cebola e o alho, corte os tomates em cubos e a alface em tiras."
+    },
+    {
+     "text": "Frite a carne com a cebola no óleo em lume forte.",
+     "done": "A carne está dourada, sem partes rosadas."
+    },
+    {
+     "text": "Junte o alho, os cominhos, o colorau e um pouco de água e cozinhe."
+    },
+    {
+     "text": "Aqueça as tortilhas numa frigideira seca.",
+     "tip": "Embrulhe-as num pano e continuarão macias."
+    },
+    {
+     "text": "Recheie com a carne, os legumes e o cheddar ralado e esprema o limão."
+    }
+   ]
+  },
+  "cheeseburger": {
+   "title": "Cheeseburger caseiro",
+   "description": "Carne suculenta, cheddar derretido e um molho rápido.",
+   "steps": [
+    {
+     "text": "Forme 2 hambúrgueres um pouco mais largos do que o pão, sem amassar a carne.",
+     "tip": "Pressione uma cova no centro e ficarão planos."
+    },
+    {
+     "text": "Fatie o tomate e a cebola, lave a alface e misture o iogurte com o concentrado."
+    },
+    {
+     "text": "Tempere a carne com sal e sele o primeiro lado em lume forte."
+    },
+    {
+     "text": "Vire, ponha o cheddar e acabe de cozinhar.",
+     "done": "71 °C no centro."
+    },
+    {
+     "text": "Toste o pão do lado do corte."
+    },
+    {
+     "text": "Barre o pão com o molho e monte com alface, carne, tomate e cebola."
+    }
+   ]
+  },
+  "chili_con_carne": {
+   "title": "Chili com carne",
+   "description": "Um só tacho, picante suave, ainda melhor no dia seguinte.",
+   "steps": [
+    {
+     "text": "Corte os pimentos e a cebola em cubos, pique o alho e a malagueta.",
+     "tip": "Não toque nos olhos depois da malagueta."
+    },
+    {
+     "text": "Doure a carne no óleo.",
+     "done": "Já não há carne rosada."
+    },
+    {
+     "text": "Junte os legumes, os cominhos e o colorau e refogue."
+    },
+    {
+     "text": "Acrescente o tomate e o feijão escorrido e cozinhe em lume brando.",
+     "done": "O molho está espesso e brilhante."
+    },
+    {
+     "text": "Tempere com sal e sirva quente."
+    }
+   ]
+  },
+  "roast_chicken": {
+   "title": "Frango assado com batatas",
+   "description": "Pele estaladiça, limão e alho num só tabuleiro.",
+   "steps": [
+    {
+     "text": "Corte as batatas em pedaços e o limão ao meio."
+    },
+    {
+     "text": "Misture a manteiga mole com o colorau, sal e dois dentes de alho esmagados. Seque o frango e esfregue-o todo.",
+     "tip": "Não lave o frango cru: os salpicos espalham bactérias."
+    },
+    {
+     "text": "Ponha meio limão no interior, disponha à volta as batatas, o azeite e o restante alho e asse.",
+     "done": "74 °C na parte mais grossa da coxa, suco claro."
+    },
+    {
+     "text": "Retire o frango e deixe-o repousar.",
+     "tip": "Deixe as batatas no forno desligado."
+    },
+    {
+     "text": "Trinche e sirva com as batatas e o restante limão."
+    }
+   ]
+  },
+  "schnitzel": {
+   "title": "Panado de porco",
+   "description": "O panado dourado de domingo com batatas de salsa.",
+   "steps": [
+    {
+     "text": "Coza as batatas em água com sal.",
+     "done": "A faca entra facilmente."
+    },
+    {
+     "text": "Corte o porco em 4 bifes, bata-os até 5 mm e tempere com sal."
+    },
+    {
+     "text": "Passe por farinha, depois por ovo batido e depois por pão ralado.",
+     "tip": "Não calque o pão ralado e o panado ficará leve."
+    },
+    {
+     "text": "Frite aos poucos em óleo quente, cerca de 3 minutos de cada lado.",
+     "done": "Bem dourado por fora, sem rosa por dentro."
+    },
+    {
+     "text": "Envolva as batatas na manteiga e na salsa e sirva com o limão."
+    }
+   ]
+  },
+  "chicken_souvlaki": {
+   "title": "Souvlaki de frango",
+   "description": "Espetadas gregas com molho fresco de iogurte.",
+   "steps": [
+    {
+     "text": "Corte os pimentos e a curgete em pedaços e depois o frango em cubos de 3 cm noutra tábua."
+    },
+    {
+     "text": "Misture o azeite, o sumo de meio limão, os orégãos e dois dentes de alho esmagados. Envolva o frango e leve ao frio.",
+     "tip": "Entretanto demolhe os espetos de madeira para não queimarem."
+    },
+    {
+     "text": "Rale o pepino, esprema-o e misture com o iogurte, o restante alho e sal."
+    },
+    {
+     "text": "Enfie o frango e os legumes nos espetos e grelhe numa frigideira, virando.",
+     "done": "74 °C no interior do frango."
+    },
+    {
+     "text": "Sirva com o molho e gomos de limão."
+    }
+   ]
+  },
+  "varenyky": {
+   "title": "Varenyky de batata",
+   "description": "Pastéis cozidos ucranianos com cebola dourada.",
+   "steps": [
+    {
+     "text": "Amasse a farinha, o ovo, uma pitada de sal e cerca de 180 ml de água morna até obter uma massa macia. Cubra-a enquanto as batatas cozem."
+    },
+    {
+     "text": "Descasque as batatas, coza-as em água com sal, escorra e esmague."
+    },
+    {
+     "text": "Doure lentamente a cebola em cubos na manteiga.",
+     "done": "A cebola está dourada e doce."
+    },
+    {
+     "text": "Misture as batatas com metade da cebola. Estenda a massa, corte círculos, recheie e feche.",
+     "tip": "Sem farinha nas bordas, ou não colam."
+    },
+    {
+     "text": "Coza aos poucos em água com sal.",
+     "done": "Estão a boiar há 2 a 3 minutos."
+    },
+    {
+     "text": "Sirva com a restante cebola e as natas azedas."
+    }
+   ]
+  },
+  "holubtsi": {
+   "title": "Holubtsi",
+   "description": "Rolinhos de couve com vaca e arroz em molho de tomate.",
+   "steps": [
+    {
+     "text": "Retire o talo, ferva a couve e separe as folhas amolecidas.",
+     "tip": "Desbaste as nervuras grossas e as folhas enrolam-se bem."
+    },
+    {
+     "text": "Coza o arroz até meio e escorra."
+    },
+    {
+     "text": "Refogue no óleo a cebola em cubos e a cenoura ralada."
+    },
+    {
+     "text": "Misture a carne, o arroz, os legumes, o alho e sal. Embrulhe porções de recheio nas folhas."
+    },
+    {
+     "text": "Disponha os rolinhos bem juntos num tacho, deite o tomate e um copo de água e estufe tapado.",
+     "done": "As folhas estão tenras, 71 °C por dentro."
+    },
+    {
+     "text": "Sirva com as natas azedas."
+    }
+   ]
+  },
+  "deruny": {
+   "title": "Deruny",
+   "description": "Panquecas ucranianas de batata bem estaladiças.",
+   "steps": [
+    {
+     "text": "Descasque e rale finamente as batatas e a cebola e esprema o líquido.",
+     "tip": "A cebola evita que a batata escureça."
+    },
+    {
+     "text": "Misture com o ovo, a farinha e sal."
+    },
+    {
+     "text": "Aqueça o óleo e deite colheradas de massa.",
+     "done": "As bordas estão tostadas e estaladiças."
+    },
+    {
+     "text": "Vire e frite o outro lado.",
+     "done": "O centro está macio, sem sabor a batata crua."
+    },
+    {
+     "text": "Escorra em papel de cozinha e sirva quente com as natas azedas."
+    }
+   ]
+  },
+  "ratatouille": {
+   "title": "Ratatouille",
+   "description": "Legumes da Provença assados em espiral.",
+   "steps": [
+    {
+     "text": "Corte a beringela, as curgetes e os tomates em rodelas finas. Corte o pimento e a cebola em cubos, pique o alho."
+    },
+    {
+     "text": "Refogue a cebola, o pimento e o alho em metade do azeite."
+    },
+    {
+     "text": "Junte o tomate em lata e cozinhe até obter um molho."
+    },
+    {
+     "text": "Espalhe o molho num tabuleiro, disponha as rodelas em espiral, pincele com azeite e leve ao forno.",
+     "tip": "Cubra com papel vegetal na primeira meia hora para os legumes não secarem.",
+     "done": "Os legumes estão macios e levemente dourados."
+    },
+    {
+     "text": "Espalhe o manjericão e sirva com o pão."
+    }
+   ]
+  },
+  "stuffed_peppers": {
+   "title": "Pimentos recheados gratinados",
+   "description": "Pimentos doces assados com vaca, arroz e queijo.",
+   "steps": [
+    {
+     "text": "Coza o arroz quase por completo e escorra."
+    },
+    {
+     "text": "Corte os pimentos ao meio no comprimento e retire as sementes. Pique a cebola e o alho."
+    },
+    {
+     "text": "Refogue a cebola, o alho e a carne no azeite, junte o tomate e deixe engrossar.",
+     "done": "Já não há carne rosada."
+    },
+    {
+     "text": "Envolva o arroz, recheie os pimentos e cubra com cheddar ralado."
+    },
+    {
+     "text": "Leve ao forno.",
+     "done": "Os pimentos estão tenros e o queijo dourado."
+    },
+    {
+     "text": "Deixe repousar 5 minutos e sirva."
+    }
+   ]
+  },
+  "hummus": {
+   "title": "Húmus com tostas",
+   "description": "Um creme sedoso de grão em 15 minutos.",
+   "steps": [
+    {
+     "text": "Triture o tahini, o sumo de limão, o alho e 3 colheres de sopa de água gelada.",
+     "done": "A pasta está clara e fofa."
+    },
+    {
+     "text": "Junte o grão escorrido, os cominhos e sal e triture durante vários minutos.",
+     "tip": "Retire a pele ao grão e o húmus ficará ainda mais liso."
+    },
+    {
+     "text": "Toste o pão numa frigideira seca."
+    },
+    {
+     "text": "Espalhe o húmus num prato, regue com o azeite e sirva com as tostas."
+    }
+   ]
+  },
+  "caesar_salad": {
+   "title": "Salada César com frango",
+   "description": "Folhas estaladiças, frango morno e molho leve de iogurte.",
+   "steps": [
+    {
+     "text": "Tempere o frango com sal e frite-o em metade do azeite, virando uma vez.",
+     "done": "74 °C no centro."
+    },
+    {
+     "text": "Corte o pão em cubos e frite no restante azeite até ficar estaladiço."
+    },
+    {
+     "text": "Esmague as anchovas com o alho e misture com o iogurte, o sumo de limão e metade do parmesão.",
+     "tip": "Se não come peixe, retire as anchovas e junte mais sal."
+    },
+    {
+     "text": "Rasgue a alface, corte os tomates ao meio e fatie o frango."
+    },
+    {
+     "text": "Envolva a alface no molho e cubra com frango, tomates, croutons e parmesão."
+    }
+   ]
+  },
+  "brownies": {
+   "title": "Brownies húmidos",
+   "description": "Crosta estalada e centro húmido de chocolate.",
+   "steps": [
+    {
+     "text": "Derreta o chocolate e a manteiga sobre um tacho de água quase a ferver."
+    },
+    {
+     "text": "Envolva o açúcar e depois os ovos, um a um.",
+     "tip": "Bata durante 2 minutos: é assim que surge a crosta brilhante."
+    },
+    {
+     "text": "Junte a farinha, o cacau e uma pitada de sal e deite numa forma forrada de 20 cm."
+    },
+    {
+     "text": "Leve ao forno.",
+     "done": "O palito sai com migalhas húmidas."
+    },
+    {
+     "text": "Deixe arrefecer por completo na forma e corte em quadrados."
+    }
+   ]
+  },
+  "apple_pie": {
+   "title": "Tarte de maçã entrançada",
+   "description": "Massa de manteiga e maçãs com canela.",
+   "steps": [
+    {
+     "text": "Esfregue a manteiga fria com a farinha e uma pitada de sal. Junte 5 colheres de sopa de água gelada e una a massa.",
+     "tip": "Trabalhe depressa: com a manteiga fria a massa fica folhada."
+    },
+    {
+     "text": "Divida em duas partes, embrulhe e leve ao frio."
+    },
+    {
+     "text": "Descasque e fatie as maçãs e envolva-as no sumo de limão, no açúcar e na canela."
+    },
+    {
+     "text": "Forre uma forma de 24 cm com metade da massa, junte as maçãs, cubra com tiras de massa e pincele com ovo batido."
+    },
+    {
+     "text": "Leve ao forno.",
+     "done": "A massa está dourada e o suco borbulha."
+    },
+    {
+     "text": "Deixe arrefecer antes de cortar para o recheio firmar."
+    }
+   ]
+  },
+  "tiramisu": {
+   "title": "Tiramisu",
+   "description": "Café, mascarpone e cacau em camadas macias.",
+   "steps": [
+    {
+     "text": "Prepare o café com 300 ml de água e deixe arrefecer."
+    },
+    {
+     "text": "Bata os ovos e o açúcar numa taça sobre água a ferver em lume brando.",
+     "tip": "Aquecer os ovos torna a sobremesa segura sem lhe tirar leveza.",
+     "done": "Espuma espessa e clara, 72 °C."
+    },
+    {
+     "text": "Retire do lume, bata até arrefecer e envolva o mascarpone aos poucos."
+    },
+    {
+     "text": "Passe rapidamente os palitos pelo café e alterne com o creme numa travessa.",
+     "tip": "Um segundo de cada lado chega, ou ficam ensopados."
+    },
+    {
+     "text": "Leve ao frio pelo menos 4 horas."
+    },
+    {
+     "text": "Polvilhe com cacau mesmo antes de servir."
+    }
+   ]
+  },
+  "banana_bread": {
+   "title": "Bolo de banana e nozes",
+   "description": "O melhor destino para bananas muito maduras.",
+   "steps": [
+    {
+     "text": "Esmague três bananas e misture com a manteiga derretida, o açúcar e os ovos.",
+     "tip": "Quanto mais escuras as bananas, mais doce o bolo."
+    },
+    {
+     "text": "Junte a farinha, o fermento em pó, a canela e as nozes picadas e envolva só até ligar."
+    },
+    {
+     "text": "Deite numa forma de bolo inglês forrada, cubra com a quarta banana às rodelas e leve ao forno.",
+     "done": "O palito sai limpo."
+    },
+    {
+     "text": "Deixe arrefecer na forma e fatie."
     }
    ]
   }

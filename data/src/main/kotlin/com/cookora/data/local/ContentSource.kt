@@ -76,7 +76,7 @@ private data class CatalogRecipe(
     val cookMinutes: Int,
     val servings: Int,
     val equipment: Set<Equipment>,
-    val model: String,
+    val model: String? = null,
     val ingredients: List<AmountDto>,
     val steps: List<CatalogStep>,
 ) {
