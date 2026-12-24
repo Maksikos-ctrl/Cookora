@@ -1,68 +1,225 @@
+<div align="center">
+
 # Cookora
 
-**From Inspiration to Your Plate.** Android-приложение, которое помогает выбрать блюдо, закупиться, приготовить его шаг за шагом и сохранить результат в кулинарный дневник. Kotlin, Jetpack Compose, 12 языков, работает без сети.
+**From Inspiration to Your Plate**
 
-## Запустить на телефоне
+An AI cooking companion for Android. Pick a dish, shop for it, cook it step by step and keep it in your culinary diary.
 
-Ключи для первого запуска не нужны: без них приложение работает в Demo Mode.
+[![CI](https://github.com/Maksikos-ctrl/Cookora/actions/workflows/ci.yml/badge.svg)](https://github.com/Maksikos-ctrl/Cookora/actions/workflows/ci.yml)
+![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-2D6A4F)
+![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF)
+![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688)
 
-1. Откройте папку проекта в Android Studio (Narwhal 3 или новее) и дождитесь синхронизации Gradle.
-2. На телефоне включите «Параметры разработчика» и «Отладка по USB», подключите кабель. Нужен Android 8.0 или новее.
-3. Выберите телефон в списке устройств и нажмите Run.
+<img src="docs/screens.jpg" alt="Cookora screens: home, recipe, cooking step, finish, profile, shopping list, stores and dark theme" width="820">
 
-Из терминала: `./gradlew installDebug`. Готовый файл после `./gradlew assembleDebug` лежит в `app/build/outputs/apk/debug/app-debug.apk`.
+</div>
+
+## Contents
+
+- [Features](#features)
+- [Quick start](#quick-start): [VS Code](#vs-code), [Android Studio](#android-studio)
+- [Demo Mode](#demo-mode)
+- [Connect real services](#connect-real-services)
+- [Project structure](#project-structure)
+- [Tests](#tests)
+- [Release build](#release-build)
+- [Limitations](#limitations)
+
+## Features
+
+- **Recipes** with 3D dishes, nutrition, and portions and cost that recalculate together
+- **Step-by-step cooking** with timers, spoken instructions and voice commands
+- **AI chef** for chat, new recipes, recognising ingredients in a photo and feedback on your dish
+- **Smart fridge** with expiry dates and barcode scanning
+- **Shopping list** with estimated prices, nearby stores and routes
+- **Weekly menu** that respects your budget, diet and allergens
+- **Culinary journey**: diary, levels, quests and achievements
+- **12 languages**, light and dark themes, works offline except for AI, maps and barcode lookup
+
+## Quick start
+
+No API keys are needed for the first run. Without them the app starts in [Demo Mode](#demo-mode).
+
+```bash
+git clone https://github.com/Maksikos-ctrl/Cookora.git
+cd Cookora
+```
+
+**Prepare your phone** (Android 8.0 or newer): enable Developer options, turn on USB debugging, connect the cable and accept the prompt on the phone.
+
+### VS Code
+
+VS Code edits and runs the project, but it has no Compose preview or Android debugger. Use Android Studio for those.
+
+**1. Install the tools**
+
+| Tool | Notes |
+| --- | --- |
+| [JDK 21](https://adoptium.net/temurin/releases/?version=21) | Set `JAVA_HOME` to its folder |
+| Android SDK | Already installed if you have Android Studio. Otherwise get the [command-line tools](https://developer.android.com/studio#command-line-tools-only) |
+| [Docker Desktop](https://www.docker.com/products/docker-desktop/) | Only for the backend |
+
+**2. Tell Gradle where the SDK is.** Create `local.properties` in the project root with one line for your system:
+
+```properties
+# Windows
+sdk.dir=C\:\\Users\\YOUR_NAME\\AppData\\Local\\Android\\Sdk
+# macOS
+sdk.dir=/Users/YOUR_NAME/Library/Android/sdk
+# Linux
+sdk.dir=/home/YOUR_NAME/Android/Sdk
+```
+
+**3. Add `adb` to your `PATH`.** It is in the `platform-tools` folder of the SDK. Restart VS Code, then check that your phone is listed as `device`:
+
+```bash
+adb devices
+```
+
+**4. Run the app.** Open the project folder in VS Code, accept the recommended extensions and press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (<kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS). This builds the app, installs it and opens it on the phone. The first build downloads dependencies and takes several minutes.
+
+Other tasks are under **Terminal > Run Task**:
+
+| Task | What it does |
+| --- | --- |
+| Run app on device | Build, install and open the app |
+| Build APK | Create `app/build/outputs/apk/debug/app-debug.apk` |
+| Test app | Run the Android tests |
+| Start backend | Start the API and PostgreSQL in Docker, after [creating `.env`](#1-backend) |
+| Show app logs | Stream logs from the running app |
+
+The same from a terminal (on Windows use `.\gradlew.bat`):
+
+```bash
+./gradlew installDebug
+adb shell am start -n com.cookora.debug/com.cookora.MainActivity
+```
+
+<details>
+<summary><b>Troubleshooting</b></summary>
+
+| Problem | Fix |
+| --- | --- |
+| `SDK location not found` | Check `sdk.dir` in `local.properties` |
+| `JAVA_HOME is not set` | Install JDK 21, set `JAVA_HOME`, restart VS Code |
+| `No connected devices` | Reconnect the cable and run `adb devices` |
+| Phone is `unauthorized` | Unlock it and accept the USB debugging prompt |
+| `Permission denied` for `gradlew` | Run `chmod +x gradlew` |
+
+</details>
+
+### Android Studio
+
+1. Open the project folder in Android Studio Narwhal 3 or newer and wait for the Gradle sync.
+2. Choose your phone in the device list.
+3. Press **Run**.
 
 ## Demo Mode
 
-Чего нет в ключах, то заменено примерами, и на экране об этом написано.
+Whatever has no key is replaced with sample data, and the app says so on screen.
 
-| Нет ключа | Что работает вместо сервиса |
+| Missing key | What you get instead |
 | --- | --- |
-| `COOKORA_API_URL` | Шеф отвечает по встроенному справочнику, генератор подбирает рецепт из коллекции, распознавание фото показывает образец результата, магазины вымышленные |
-| `MAPS_API_KEY` | Вместо Google Maps рисуется схема с настоящим расположением магазинов относительно вас |
-| `FIREBASE_*` | Только гостевой режим, данные остаются на телефоне |
+| `COOKORA_API_URL` | The chef answers from a built-in guide, the generator picks from the collection, photo analysis shows a sample result and stores are fictional |
+| `MAPS_API_KEY` | A drawn map with the stores placed correctly relative to you |
+| `FIREBASE_*` | Guest mode only, data stays on the phone |
 
-Без ключей полностью работают рецепты, пересчёт порций и бюджета, холодильник, список покупок, таймеры, озвучка, голосовые команды, дневник, уровни и план меню. Поиск товара по штрихкоду использует открытую базу Open Food Facts и требует интернет.
+Recipes, portions, budget, fridge, shopping list, timers, voice, diary, levels and the weekly menu work fully without keys. Barcode lookup uses the open Open Food Facts database and needs internet.
 
-## Подключить настоящие сервисы
+## Connect real services
 
-### 1. Сервер
+### 1. Backend
 
 ```bash
 cd backend
-cp .env.example .env      # впишите ключи
-docker compose up --build # http://localhost:8000/docs
+cp .env.example .env
+docker compose up --build
 ```
 
-| Переменная | Где взять |
+Fill in `.env` before the last command. API docs open at <http://localhost:8000/docs>.
+
+| Variable | Where to get it |
 | --- | --- |
 | `ANTHROPIC_API_KEY` | [platform.claude.com](https://platform.claude.com) |
-| `GOOGLE_MAPS_API_KEY` | Google Cloud, включить Places API (New) и Routes API |
-| `FIREBASE_PROJECT_ID` | Настройки проекта Firebase |
-| `DEV_TOKEN` | Любая длинная случайная строка, только для разработки |
+| `GOOGLE_MAPS_API_KEY` | Google Cloud, with Places API (New) and Routes API enabled |
+| `FIREBASE_PROJECT_ID` | Firebase project settings |
+| `DEV_TOKEN` | Any long random string, for development only |
 
-По умолчанию используется модель `claude-opus-5-6`. Она требует хранения данных 30 дней на стороне Anthropic; для организаций с нулевым хранением укажите `ANTHROPIC_MODEL=claude-opus-5-5`. Если модель отказывается отвечать, запрос автоматически передаётся запасной модели.
+The default model is `claude-opus-5-6`. It requires Anthropic to retain data for 30 days. If your organisation uses zero data retention, set `ANTHROPIC_MODEL=claude-opus-5-5`. If the model declines a request, a fallback model answers automatically.
 
-### 2. Приложение
+### 2. App
 
-Добавьте в `local.properties` в корне проекта. Файл не попадает в git.
+Add these to `local.properties`, then rebuild. The file is ignored by git.
 
 ```properties
 COOKORA_API_URL=http://192.168.1.10:8000
-COOKORA_DEV_TOKEN=то же значение, что DEV_TOKEN на сервере
+COOKORA_DEV_TOKEN=same value as DEV_TOKEN on the backend
 MAPS_API_KEY=
 FIREBASE_API_KEY=
 FIREBASE_APP_ID=
 FIREBASE_PROJECT_ID=
 ```
 
-- Для телефона укажите адрес компьютера в той же сети Wi-Fi, для эмулятора `http://10.0.2.2:8000`. Незашифрованный HTTP разрешён только в отладочной сборке.
-- `MAPS_API_KEY` нужен для Maps SDK for Android. Ограничьте его именем пакета (`com.cookora`, для отладки `com.cookora.debug`) и отпечатком подписи.
-- В Firebase включите вход по почте и анонимный вход. `google-services.json` не нужен.
+- **Address:** use your computer's local IP for a phone on the same Wi-Fi, or `http://10.0.2.2:8000` for an emulator. Plain HTTP is allowed only in debug builds.
+- **Maps:** the key needs Maps SDK for Android. Restrict it to the package name (`com.cookora`, or `com.cookora.debug` for debug) and your signing fingerprint.
+- **Firebase:** enable email and anonymous sign-in. `google-services.json` is not needed.
 
-## Релизная сборка
+## Project structure
 
-Создайте ключ подписи и добавьте его в `local.properties`:
+```
+app/       Compose screens, Hilt, notifications, camera, voice, 3D
+data/      Room, DataStore, Retrofit, Firebase Auth, sync, demo chef, recipe catalogue
+domain/    Pure Kotlin: models, budget, pantry, meal planner, levels, voice commands
+backend/   FastAPI and PostgreSQL: AI chef, vision, stores, sync
+tools/     Generator of the 3D dishes and the mascot
+```
+
+- **Offline first.** Screens always read from the local database, and the network only adds to it.
+- **Sync** starts after sign-in. Records merge by modification time, and a conflicting write is merged again.
+- **Secrets.** The AI and Places keys live only on the backend. Each user has a daily AI limit (`AI_DAILY_LIMIT`).
+
+<details>
+<summary><b>API endpoints</b></summary>
+
+| Method | Path | Purpose |
+| --- | --- | --- |
+| POST | `/v1/chef/chat` | Chef's reply as a stream (SSE) |
+| POST | `/v1/chef/recipe` | New recipe |
+| POST | `/v1/vision/ingredients` | Ingredients in a photo |
+| POST | `/v1/vision/dish` | Feedback on a dish |
+| POST | `/v1/stores/nearby` | Nearby stores |
+| POST | `/v1/stores/route` | Route to a store |
+| GET, PUT | `/v1/sync` | Kitchen sync |
+| GET | `/v1/account/export` | Export your data |
+| DELETE | `/v1/account` | Delete the account |
+
+</details>
+
+## Tests
+
+```bash
+# App: logic, data and screen scenarios
+./gradlew test
+
+# The same scenarios with screenshots in app/build/screens
+./gradlew :app:testDebugUnitTest -Proborazzi.test.record=true
+
+# Backend: needs a running PostgreSQL
+cd backend
+pip install -r requirements-dev.txt
+python -m pytest
+```
+
+The backend tests expect the database `cookora_test` on port 5432. To start one:
+
+```bash
+docker run --rm -d -p 5432:5432 -e POSTGRES_USER=cookora -e POSTGRES_PASSWORD=cookora -e POSTGRES_DB=cookora_test postgres:16-alpine
+```
+
+## Release build
+
+Create a signing key and add it to `local.properties`:
 
 ```bash
 keytool -genkeypair -v -keystore cookora.jks -alias cookora -keyalg RSA -keysize 4096 -validity 10000
@@ -76,56 +233,21 @@ RELEASE_KEY_PASSWORD=
 ```
 
 ```bash
-./gradlew bundleRelease    # AAB для Google Play: app/build/outputs/bundle/release
+./gradlew bundleRelease    # AAB for Google Play: app/build/outputs/bundle/release
 ./gradlew assembleRelease  # APK: app/build/outputs/apk/release
 ```
 
-Для релиза нужны HTTPS-адрес сервера и Firebase: токен разработчика в релизную сборку не попадает.
+A release needs an HTTPS backend and Firebase, because the developer token is never included in release builds.
 
-## Устройство проекта
+## Limitations
 
-```
-domain/   чистый Kotlin: модели, бюджет, запасы, план меню, уровни, голосовые команды
-data/     Room, DataStore, Retrofit, Firebase Auth, синхронизация, демо-шеф, каталог рецептов
-app/      экраны на Compose, Hilt, уведомления, камера, голос, 3D
-backend/  FastAPI и PostgreSQL: AI-шеф, распознавание, магазины, синхронизация
-tools/    генератор 3D-моделей блюд и маскота
-```
+- **Prices are regional estimates**, not store data, because Google Places does not provide product prices. A store's basket is estimated from its price level and hidden when that is unknown. Exchange rates are approximate too.
+- **Meat safety is never judged from a photo.** The app recommends a thermometer.
+- **Allergen settings** hide dishes from recommendations and the menu. Always check the label of packaged food.
+- **Photos stay on the phone** and are not synced. They leave it only when you send one for analysis or share it.
+- **Dish pictures** are renders of the project's own 3D models, not photographs.
+- **Before publishing**, have native speakers review the translations and add your own privacy policy.
 
-- **Источник данных на экране всегда локальная база.** Сеть только дополняет её, поэтому всё, кроме AI, карт и штрихкодов, работает офлайн.
-- **Синхронизация** включается после входа. Записи сливаются по времени изменения, удалённые помечаются. Если другое устройство успело раньше, слияние повторяется.
-- **Уровни и достижения** вычисляются из дневника и нигде отдельно не хранятся.
-- **Ключи AI и Places** находятся только на сервере. У каждого пользователя дневной лимит запросов (`AI_DAILY_LIMIT`).
+## Fonts
 
-### API
-
-| Метод | Путь | Назначение |
-| --- | --- | --- |
-| POST | `/v1/chef/chat` | Ответ шефа потоком (SSE) |
-| POST | `/v1/chef/recipe` | Новый рецепт |
-| POST | `/v1/vision/ingredients` | Продукты на фото |
-| POST | `/v1/vision/dish` | Отзыв о блюде |
-| POST | `/v1/stores/nearby`, `/v1/stores/route` | Магазины и маршрут |
-| GET, PUT | `/v1/sync` | Синхронизация кухни |
-| GET | `/v1/account/export` | Выгрузка своих данных |
-| DELETE | `/v1/account` | Удаление аккаунта |
-
-## Тесты
-
-```bash
-./gradlew test                                                    # логика, данные и сценарии экранов
-./gradlew :app:testDebugUnitTest -Proborazzi.test.record=true     # плюс снимки в app/build/screens
-cd backend && pip install -r requirements-dev.txt && python -m pytest  # нужен PostgreSQL
-```
-
-## Что важно знать
-
-- **Цены это региональные оценки**, а не данные магазинов: Google Places не отдаёт цены на товары. Стоимость корзины по магазину считается из уровня цен сети, а если он неизвестен, цена не показывается. Курсы валют тоже ориентировочные.
-- **Безопасность мяса по фото не определяется.** Приложение советует термометр.
-- **Ограничение аллергенов** скрывает блюда из рекомендаций и плана, но состав покупного продукта проверяйте на упаковке.
-- **Вместо Firestore и Storage** данные хранит собственный сервер на PostgreSQL, чтобы не держать две облачные базы. Фото не покидают телефон, кроме отправки на анализ по вашему нажатию.
-- **Rive не используется:** его файлы создаются только в редакторе Rive. Движения маскота встроены в 3D-модель, пар и конфетти сделаны на Lottie и Canvas.
-- **Изображения блюд** это рендеры собственных 3D-моделей, а не фотографии.
-- **Перед публикацией** проверьте переводы с носителями языка и добавьте свою политику конфиденциальности.
-
-Шрифты Manrope и Source Serif распространяются по лицензии OFL, тексты лицензий в папке `licenses`.
+Manrope and Source Serif are distributed under the OFL. The license texts are in [`licenses`](licenses).

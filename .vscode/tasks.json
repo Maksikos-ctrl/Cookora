@@ -1,0 +1,54 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Install app",
+      "type": "shell",
+      "command": "./gradlew installDebug",
+      "windows": { "command": ".\\gradlew.bat installDebug" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run app on device",
+      "type": "shell",
+      "command": "adb shell am start -n com.cookora.debug/com.cookora.MainActivity",
+      "dependsOn": "Install app",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Build APK",
+      "type": "shell",
+      "command": "./gradlew assembleDebug",
+      "windows": { "command": ".\\gradlew.bat assembleDebug" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Test app",
+      "type": "shell",
+      "command": "./gradlew test",
+      "windows": { "command": ".\\gradlew.bat test" },
+      "group": { "kind": "test", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Start backend",
+      "type": "shell",
+      "command": "docker compose up --build",
+      "options": { "cwd": "${workspaceFolder}/backend" },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Show app logs",
+      "type": "shell",
+      "command": "adb logcat --pid=$(adb shell pidof -s com.cookora.debug)",
+      "windows": {
+        "command": "adb logcat --pid=$(adb shell pidof -s com.cookora.debug)",
+        "options": { "shell": { "executable": "powershell.exe", "args": ["-NoProfile", "-Command"] } }
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}

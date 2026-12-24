@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "fwcd.kotlin",
+    "vscjava.vscode-gradle",
+    "ms-python.python",
+    "ms-azuretools.vscode-docker"
+  ]
+}
