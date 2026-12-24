@@ -46,7 +46,50 @@
   "oats": "Haferflocken",
   "banana": "Banane",
   "yogurt": "Naturjoghurt",
-  "tofu": "Tofu"
+  "tofu": "Tofu",
+  "tomatoes": "Tomaten",
+  "canned_tomatoes": "Dosentomaten",
+  "bell_pepper": "Paprika",
+  "zucchini": "Zucchini",
+  "eggplant": "Aubergine",
+  "pumpkin": "Kürbis",
+  "avocado": "Avocado",
+  "lettuce": "Römersalat",
+  "peas": "Grüne Erbsen",
+  "apple": "Apfel",
+  "ginger": "Frischer Ingwer",
+  "bread": "Brotscheiben",
+  "breadcrumbs": "Semmelbrösel",
+  "burger_buns": "Burgerbrötchen",
+  "tortillas": "Weizentortillas",
+  "lasagna_sheets": "Lasagneplatten",
+  "risotto_rice": "Risottoreis",
+  "chickpeas": "Kichererbsen (Dose)",
+  "kidney_beans": "Kidneybohnen (Dose)",
+  "curd_cheese": "Speisequark (Tworog)",
+  "mozzarella": "Mozzarella",
+  "cheddar": "Cheddar",
+  "mascarpone": "Mascarpone",
+  "ground_beef": "Rinderhackfleisch",
+  "pork_loin": "Schweinelachs",
+  "whole_chicken": "Ganzes Hähnchen",
+  "anchovies": "Sardellenfilets",
+  "broth": "Gemüsebrühe",
+  "coconut_milk": "Kokosmilch",
+  "curry_powder": "Currypulver",
+  "paprika": "Paprikapulver edelsüß",
+  "cumin": "Gemahlener Kreuzkümmel",
+  "oregano": "Getrockneter Oregano",
+  "cinnamon": "Zimt",
+  "sunflower_oil": "Sonnenblumenöl",
+  "tahini": "Tahin",
+  "dark_chocolate": "Zartbitterschokolade",
+  "cocoa": "Kakaopulver",
+  "baking_powder": "Backpulver",
+  "yeast": "Trockenhefe",
+  "coffee": "Gemahlener Kaffee",
+  "ladyfingers": "Löffelbiskuits",
+  "walnuts": "Walnüsse"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -324,6 +367,911 @@
     },
     {
      "text": "Feta am Stück darauflegen und sofort servieren."
+    }
+   ]
+  },
+  "shakshuka": {
+   "title": "Shakshuka",
+   "description": "Eier in würziger Tomaten-Paprika-Sauce.",
+   "steps": [
+    {
+     "text": "Paprika und Zwiebel würfeln, Knoblauch und Petersilie fein hacken."
+    },
+    {
+     "text": "Öl erhitzen, Zwiebel und Paprika darin weich dünsten."
+    },
+    {
+     "text": "Knoblauch, Kreuzkümmel und Paprikapulver einrühren, Tomaten zugeben und dick einkochen.",
+     "tip": "Jetzt abschmecken: Eine Prise Zucker mildert saure Tomaten."
+    },
+    {
+     "text": "Vier Mulden formen, Eier hineinschlagen und zugedeckt sanft garen.",
+     "done": "Das Eiweiß ist ganz fest, das Eigelb nach Geschmack."
+    },
+    {
+     "text": "Mit Petersilie bestreuen und direkt in der Pfanne servieren."
+    }
+   ]
+  },
+  "syrniki": {
+   "title": "Syrniki",
+   "description": "Zarte ukrainische Quarkküchlein mit Beeren.",
+   "steps": [
+    {
+     "text": "Quark mit Ei, Zucker, einer Prise Salz und zwei Dritteln des Mehls zerdrücken.",
+     "tip": "Trockenen Quark nehmen. Feuchten vorher im Sieb abtropfen lassen."
+    },
+    {
+     "text": "8 Kugeln formen, im restlichen Mehl wälzen und zu dicken Talern flach drücken."
+    },
+    {
+     "text": "Öl erhitzen und die Taler bei mittlerer Hitze braten.",
+     "done": "Die Unterseite ist goldbraun."
+    },
+    {
+     "text": "Wenden und die andere Seite zugedeckt braten.",
+     "done": "Sie federn auf Druck zurück und sind innen heiß."
+    },
+    {
+     "text": "Warm mit saurer Sahne und Beeren servieren."
+    }
+   ]
+  },
+  "overnight_oats": {
+   "title": "Overnight Oats mit Beeren",
+   "description": "Abends rühren, morgens essen. Ganz ohne Kochen.",
+   "steps": [
+    {
+     "text": "Haferflocken, Milch, Joghurt und die Hälfte des Honigs verrühren."
+    },
+    {
+     "text": "Mit den meisten Beeren in zwei Gläser schichten."
+    },
+    {
+     "text": "Verschließen und über Nacht kühlen, mindestens 6 Stunden.",
+     "tip": "Im Kühlschrank halten die Gläser bis zu 2 Tage."
+    },
+    {
+     "text": "Mit den restlichen Beeren und Honig servieren."
+    }
+   ]
+  },
+  "avocado_toast": {
+   "title": "Avocadotoast mit pochiertem Ei",
+   "description": "Knuspriges Brot, cremige Avocado und flüssiges Eigelb.",
+   "steps": [
+    {
+     "text": "Brot in einer trockenen Pfanne von beiden Seiten rösten."
+    },
+    {
+     "text": "Avocado in Scheiben schneiden, mit Zitronensaft und Salz würzen, Chili fein hacken."
+    },
+    {
+     "text": "Eier in gerade siedendes Wasser gleiten lassen und pochieren.",
+     "tip": "Jedes Ei erst in eine Tasse schlagen, so gleitet es heil ins Wasser.",
+     "done": "Das Eiweiß ist fest. Für festes Eigelb länger garen."
+    },
+    {
+     "text": "Avocado und Eier auf das Brot legen, mit Öl beträufeln und mit Chili bestreuen."
+    }
+   ]
+  },
+  "french_toast": {
+   "title": "French Toast",
+   "description": "Außen goldbraun, innen zart, mit Banane und Beeren.",
+   "steps": [
+    {
+     "text": "Eier mit Milch, Zimt und einer Prise Salz verquirlen."
+    },
+    {
+     "text": "Brot darin einweichen und einmal wenden.",
+     "tip": "Leicht altbackenes Brot saugt besser und zerfällt nicht."
+    },
+    {
+     "text": "Butter schmelzen und die erste Seite bei mittlerer Hitze braten.",
+     "done": "Die Unterseite ist kräftig goldbraun."
+    },
+    {
+     "text": "Wenden und die andere Seite braten.",
+     "done": "Auf Druck tritt kein flüssiges Ei aus."
+    },
+    {
+     "text": "Mit Banane und Beeren stapeln und mit Honig beträufeln."
+    }
+   ]
+  },
+  "crepes": {
+   "title": "Dünne französische Crêpes",
+   "description": "Hauchdünne Crêpes für einen langsamen Morgen.",
+   "steps": [
+    {
+     "text": "Mehl, Zucker und Eier verquirlen, nach und nach die Milch und die Hälfte der geschmolzenen Butter einrühren.",
+     "tip": "Die Milch langsam zugießen, dann gibt es keine Klümpchen."
+    },
+    {
+     "text": "Den Teig ruhen lassen."
+    },
+    {
+     "text": "Heiße Pfanne buttern, wenig Teig hineingeben und dünn verteilen.",
+     "done": "Die Ränder sind trocken und lösen sich leicht."
+    },
+    {
+     "text": "Wenden und kurz fertig backen. Mit dem übrigen Teig wiederholen."
+    },
+    {
+     "text": "Falten und mit saurer Sahne und Beeren servieren."
+    }
+   ]
+  },
+  "apple_porridge": {
+   "title": "Apfel-Zimt-Porridge",
+   "description": "Eine warme Schüssel, die nach Apfelkuchen schmeckt.",
+   "steps": [
+    {
+     "text": "Äpfel schälen und klein würfeln."
+    },
+    {
+     "text": "Butter schmelzen und die Hälfte der Äpfel mit dem Zimt weich dünsten."
+    },
+    {
+     "text": "Haferflocken und Milch zugeben und unter Rühren köcheln.",
+     "done": "Der Porridge ist dick und cremig."
+    },
+    {
+     "text": "Mit frischem Apfel und Honig servieren."
+    }
+   ]
+  },
+  "smoothie_bowl": {
+   "title": "Beeren-Smoothie-Bowl",
+   "description": "Dick, kalt und rosa, mit knusprigem Topping.",
+   "steps": [
+    {
+     "text": "Haferflocken mit Honig in einer trockenen Pfanne unter Rühren rösten und abkühlen lassen.",
+     "done": "Die Flocken sind goldbraun und duften nussig."
+    },
+    {
+     "text": "Bananen in Scheiben schneiden, einige Scheiben beiseitelegen."
+    },
+    {
+     "text": "Die meisten Beeren mit Banane und Joghurt mixen.",
+     "tip": "Tiefgekühlte Beeren nehmen: So wird die Bowl löffelfest."
+    },
+    {
+     "text": "In Schalen füllen, Haferflocken, Bananenscheiben und Beeren darauf verteilen."
+    }
+   ]
+  },
+  "chicken_noodle_soup": {
+   "title": "Hühnersuppe mit Nudeln",
+   "description": "Klare Sonntagsbrühe wie bei Oma.",
+   "steps": [
+    {
+     "text": "Hähnchen und halbierte Zwiebel mit 1,5 Litern kaltem Wasser aufkochen, abschäumen und sanft köcheln.",
+     "tip": "Nur ganz leicht sieden lassen, dann bleibt die Brühe klar.",
+     "done": "74 °C im Inneren des Fleisches."
+    },
+    {
+     "text": "Karotten und Knoblauch in Scheiben schneiden, Petersilie hacken."
+    },
+    {
+     "text": "Fleisch und Zwiebel herausnehmen. Karotten und Knoblauch in der Brühe garen und salzen."
+    },
+    {
+     "text": "Nudeln getrennt in Salzwasser kochen und abgießen."
+    },
+    {
+     "text": "Fleisch zerzupfen und mit Nudeln und Petersilie in der Brühe servieren."
+    }
+   ]
+  },
+  "tomato_soup": {
+   "title": "Cremige Tomatensuppe",
+   "description": "Samtige Suppe aus Dosen, die immer im Haus sind.",
+   "steps": [
+    {
+     "text": "Zwiebel und Knoblauch hacken."
+    },
+    {
+     "text": "Beides im Olivenöl weich dünsten."
+    },
+    {
+     "text": "Tomaten, Zucker und Brühe zugeben und köcheln."
+    },
+    {
+     "text": "Sahne und die Hälfte des Basilikums zugeben und glatt mixen.",
+     "tip": "Bei heißer Suppe den Dampf aus dem Mixer entweichen lassen."
+    },
+    {
+     "text": "Mit geröstetem Brot und dem restlichen Basilikum servieren."
+    }
+   ]
+  },
+  "pumpkin_soup": {
+   "title": "Kürbissuppe mit Ingwer",
+   "description": "Leuchtende Herbstsuppe mit salzigem Feta.",
+   "steps": [
+    {
+     "text": "Kürbis schälen, entkernen und würfeln. Zwiebel, Knoblauch und Ingwer hacken.",
+     "tip": "Hokkaido-Kürbis muss man nicht schälen."
+    },
+    {
+     "text": "Zwiebel, Knoblauch und Ingwer im Öl weich dünsten."
+    },
+    {
+     "text": "Kürbis und Brühe zugeben und köcheln.",
+     "done": "Ein Messer gleitet mühelos in den Kürbis."
+    },
+    {
+     "text": "Sahne angießen und seidig mixen."
+    },
+    {
+     "text": "Mit zerbröseltem Feta und schwarzem Pfeffer servieren."
+    }
+   ]
+  },
+  "mushroom_soup": {
+   "title": "Champignoncremesuppe",
+   "description": "Kräftiger Pilzgeschmack mit knusprigen Croûtons.",
+   "steps": [
+    {
+     "text": "Champignons in Scheiben schneiden, Zwiebel, Knoblauch und Petersilie hacken, Brot würfeln."
+    },
+    {
+     "text": "Zwiebel, Pilze und Knoblauch im Großteil der Butter braten.",
+     "done": "Die Flüssigkeit ist verdampft, die Pilze sind gebräunt."
+    },
+    {
+     "text": "Mehl einrühren, Brühe angießen und köcheln."
+    },
+    {
+     "text": "Brotwürfel in der restlichen Butter knusprig braten."
+    },
+    {
+     "text": "Sahne zugeben, mixen und erwärmen, nicht kochen."
+    },
+    {
+     "text": "Mit Croûtons und Petersilie servieren."
+    }
+   ]
+  },
+  "beef_goulash": {
+   "title": "Rindergulasch",
+   "description": "Lange geschmortes Rind in sämiger Paprikasauce.",
+   "steps": [
+    {
+     "text": "Fleisch in 3 cm große Würfel schneiden, Zwiebeln, Kartoffeln und Karotten würfeln, Knoblauch zerdrücken."
+    },
+    {
+     "text": "Zwiebeln im Öl langsam goldgelb braten.",
+     "tip": "Den Zwiebeln Zeit geben: Sie binden die Sauce."
+    },
+    {
+     "text": "Hitze erhöhen und das Fleisch anbraten."
+    },
+    {
+     "text": "Vom Herd nehmen, Paprikapulver, Knoblauch, Kreuzkümmel und Tomatenmark einrühren. Mit Wasser bedecken und zugedeckt schmoren.",
+     "tip": "Paprikapulver verbrennt in Sekunden und wird bitter.",
+     "done": "Das Fleisch ist fast zart."
+    },
+    {
+     "text": "Kartoffeln und Karotten zugeben und weiterschmoren.",
+     "done": "Das Fleisch zerfällt unter der Gabel."
+    },
+    {
+     "text": "Salzen, einige Minuten ruhen lassen und servieren."
+    }
+   ]
+  },
+  "pork_ramen": {
+   "title": "Ramen mit Schweinefleisch",
+   "description": "Sojabrühe, bissfeste Nudeln und ein zartes Ei.",
+   "steps": [
+    {
+     "text": "Eier kochen, in kaltem Wasser abschrecken und schälen."
+    },
+    {
+     "text": "Fleisch am Stück im Sesamöl rundum braten. Ruhen lassen und dünn aufschneiden.",
+     "done": "Mindestens 70 °C in der Mitte."
+    },
+    {
+     "text": "Brühe mit Sojasauce, Knoblauch- und Ingwerscheiben köcheln.",
+     "tip": "Wer klare Brühe mag, gießt sie durch ein Sieb."
+    },
+    {
+     "text": "Nudeln kochen und abgießen."
+    },
+    {
+     "text": "Nudeln und Spinat in Schalen geben, heiße Brühe angießen und mit Fleisch, halbierten Eiern und Frühlingszwiebeln belegen."
+    }
+   ]
+  },
+  "carbonara": {
+   "title": "Spaghetti Carbonara",
+   "description": "Speck, Eier und Käse. Keine Sahne.",
+   "steps": [
+    {
+     "text": "Pasta in leicht gesalzenem Wasser kochen und eine Tasse Wasser aufheben."
+    },
+    {
+     "text": "Speck würfeln, knusprig braten und die Pfanne vom Herd nehmen."
+    },
+    {
+     "text": "Eier mit dem Großteil des Parmesans und viel schwarzem Pfeffer verquirlen.",
+     "tip": "Die Eier werden nur sanft erwärmt, daher sehr frische oder pasteurisierte nehmen."
+    },
+    {
+     "text": "Abseits der Hitze die heiße Pasta mit dem Speck, dann mit den Eiern und etwas Nudelwasser mischen.",
+     "done": "Die Sauce ist glänzend und cremig, nicht gestockt."
+    },
+    {
+     "text": "Sofort mit dem restlichen Parmesan servieren."
+    }
+   ]
+  },
+  "bolognese": {
+   "title": "Spaghetti Bolognese",
+   "description": "Der Familienklassiker mit langsam gekochter Fleischsauce.",
+   "steps": [
+    {
+     "text": "Zwiebel und Karotte fein würfeln, Knoblauch hacken."
+    },
+    {
+     "text": "Gemüse im Olivenöl weich dünsten."
+    },
+    {
+     "text": "Hitze erhöhen, Hackfleisch anbraten, dann das Tomatenmark einrühren.",
+     "done": "Es ist kein rosa Fleisch mehr zu sehen."
+    },
+    {
+     "text": "Tomaten und etwas Wasser zugeben und bei kleiner Hitze köcheln.",
+     "tip": "Länger ist besser: Eine halbe Stunde mehr schadet nie."
+    },
+    {
+     "text": "Pasta in Salzwasser kochen und abgießen."
+    },
+    {
+     "text": "Mit der Sauce mischen, Parmesan und Basilikum darübergeben."
+    }
+   ]
+  },
+  "lasagna": {
+   "title": "Lasagne",
+   "description": "Schichten aus Fleischsauce, Béchamel und geschmolzenem Käse.",
+   "steps": [
+    {
+     "text": "Zwiebel und Knoblauch hacken und mit dem Hackfleisch im Öl anbraten."
+    },
+    {
+     "text": "Tomaten zugeben, würzen und zu einer dicken Sauce einkochen."
+    },
+    {
+     "text": "In einem zweiten Topf Butter schmelzen, Mehl einrühren, Milch angießen und köcheln.",
+     "tip": "Beim Zugießen der Milch ständig mit dem Schneebesen rühren.",
+     "done": "Die Béchamel überzieht einen Löffel."
+    },
+    {
+     "text": "Fleischsauce, Platten und Béchamel in eine Form schichten. Mit Béchamel, Mozzarella und Parmesan abschließen."
+    },
+    {
+     "text": "Backen.",
+     "done": "Die Oberfläche ist goldbraun, ein Messer gleitet leicht hinein."
+    },
+    {
+     "text": "Ruhen lassen, damit die Stücke ihre Form halten."
+    }
+   ]
+  },
+  "pizza_margherita": {
+   "title": "Pizza Margherita",
+   "description": "Tomate, Mozzarella, Basilikum und ein knuspriger Rand.",
+   "steps": [
+    {
+     "text": "Mehl, Hefe, einen Teelöffel Salz, die Hälfte des Öls und 190 ml warmes Wasser mischen. 10 Minuten kneten.",
+     "done": "Der Teig ist glatt und elastisch."
+    },
+    {
+     "text": "Zugedeckt an einem warmen Ort gehen lassen.",
+     "done": "Der Teig hat sich verdoppelt."
+    },
+    {
+     "text": "Tomaten mit Oregano und Salz zerdrücken. Teig zu zwei Fladen ziehen und mit Sauce bestreichen."
+    },
+    {
+     "text": "Mozzarella darüberzupfen und auf einem sehr heißen Blech backen.",
+     "tip": "Den Ofen samt Blech mindestens 20 Minuten vorheizen.",
+     "done": "Der Rand ist gebräunt, der Käse blubbert."
+    },
+    {
+     "text": "Mit Basilikum und dem restlichen Öl servieren."
+    }
+   ]
+  },
+  "mushroom_risotto": {
+   "title": "Pilzrisotto",
+   "description": "Cremiger Reis, der Geduld belohnt.",
+   "steps": [
+    {
+     "text": "Champignons in Scheiben schneiden, Zwiebel, Knoblauch und Petersilie fein hacken. Brühe erhitzen."
+    },
+    {
+     "text": "Pilze in einem Drittel der Butter bräunen, zuletzt Knoblauch zugeben und beiseitestellen."
+    },
+    {
+     "text": "Zwiebel in einem weiteren Drittel der Butter weich dünsten, Reis zugeben und rühren.",
+     "done": "Die Ränder der Körner sind glasig."
+    },
+    {
+     "text": "Heiße Brühe kellenweise zugeben, rühren und jeweils aufsaugen lassen.",
+     "done": "Der Reis ist gar, hat aber leichten Biss."
+    },
+    {
+     "text": "Vom Herd nehmen, Pilze, restliche Butter und Parmesan einrühren.",
+     "tip": "Eine Minute kräftig rühren: Das macht ihn cremig."
+    },
+    {
+     "text": "Sofort mit Petersilie servieren."
+    }
+   ]
+  },
+  "chicken_curry": {
+   "title": "Hähnchencurry mit Kokos",
+   "description": "Mild, goldgelb und in unter einer Stunde fertig.",
+   "steps": [
+    {
+     "text": "Reis waschen, mit doppelter Menge Wasser zugedeckt bei kleiner Hitze garen."
+    },
+    {
+     "text": "Zwiebel, Knoblauch und Ingwer hacken. Hähnchen auf einem eigenen Brett würfeln.",
+     "tip": "Nach rohem Hähnchen Hände, Messer und Brett waschen."
+    },
+    {
+     "text": "Zwiebel, Knoblauch und Ingwer im Öl weich dünsten, dann das Currypulver eine Minute mitrösten."
+    },
+    {
+     "text": "Hähnchen zugeben und braten, bis es rundum weiß ist."
+    },
+    {
+     "text": "Kokosmilch und Tomaten zugeben und köcheln.",
+     "done": "74 °C im Inneren des Fleisches, die Sauce ist dick."
+    },
+    {
+     "text": "Salzen und mit dem Reis servieren."
+    }
+   ]
+  },
+  "egg_fried_rice": {
+   "title": "Gebratener Reis mit Ei",
+   "description": "Das Beste, was Reis von gestern passieren kann.",
+   "steps": [
+    {
+     "text": "Reis kochen, abgießen und auf einem Blech abkühlen lassen.",
+     "tip": "Ideal ist Reis vom Vortag. Schnell abkühlen und im Kühlschrank aufbewahren."
+    },
+    {
+     "text": "Karotte würfeln, Frühlingszwiebeln und Knoblauch in Scheiben schneiden."
+    },
+    {
+     "text": "Eier in der Hälfte des Sesamöls zu Rührei braten und beiseitestellen."
+    },
+    {
+     "text": "Karotte, Erbsen und Knoblauch im restlichen Öl bei starker Hitze braten."
+    },
+    {
+     "text": "Reis, Sojasauce und Eier zugeben und unter Rühren braten.",
+     "done": "Der Reis ist dampfend heiß und körnig."
+    },
+    {
+     "text": "Mit Frühlingszwiebeln bestreuen."
+    }
+   ]
+  },
+  "beef_tacos": {
+   "title": "Tacos mit Rindfleisch",
+   "description": "Freitagabend in 25 Minuten.",
+   "steps": [
+    {
+     "text": "Zwiebel und Knoblauch hacken, Tomaten würfeln, Salat in Streifen schneiden."
+    },
+    {
+     "text": "Hackfleisch und Zwiebel im Öl bei starker Hitze braten.",
+     "done": "Das Fleisch ist gebräunt und nicht mehr rosa."
+    },
+    {
+     "text": "Knoblauch, Kreuzkümmel, Paprikapulver und etwas Wasser zugeben und schmoren."
+    },
+    {
+     "text": "Tortillas in einer trockenen Pfanne erwärmen.",
+     "tip": "In ein Tuch gewickelt bleiben sie weich."
+    },
+    {
+     "text": "Mit Fleisch, Gemüse und geriebenem Cheddar füllen und mit Zitrone beträufeln."
+    }
+   ]
+  },
+  "cheeseburger": {
+   "title": "Hausgemachter Cheeseburger",
+   "description": "Saftiges Patty, geschmolzener Cheddar und eine schnelle Sauce.",
+   "steps": [
+    {
+     "text": "Aus dem Hackfleisch 2 Pattys formen, etwas breiter als die Brötchen, ohne zu kneten.",
+     "tip": "Eine Mulde in die Mitte drücken, dann bleibt das Patty flach."
+    },
+    {
+     "text": "Tomate und Zwiebel in Scheiben schneiden, Salat waschen, Joghurt mit Tomatenmark verrühren."
+    },
+    {
+     "text": "Pattys salzen und die erste Seite bei starker Hitze braten."
+    },
+    {
+     "text": "Wenden, Cheddar auflegen und fertig braten.",
+     "done": "71 °C in der Mitte."
+    },
+    {
+     "text": "Brötchen auf den Schnittflächen rösten."
+    },
+    {
+     "text": "Brötchen mit Sauce bestreichen und mit Salat, Patty, Tomate und Zwiebel belegen."
+    }
+   ]
+  },
+  "chili_con_carne": {
+   "title": "Chili con Carne",
+   "description": "Ein Topf, milde Schärfe, am nächsten Tag noch besser.",
+   "steps": [
+    {
+     "text": "Paprika und Zwiebel würfeln, Knoblauch und Chili hacken.",
+     "tip": "Nach dem Chili nicht die Augen berühren."
+    },
+    {
+     "text": "Hackfleisch im Öl anbraten.",
+     "done": "Es ist kein rosa Fleisch mehr zu sehen."
+    },
+    {
+     "text": "Gemüse, Kreuzkümmel und Paprikapulver zugeben und braten."
+    },
+    {
+     "text": "Tomaten und abgetropfte Bohnen zugeben und köcheln.",
+     "done": "Die Sauce ist dick und glänzend."
+    },
+    {
+     "text": "Salzen und heiß servieren."
+    }
+   ]
+  },
+  "roast_chicken": {
+   "title": "Brathähnchen mit Kartoffeln",
+   "description": "Knusprige Haut, Zitrone und Knoblauch von einem Blech.",
+   "steps": [
+    {
+     "text": "Kartoffeln in Stücke schneiden, Zitrone halbieren."
+    },
+    {
+     "text": "Weiche Butter mit Paprikapulver, Salz und zwei zerdrückten Knoblauchzehen mischen. Hähnchen trocken tupfen und einreiben.",
+     "tip": "Rohes Hähnchen nicht waschen: Spritzer verbreiten Keime."
+    },
+    {
+     "text": "Eine halbe Zitrone hineinlegen, Kartoffeln, Öl und restlichen Knoblauch ringsum verteilen und braten.",
+     "done": "74 °C an der dicksten Stelle der Keule, klarer Saft."
+    },
+    {
+     "text": "Hähnchen herausnehmen und ruhen lassen.",
+     "tip": "Die Kartoffeln im ausgeschalteten Ofen lassen."
+    },
+    {
+     "text": "Zerteilen und mit Kartoffeln und der restlichen Zitrone servieren."
+    }
+   ]
+  },
+  "schnitzel": {
+   "title": "Schweineschnitzel",
+   "description": "Goldenes Sonntagsschnitzel mit Petersilienkartoffeln.",
+   "steps": [
+    {
+     "text": "Kartoffeln in Salzwasser kochen.",
+     "done": "Ein Messer gleitet leicht hinein."
+    },
+    {
+     "text": "Fleisch in 4 Scheiben schneiden, 5 mm dünn klopfen und salzen."
+    },
+    {
+     "text": "Erst in Mehl, dann in verquirltem Ei, dann in Semmelbröseln wenden.",
+     "tip": "Brösel nicht andrücken, dann wird die Panade luftig."
+    },
+    {
+     "text": "Portionsweise in heißem Öl etwa 3 Minuten pro Seite braten.",
+     "done": "Außen kräftig goldbraun, innen nicht rosa."
+    },
+    {
+     "text": "Kartoffeln in Butter und Petersilie schwenken und mit Zitrone servieren."
+    }
+   ]
+  },
+  "chicken_souvlaki": {
+   "title": "Hähnchen-Souvlaki",
+   "description": "Griechische Spieße mit kühler Joghurtsauce.",
+   "steps": [
+    {
+     "text": "Paprika und Zucchini in Stücke schneiden, dann das Hähnchen auf einem eigenen Brett in 3 cm große Würfel."
+    },
+    {
+     "text": "Öl, Saft einer halben Zitrone, Oregano und zwei zerdrückte Knoblauchzehen mischen. Hähnchen darin wenden und kühlen.",
+     "tip": "Holzspieße solange wässern, damit sie nicht verbrennen."
+    },
+    {
+     "text": "Gurke raspeln, ausdrücken und mit Joghurt, restlichem Knoblauch und Salz verrühren."
+    },
+    {
+     "text": "Hähnchen und Gemüse aufspießen und in einer Grillpfanne rundum braten.",
+     "done": "74 °C im Inneren des Fleisches."
+    },
+    {
+     "text": "Mit Sauce und Zitronenspalten servieren."
+    }
+   ]
+  },
+  "varenyky": {
+   "title": "Warenyky mit Kartoffeln",
+   "description": "Ukrainische Teigtaschen mit goldenen Zwiebeln.",
+   "steps": [
+    {
+     "text": "Mehl, Ei, eine Prise Salz und etwa 180 ml warmes Wasser zu einem weichen Teig kneten. Abdecken, bis die Kartoffeln gar sind."
+    },
+    {
+     "text": "Kartoffeln schälen, in Salzwasser kochen, abgießen und stampfen."
+    },
+    {
+     "text": "Gewürfelte Zwiebeln langsam in der Butter braten.",
+     "done": "Die Zwiebeln sind goldgelb und süß."
+    },
+    {
+     "text": "Kartoffeln mit der Hälfte der Zwiebeln mischen. Teig ausrollen, Kreise ausstechen, füllen und zudrücken.",
+     "tip": "Kein Mehl an die Ränder kommen lassen, sonst halten sie nicht."
+    },
+    {
+     "text": "Portionsweise in Salzwasser kochen.",
+     "done": "Sie schwimmen seit 2 bis 3 Minuten oben."
+    },
+    {
+     "text": "Mit den restlichen Zwiebeln und saurer Sahne servieren."
+    }
+   ]
+  },
+  "holubtsi": {
+   "title": "Holubzi",
+   "description": "Kohlrouladen mit Rind und Reis in Tomatensauce.",
+   "steps": [
+    {
+     "text": "Strunk herausschneiden, Kohlkopf kochen und die weichen Blätter ablösen.",
+     "tip": "Dicke Blattrippen flach schneiden, dann rollen sich die Blätter leicht."
+    },
+    {
+     "text": "Reis halb gar kochen und abgießen."
+    },
+    {
+     "text": "Gewürfelte Zwiebel und geraspelte Karotte im Öl braten."
+    },
+    {
+     "text": "Hackfleisch, Reis, Gemüse, Knoblauch und Salz mischen. Portionen der Füllung in die Blätter wickeln."
+    },
+    {
+     "text": "Rouladen dicht in einen Topf legen, Tomaten und ein Glas Wasser angießen und zugedeckt schmoren.",
+     "done": "Die Blätter sind zart, innen 71 °C."
+    },
+    {
+     "text": "Mit saurer Sahne servieren."
+    }
+   ]
+  },
+  "deruny": {
+   "title": "Deruny",
+   "description": "Knusprige ukrainische Kartoffelpuffer.",
+   "steps": [
+    {
+     "text": "Kartoffeln und Zwiebel schälen, fein reiben und den Saft ausdrücken.",
+     "tip": "Dank der Zwiebel werden die Kartoffeln nicht grau."
+    },
+    {
+     "text": "Mit Ei, Mehl und Salz mischen."
+    },
+    {
+     "text": "Öl erhitzen und den Teig löffelweise hineingeben.",
+     "done": "Die Ränder sind braun und knusprig."
+    },
+    {
+     "text": "Wenden und die andere Seite braten.",
+     "done": "Innen weich, ohne Geschmack nach roher Kartoffel."
+    },
+    {
+     "text": "Auf Küchenpapier abtropfen lassen und heiß mit saurer Sahne servieren."
+    }
+   ]
+  },
+  "ratatouille": {
+   "title": "Ratatouille",
+   "description": "Provenzalisches Gemüse, als Spirale gebacken.",
+   "steps": [
+    {
+     "text": "Aubergine, Zucchini und Tomaten in dünne Scheiben schneiden. Paprika und Zwiebel würfeln, Knoblauch hacken."
+    },
+    {
+     "text": "Zwiebel, Paprika und Knoblauch in der Hälfte des Öls weich dünsten."
+    },
+    {
+     "text": "Dosentomaten zugeben und zu einer Sauce einkochen."
+    },
+    {
+     "text": "Sauce in einer Form verteilen, Scheiben spiralförmig hineinstellen, mit Öl bepinseln und backen.",
+     "tip": "Die erste halbe Stunde mit Backpapier abdecken, damit nichts austrocknet.",
+     "done": "Das Gemüse ist weich und leicht gebräunt."
+    },
+    {
+     "text": "Mit Basilikum bestreuen und mit Brot servieren."
+    }
+   ]
+  },
+  "stuffed_peppers": {
+   "title": "Überbackene gefüllte Paprika",
+   "description": "Süße Ofenpaprika mit Rind, Reis und Käse.",
+   "steps": [
+    {
+     "text": "Reis fast gar kochen und abgießen."
+    },
+    {
+     "text": "Paprika längs halbieren und entkernen. Zwiebel und Knoblauch hacken."
+    },
+    {
+     "text": "Zwiebel, Knoblauch und Hackfleisch im Öl braten, Tomaten zugeben und dick einkochen.",
+     "done": "Es ist kein rosa Fleisch mehr zu sehen."
+    },
+    {
+     "text": "Reis untermischen, Paprika füllen und mit geriebenem Cheddar bestreuen."
+    },
+    {
+     "text": "Backen.",
+     "done": "Die Paprika sind weich, der Käse ist goldbraun."
+    },
+    {
+     "text": "5 Minuten ruhen lassen und servieren."
+    }
+   ]
+  },
+  "hummus": {
+   "title": "Hummus mit Röstbrot",
+   "description": "Seidige Kichererbsencreme in 15 Minuten.",
+   "steps": [
+    {
+     "text": "Tahin, Zitronensaft, Knoblauch und 3 Esslöffel Eiswasser mixen.",
+     "done": "Die Paste ist hell und luftig."
+    },
+    {
+     "text": "Abgetropfte Kichererbsen, Kreuzkümmel und Salz zugeben und einige Minuten mixen.",
+     "tip": "Die Häutchen abreiben, dann wird der Hummus besonders glatt."
+    },
+    {
+     "text": "Brot in einer trockenen Pfanne rösten."
+    },
+    {
+     "text": "Hummus auf einem Teller verstreichen, mit Olivenöl beträufeln und mit dem Röstbrot servieren."
+    }
+   ]
+  },
+  "caesar_salad": {
+   "title": "Caesar Salad mit Hähnchen",
+   "description": "Knackige Blätter, warmes Hähnchen und leichtes Joghurtdressing.",
+   "steps": [
+    {
+     "text": "Hähnchen salzen und in der Hälfte des Öls braten, einmal wenden.",
+     "done": "74 °C in der Mitte."
+    },
+    {
+     "text": "Brot würfeln und im restlichen Öl knusprig braten."
+    },
+    {
+     "text": "Sardellen mit Knoblauch zerdrücken, mit Joghurt, Zitronensaft und der Hälfte des Parmesans verrühren.",
+     "tip": "Wer keinen Fisch isst, lässt die Sardellen weg und salzt mehr."
+    },
+    {
+     "text": "Salat zerzupfen, Tomaten halbieren, Hähnchen in Scheiben schneiden."
+    },
+    {
+     "text": "Salat mit dem Dressing mischen, Hähnchen, Tomaten, Croûtons und Parmesan daraufgeben."
+    }
+   ]
+  },
+  "brownies": {
+   "title": "Saftige Brownies",
+   "description": "Rissige Kruste und feuchter Schokoladenkern.",
+   "steps": [
+    {
+     "text": "Schokolade und Butter über einem Topf mit gerade siedendem Wasser schmelzen."
+    },
+    {
+     "text": "Zucker einrühren, dann die Eier einzeln unterschlagen.",
+     "tip": "2 Minuten schlagen: Das ergibt die glänzende Kruste."
+    },
+    {
+     "text": "Mehl, Kakao und eine Prise Salz unterheben und in eine ausgelegte 20-cm-Form füllen."
+    },
+    {
+     "text": "Backen.",
+     "done": "Am Holzstäbchen bleiben feuchte Krümel."
+    },
+    {
+     "text": "In der Form ganz abkühlen lassen und in Quadrate schneiden."
+    }
+   ]
+  },
+  "apple_pie": {
+   "title": "Apfelkuchen mit Gitter",
+   "description": "Buttriger Teig und Äpfel mit Zimt.",
+   "steps": [
+    {
+     "text": "Kalte Butter mit Mehl und einer Prise Salz verreiben. 5 Esslöffel Eiswasser zugeben und zu einem Teig formen.",
+     "tip": "Schnell arbeiten: Mit kalter Butter wird der Teig blättrig."
+    },
+    {
+     "text": "Halbieren, einwickeln und kühlen."
+    },
+    {
+     "text": "Äpfel schälen, in Scheiben schneiden und mit Zitronensaft, Zucker und Zimt mischen."
+    },
+    {
+     "text": "Eine 24-cm-Form mit der Hälfte des Teigs auslegen, Äpfel einfüllen, mit Teigstreifen belegen und mit verquirltem Ei bestreichen."
+    },
+    {
+     "text": "Backen.",
+     "done": "Die Kruste ist goldbraun, der Saft blubbert."
+    },
+    {
+     "text": "Vor dem Anschneiden abkühlen lassen, damit die Füllung fest wird."
+    }
+   ]
+  },
+  "tiramisu": {
+   "title": "Tiramisu",
+   "description": "Kaffee, Mascarpone und Kakao in weichen Schichten.",
+   "steps": [
+    {
+     "text": "Kaffee mit 300 ml Wasser aufbrühen und abkühlen lassen."
+    },
+    {
+     "text": "Eier und Zucker in einer Schüssel über siedendem Wasser aufschlagen.",
+     "tip": "Das Erhitzen macht die Eier sicher, die Creme bleibt trotzdem luftig.",
+     "done": "Dicker, heller Schaum, 72 °C."
+    },
+    {
+     "text": "Vom Herd nehmen, kalt schlagen und den Mascarpone portionsweise unterheben."
+    },
+    {
+     "text": "Löffelbiskuits kurz in den Kaffee tauchen und mit der Creme in eine Form schichten.",
+     "tip": "Eine Sekunde pro Seite genügt, sonst weichen sie durch."
+    },
+    {
+     "text": "Mindestens 4 Stunden kühlen."
+    },
+    {
+     "text": "Kurz vor dem Servieren mit Kakao bestäuben."
+    }
+   ]
+  },
+  "banana_bread": {
+   "title": "Bananenbrot mit Walnüssen",
+   "description": "Das beste Schicksal für überreife Bananen.",
+   "steps": [
+    {
+     "text": "Drei Bananen zerdrücken und mit geschmolzener Butter, Zucker und Eiern verrühren.",
+     "tip": "Je dunkler die Bananen, desto süßer das Brot."
+    },
+    {
+     "text": "Mehl, Backpulver, Zimt und gehackte Walnüsse zugeben und kurz unterrühren."
+    },
+    {
+     "text": "In eine ausgelegte Kastenform füllen, die vierte Banane in Scheiben darauflegen und backen.",
+     "done": "Ein Holzstäbchen kommt sauber heraus."
+    },
+    {
+     "text": "In der Form abkühlen lassen und aufschneiden."
     }
    ]
   }

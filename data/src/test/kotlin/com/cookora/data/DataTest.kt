@@ -55,7 +55,7 @@ class DataTest {
     @Test fun `every language has every recipe, step and ingredient`() {
         ContentSource.LANGUAGES.forEach { language ->
             val content = source.load(language)
-            assertEquals(language, 12, content.recipes.size)
+            assertEquals(language, 50, content.recipes.size)
             content.recipes.forEach { recipe ->
                 assertTrue("$language ${recipe.id}", recipe.steps.size >= 4 && recipe.steps.all { it.text.isNotBlank() })
                 assertTrue(recipe.nutritionPerServing.kcal in 150.0..1000.0)

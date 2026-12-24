@@ -46,7 +46,50 @@
   "oats": "Płatki owsiane",
   "banana": "Banan",
   "yogurt": "Jogurt naturalny",
-  "tofu": "Tofu"
+  "tofu": "Tofu",
+  "tomatoes": "Pomidory",
+  "canned_tomatoes": "Pomidory z puszki",
+  "bell_pepper": "Papryka",
+  "zucchini": "Cukinia",
+  "eggplant": "Bakłażan",
+  "pumpkin": "Dynia",
+  "avocado": "Awokado",
+  "lettuce": "Sałata rzymska",
+  "peas": "Zielony groszek",
+  "apple": "Jabłko",
+  "ginger": "Świeży imbir",
+  "bread": "Kromki chleba",
+  "breadcrumbs": "Bułka tarta",
+  "burger_buns": "Bułki hamburgerowe",
+  "tortillas": "Tortille pszenne",
+  "lasagna_sheets": "Płaty lasagne",
+  "risotto_rice": "Ryż arborio",
+  "chickpeas": "Ciecierzyca z puszki",
+  "kidney_beans": "Czerwona fasola z puszki",
+  "curd_cheese": "Twaróg",
+  "mozzarella": "Mozzarella",
+  "cheddar": "Cheddar",
+  "mascarpone": "Mascarpone",
+  "ground_beef": "Mielona wołowina",
+  "pork_loin": "Schab",
+  "whole_chicken": "Cały kurczak",
+  "anchovies": "Filety anchois",
+  "broth": "Bulion warzywny",
+  "coconut_milk": "Mleko kokosowe",
+  "curry_powder": "Przyprawa curry",
+  "paprika": "Słodka papryka mielona",
+  "cumin": "Mielony kumin",
+  "oregano": "Suszone oregano",
+  "cinnamon": "Cynamon",
+  "sunflower_oil": "Olej słonecznikowy",
+  "tahini": "Tahini",
+  "dark_chocolate": "Gorzka czekolada",
+  "cocoa": "Kakao",
+  "baking_powder": "Proszek do pieczenia",
+  "yeast": "Suszone drożdże",
+  "coffee": "Mielona kawa",
+  "ladyfingers": "Biszkopty podłużne",
+  "walnuts": "Orzechy włoskie"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -324,6 +367,911 @@
     },
     {
      "text": "Połóż na wierzchu fetę w całości i od razu podawaj."
+    }
+   ]
+  },
+  "shakshuka": {
+   "title": "Szakszuka",
+   "description": "Jajka w pikantnym sosie z pomidorów i papryki.",
+   "steps": [
+    {
+     "text": "Pokrój paprykę i cebulę w kostkę, drobno posiekaj czosnek i natkę."
+    },
+    {
+     "text": "Rozgrzej oliwę i zeszklij cebulę z papryką do miękkości."
+    },
+    {
+     "text": "Wmieszaj czosnek, kumin i mieloną paprykę, dodaj pomidory i gotuj, aż sos zgęstnieje.",
+     "tip": "Spróbuj sosu teraz: szczypta cukru złagodzi kwaśne pomidory."
+    },
+    {
+     "text": "Zrób cztery wgłębienia, wbij jajka, przykryj i gotuj na małym ogniu.",
+     "done": "Białka są całkiem ścięte, żółtka według uznania."
+    },
+    {
+     "text": "Posyp natką i podaj prosto na patelni."
+    }
+   ]
+  },
+  "syrniki": {
+   "title": "Syrniki",
+   "description": "Delikatne ukraińskie placuszki twarogowe z owocami.",
+   "steps": [
+    {
+     "text": "Rozgnieć twaróg z jajkiem, cukrem, szczyptą soli i dwiema trzecimi mąki.",
+     "tip": "Wybierz suchy twaróg. Wilgotny najpierw odsącz na sitku."
+    },
+    {
+     "text": "Uformuj 8 kulek, obtocz w reszcie mąki i spłaszcz na grube krążki."
+    },
+    {
+     "text": "Rozgrzej olej i smaż na średnim ogniu.",
+     "done": "Spód jest złocistobrązowy."
+    },
+    {
+     "text": "Odwróć, przykryj i usmaż drugą stronę.",
+     "done": "Sprężynują pod palcem i są gorące w środku."
+    },
+    {
+     "text": "Podawaj ciepłe ze śmietaną i owocami."
+    }
+   ]
+  },
+  "overnight_oats": {
+   "title": "Nocna owsianka z owocami",
+   "description": "Wieczorem mieszasz, rano jesz. Bez gotowania.",
+   "steps": [
+    {
+     "text": "Wymieszaj płatki, mleko, jogurt i połowę miodu."
+    },
+    {
+     "text": "Ułóż owsiankę i większość owoców warstwami w dwóch słoikach."
+    },
+    {
+     "text": "Zakręć i wstaw na noc do lodówki, na co najmniej 6 godzin.",
+     "tip": "W lodówce słoiki wytrzymają do 2 dni."
+    },
+    {
+     "text": "Udekoruj resztą owoców i miodem."
+    }
+   ]
+  },
+  "avocado_toast": {
+   "title": "Tost z awokado i jajkiem w koszulce",
+   "description": "Chrupiący chleb, kremowe awokado i płynne żółtko.",
+   "steps": [
+    {
+     "text": "Zrumień chleb na suchej patelni z obu stron."
+    },
+    {
+     "text": "Pokrój awokado, skrop cytryną i posól, drobno posiekaj chili."
+    },
+    {
+     "text": "Wsuń jajka do ledwo wrzącej wody i gotuj.",
+     "tip": "Najpierw wbij jajko do filiżanki, wtedy wpłynie do wody w całości.",
+     "done": "Białko jest ścięte. Jeśli wolisz twarde żółtko, gotuj dłużej."
+    },
+    {
+     "text": "Ułóż na tostach awokado i jajka, skrop oliwą i posyp chili."
+    }
+   ]
+  },
+  "french_toast": {
+   "title": "Tosty francuskie",
+   "description": "Złociste z zewnątrz, delikatne w środku, z bananem i owocami.",
+   "steps": [
+    {
+     "text": "Ubij jajka z mlekiem, cynamonem i szczyptą soli."
+    },
+    {
+     "text": "Namocz chleb, raz go odwracając.",
+     "tip": "Lekko czerstwy chleb lepiej nasiąka i się nie rozpada."
+    },
+    {
+     "text": "Rozpuść masło i usmaż pierwszą stronę na średnim ogniu.",
+     "done": "Spód jest mocno złocisty."
+    },
+    {
+     "text": "Odwróć i usmaż drugą stronę.",
+     "done": "Po naciśnięciu nie wypływa płynne jajko."
+    },
+    {
+     "text": "Ułóż w stos z bananem i owocami i polej miodem."
+    }
+   ]
+  },
+  "crepes": {
+   "title": "Cienkie naleśniki francuskie",
+   "description": "Koronkowe naleśniki na powolny poranek.",
+   "steps": [
+    {
+     "text": "Ubij mąkę, cukier i jajka, stopniowo wlej mleko i połowę roztopionego masła.",
+     "tip": "Wlewaj mleko powoli, a nie będzie grudek."
+    },
+    {
+     "text": "Odstaw ciasto."
+    },
+    {
+     "text": "Posmaruj gorącą patelnię masłem, wlej cienką warstwę ciasta i rozprowadź.",
+     "done": "Brzegi są suche i łatwo odchodzą."
+    },
+    {
+     "text": "Odwróć i krótko dosmaż. Powtórz z resztą ciasta."
+    },
+    {
+     "text": "Złóż i podawaj ze śmietaną i owocami."
+    }
+   ]
+  },
+  "apple_porridge": {
+   "title": "Owsianka z jabłkiem i cynamonem",
+   "description": "Ciepła miska o smaku szarlotki.",
+   "steps": [
+    {
+     "text": "Obierz jabłka i pokrój w drobną kostkę."
+    },
+    {
+     "text": "Rozpuść masło i zmiękcz połowę jabłek z cynamonem."
+    },
+    {
+     "text": "Dodaj płatki i mleko i gotuj, mieszając.",
+     "done": "Owsianka jest gęsta i kremowa."
+    },
+    {
+     "text": "Dodaj świeże jabłko i miód."
+    }
+   ]
+  },
+  "smoothie_bowl": {
+   "title": "Owocowa miska smoothie",
+   "description": "Gęsta, zimna i różowa, z chrupiącą posypką.",
+   "steps": [
+    {
+     "text": "Upraż płatki z miodem na suchej patelni, mieszając, i ostudź.",
+     "done": "Płatki są złociste i pachną orzechami."
+    },
+    {
+     "text": "Pokrój banany i odłóż kilka plasterków."
+    },
+    {
+     "text": "Zmiksuj większość owoców z bananem i jogurtem.",
+     "tip": "Użyj mrożonych owoców: miska będzie tak gęsta, że zjesz ją łyżką."
+    },
+    {
+     "text": "Przelej do misek, na wierzch daj płatki, plasterki banana i owoce."
+    }
+   ]
+  },
+  "chicken_noodle_soup": {
+   "title": "Rosół z makaronem",
+   "description": "Klarowny niedzielny bulion jak u babci.",
+   "steps": [
+    {
+     "text": "Zalej kurczaka i przekrojoną cebulę 1,5 litra zimnej wody, zagotuj, zbierz szumowiny i gotuj na małym ogniu.",
+     "tip": "Bulion ma ledwo mrugać, wtedy zostanie klarowny.",
+     "done": "74 °C w środku mięsa."
+    },
+    {
+     "text": "Pokrój marchew i czosnek, posiekaj natkę."
+    },
+    {
+     "text": "Wyjmij kurczaka i cebulę. Ugotuj w bulionie marchew z czosnkiem i posól."
+    },
+    {
+     "text": "Ugotuj makaron osobno w osolonej wodzie i odcedź."
+    },
+    {
+     "text": "Poszarp mięso i podawaj w bulionie z makaronem i natką."
+    }
+   ]
+  },
+  "tomato_soup": {
+   "title": "Kremowa zupa pomidorowa",
+   "description": "Aksamitna zupa z puszki, którą zawsze masz w domu.",
+   "steps": [
+    {
+     "text": "Posiekaj cebulę i czosnek."
+    },
+    {
+     "text": "Zeszklij je na oliwie do miękkości."
+    },
+    {
+     "text": "Dodaj pomidory, cukier i bulion i gotuj na małym ogniu."
+    },
+    {
+     "text": "Dodaj śmietankę i połowę bazylii i zmiksuj na gładko.",
+     "tip": "Gdy zupa jest gorąca, wypuszczaj parę z blendera."
+    },
+    {
+     "text": "Podawaj z podpieczonym chlebem i resztą bazylii."
+    }
+   ]
+  },
+  "pumpkin_soup": {
+   "title": "Zupa dyniowa z imbirem",
+   "description": "Słoneczna jesienna zupa ze słoną fetą.",
+   "steps": [
+    {
+     "text": "Obierz dynię, usuń pestki i pokrój w kostkę. Posiekaj cebulę, czosnek i imbir.",
+     "tip": "Dyni hokkaido nie trzeba obierać."
+    },
+    {
+     "text": "Zeszklij cebulę, czosnek i imbir na oliwie."
+    },
+    {
+     "text": "Dodaj dynię i bulion i gotuj.",
+     "done": "Nóż wchodzi w dynię bez oporu."
+    },
+    {
+     "text": "Wlej śmietankę i zmiksuj na aksamitny krem."
+    },
+    {
+     "text": "Podawaj z pokruszoną fetą i czarnym pieprzem."
+    }
+   ]
+  },
+  "mushroom_soup": {
+   "title": "Krem z pieczarek",
+   "description": "Głęboki grzybowy smak i chrupiące grzanki.",
+   "steps": [
+    {
+     "text": "Pokrój pieczarki w plasterki, posiekaj cebulę, czosnek i natkę, chleb pokrój w kostkę."
+    },
+    {
+     "text": "Usmaż cebulę, pieczarki i czosnek na większości masła.",
+     "done": "Płyn odparował, a pieczarki się zrumieniły."
+    },
+    {
+     "text": "Wmieszaj mąkę, wlej bulion i gotuj na małym ogniu."
+    },
+    {
+     "text": "Usmaż kostki chleba na reszcie masła na chrupko."
+    },
+    {
+     "text": "Dodaj śmietankę, zmiksuj i podgrzej, nie gotując."
+    },
+    {
+     "text": "Podawaj z grzankami i natką."
+    }
+   ]
+  },
+  "beef_goulash": {
+   "title": "Gulasz wołowy",
+   "description": "Długo duszona wołowina w gęstym sosie paprykowym.",
+   "steps": [
+    {
+     "text": "Pokrój wołowinę w kostkę 3 cm, cebule, ziemniaki i marchew w kostkę, rozgnieć czosnek."
+    },
+    {
+     "text": "Powoli smaż cebulę na oleju na złoto.",
+     "tip": "Nie spiesz się z cebulą, to ona zagęszcza sos."
+    },
+    {
+     "text": "Zwiększ ogień i obsmaż wołowinę."
+    },
+    {
+     "text": "Zdejmij z ognia, wmieszaj mieloną paprykę, czosnek, kumin i koncentrat. Zalej wodą i duś pod przykryciem.",
+     "tip": "Papryka przypala się w kilka sekund i gorzknieje.",
+     "done": "Wołowina jest prawie miękka."
+    },
+    {
+     "text": "Dodaj ziemniaki i marchew i duś dalej.",
+     "done": "Mięso rozpada się pod widelcem."
+    },
+    {
+     "text": "Posól, odstaw na kilka minut i podawaj."
+    }
+   ]
+  },
+  "pork_ramen": {
+   "title": "Ramen z wieprzowiną",
+   "description": "Sojowy bulion, sprężysty makaron i delikatne jajko.",
+   "steps": [
+    {
+     "text": "Ugotuj jajka, schłodź w zimnej wodzie i obierz."
+    },
+    {
+     "text": "Usmaż schab w całości na oleju sezamowym, obracając. Odstaw i pokrój cienko.",
+     "done": "Co najmniej 70 °C w środku."
+    },
+    {
+     "text": "Gotuj bulion z sosem sojowym, plasterkami czosnku i imbiru.",
+     "tip": "Jeśli wolisz klarowny bulion, przecedź go."
+    },
+    {
+     "text": "Ugotuj makaron i odcedź."
+    },
+    {
+     "text": "Rozłóż makaron i szpinak do misek, zalej gorącym bulionem, na wierzchu ułóż schab, połówki jajek i szczypiorek."
+    }
+   ]
+  },
+  "carbonara": {
+   "title": "Spaghetti carbonara",
+   "description": "Boczek, jajka i ser. Bez śmietany.",
+   "steps": [
+    {
+     "text": "Ugotuj makaron w lekko osolonej wodzie i zachowaj filiżankę wody."
+    },
+    {
+     "text": "Pokrój boczek w kostkę, usmaż na chrupko i zdejmij patelnię z ognia."
+    },
+    {
+     "text": "Ubij jajka z większością parmezanu i sporą ilością czarnego pieprzu.",
+     "tip": "Jajka tylko lekko się podgrzewają, więc użyj bardzo świeżych lub pasteryzowanych."
+    },
+    {
+     "text": "Poza ogniem wymieszaj gorący makaron z boczkiem, potem z jajkami i odrobiną wody z makaronu.",
+     "done": "Sos jest lśniący i kremowy, jajka się nie ścięły."
+    },
+    {
+     "text": "Podawaj od razu z resztą parmezanu."
+    }
+   ]
+  },
+  "bolognese": {
+   "title": "Spaghetti bolognese",
+   "description": "Rodzinny klasyk z długo gotowanym sosem mięsnym.",
+   "steps": [
+    {
+     "text": "Drobno pokrój cebulę i marchew, posiekaj czosnek."
+    },
+    {
+     "text": "Zeszklij warzywa na oliwie do miękkości."
+    },
+    {
+     "text": "Zwiększ ogień, obsmaż mięso, potem wmieszaj koncentrat.",
+     "done": "Nie ma już różowego mięsa."
+    },
+    {
+     "text": "Dodaj pomidory i odrobinę wody i gotuj na małym ogniu.",
+     "tip": "Im dłużej, tym lepiej: dodatkowe pół godziny tylko pomoże."
+    },
+    {
+     "text": "Ugotuj makaron w osolonej wodzie i odcedź."
+    },
+    {
+     "text": "Wymieszaj z sosem, posyp parmezanem i bazylią."
+    }
+   ]
+  },
+  "lasagna": {
+   "title": "Lasagne",
+   "description": "Warstwy sosu mięsnego, beszamelu i roztopionego sera.",
+   "steps": [
+    {
+     "text": "Posiekaj cebulę i czosnek i podsmaż na oliwie z mielonym mięsem."
+    },
+    {
+     "text": "Dodaj pomidory, dopraw i gotuj na gęsty sos."
+    },
+    {
+     "text": "W drugim garnku rozpuść masło, wmieszaj mąkę, wlej mleko i gotuj.",
+     "tip": "Wlewając mleko, cały czas mieszaj trzepaczką.",
+     "done": "Beszamel oblepia łyżkę."
+    },
+    {
+     "text": "Układaj w formie warstwy sosu, płatów i beszamelu. Na wierzch daj beszamel, mozzarellę i parmezan."
+    },
+    {
+     "text": "Piecz.",
+     "done": "Wierzch jest złocisty, a nóż wchodzi łatwo."
+    },
+    {
+     "text": "Odstaw, żeby kawałki trzymały kształt."
+    }
+   ]
+  },
+  "pizza_margherita": {
+   "title": "Pizza Margherita",
+   "description": "Pomidory, mozzarella, bazylia i wypieczony brzeg.",
+   "steps": [
+    {
+     "text": "Wymieszaj mąkę, drożdże, łyżeczkę soli, połowę oliwy i 190 ml ciepłej wody. Wyrabiaj 10 minut.",
+     "done": "Ciasto jest gładkie i elastyczne."
+    },
+    {
+     "text": "Przykryj i odstaw w ciepłe miejsce.",
+     "done": "Ciasto podwoiło objętość."
+    },
+    {
+     "text": "Rozgnieć pomidory z oregano i solą. Rozciągnij ciasto na dwa krążki i posmaruj sosem."
+    },
+    {
+     "text": "Porwij na wierzch mozzarellę i piecz na bardzo gorącej blasze.",
+     "tip": "Rozgrzewaj piekarnik razem z blachą co najmniej 20 minut.",
+     "done": "Brzeg jest zrumieniony, a ser bulgocze."
+    },
+    {
+     "text": "Dodaj bazylię i resztę oliwy."
+    }
+   ]
+  },
+  "mushroom_risotto": {
+   "title": "Risotto z pieczarkami",
+   "description": "Kremowy ryż, który nagradza cierpliwość.",
+   "steps": [
+    {
+     "text": "Pokrój pieczarki, drobno posiekaj cebulę, czosnek i natkę. Podgrzej bulion."
+    },
+    {
+     "text": "Zrumień pieczarki na jednej trzeciej masła, na koniec dodaj czosnek i odłóż."
+    },
+    {
+     "text": "Na kolejnej jednej trzeciej masła zeszklij cebulę, wsyp ryż i mieszaj.",
+     "done": "Brzegi ziaren są przezroczyste."
+    },
+    {
+     "text": "Dolewaj gorący bulion po chochli, mieszaj i czekaj, aż się wchłonie.",
+     "done": "Ryż jest miękki, ale lekko jędrny."
+    },
+    {
+     "text": "Poza ogniem wmieszaj pieczarki, resztę masła i parmezan.",
+     "tip": "Mieszaj energicznie przez minutę, to daje kremowość."
+    },
+    {
+     "text": "Podawaj od razu z natką."
+    }
+   ]
+  },
+  "chicken_curry": {
+   "title": "Kokosowe curry z kurczakiem",
+   "description": "Łagodne, złociste i gotowe w niecałą godzinę.",
+   "steps": [
+    {
+     "text": "Opłucz ryż, zalej podwójną ilością wody i gotuj pod przykryciem na małym ogniu."
+    },
+    {
+     "text": "Posiekaj cebulę, czosnek i imbir. Na osobnej desce pokrój kurczaka w kostkę.",
+     "tip": "Po surowym kurczaku umyj ręce, nóż i deskę."
+    },
+    {
+     "text": "Zeszklij cebulę, czosnek i imbir na oleju, potem przez minutę podpraż curry."
+    },
+    {
+     "text": "Dodaj kurczaka i smaż, aż zbieleje z każdej strony."
+    },
+    {
+     "text": "Wlej mleko kokosowe i pomidory i duś.",
+     "done": "74 °C w środku mięsa, sos jest gęsty."
+    },
+    {
+     "text": "Posól i podawaj z ryżem."
+    }
+   ]
+  },
+  "egg_fried_rice": {
+   "title": "Smażony ryż z jajkiem",
+   "description": "Najlepszy pomysł na wczorajszy ryż.",
+   "steps": [
+    {
+     "text": "Ugotuj ryż, odcedź i rozłóż na blasze, by wystygł.",
+     "tip": "Idealny jest ryż z poprzedniego dnia. Szybko go schłodź i trzymaj w lodówce."
+    },
+    {
+     "text": "Pokrój marchew w kostkę, szczypiorek i czosnek w plasterki."
+    },
+    {
+     "text": "Zrób jajecznicę na połowie oleju sezamowego i odłóż."
+    },
+    {
+     "text": "Na dużym ogniu smaż marchew, groszek i czosnek na reszcie oleju."
+    },
+    {
+     "text": "Dodaj ryż, sos sojowy i jajka i smaż, mieszając.",
+     "done": "Ryż jest gorący i sypki."
+    },
+    {
+     "text": "Posyp szczypiorkiem."
+    }
+   ]
+  },
+  "beef_tacos": {
+   "title": "Tacos z wołowiną",
+   "description": "Piątkowy wieczór w 25 minut.",
+   "steps": [
+    {
+     "text": "Posiekaj cebulę i czosnek, pomidory pokrój w kostkę, sałatę poszatkuj."
+    },
+    {
+     "text": "Usmaż mięso z cebulą na oleju na dużym ogniu.",
+     "done": "Mięso jest zrumienione i nie ma różowego."
+    },
+    {
+     "text": "Dodaj czosnek, kumin, mieloną paprykę i odrobinę wody i poduś."
+    },
+    {
+     "text": "Podgrzej tortille na suchej patelni.",
+     "tip": "Zawiń je w ściereczkę, a zostaną miękkie."
+    },
+    {
+     "text": "Nałóż mięso, warzywa i starty cheddar i skrop cytryną."
+    }
+   ]
+  },
+  "cheeseburger": {
+   "title": "Domowy cheeseburger",
+   "description": "Soczysty kotlet, roztopiony cheddar i szybki sos.",
+   "steps": [
+    {
+     "text": "Uformuj z mięsa 2 kotlety nieco szersze od bułek, bez wyrabiania.",
+     "tip": "Zrób wgłębienie na środku, a kotlet zostanie płaski."
+    },
+    {
+     "text": "Pokrój pomidora i cebulę, umyj sałatę, wymieszaj jogurt z koncentratem."
+    },
+    {
+     "text": "Posól kotlety i usmaż pierwszą stronę na dużym ogniu."
+    },
+    {
+     "text": "Odwróć, połóż cheddar i dosmaż.",
+     "done": "71 °C w środku."
+    },
+    {
+     "text": "Zrumień bułki od strony przekroju."
+    },
+    {
+     "text": "Posmaruj bułki sosem i ułóż sałatę, kotlet, pomidora i cebulę."
+    }
+   ]
+  },
+  "chili_con_carne": {
+   "title": "Chili con carne",
+   "description": "Jeden garnek, łagodna ostrość, nazajutrz jeszcze lepsze.",
+   "steps": [
+    {
+     "text": "Pokrój paprykę i cebulę w kostkę, posiekaj czosnek i chili.",
+     "tip": "Po krojeniu chili nie dotykaj oczu."
+    },
+    {
+     "text": "Obsmaż mięso na oleju.",
+     "done": "Nie ma już różowego mięsa."
+    },
+    {
+     "text": "Dodaj warzywa, kumin i mieloną paprykę i smaż."
+    },
+    {
+     "text": "Dodaj pomidory i odsączoną fasolę i duś.",
+     "done": "Sos jest gęsty i lśniący."
+    },
+    {
+     "text": "Posól i podawaj gorące."
+    }
+   ]
+  },
+  "roast_chicken": {
+   "title": "Pieczony kurczak z ziemniakami",
+   "description": "Chrupiąca skórka, cytryna i czosnek na jednej blasze.",
+   "steps": [
+    {
+     "text": "Pokrój ziemniaki w duże kawałki, a cytrynę na pół."
+    },
+    {
+     "text": "Wymieszaj miękkie masło z mieloną papryką, solą i dwoma rozgniecionymi ząbkami czosnku. Osusz kurczaka i natrzyj go.",
+     "tip": "Nie myj surowego kurczaka: krople roznoszą bakterie."
+    },
+    {
+     "text": "Włóż do środka pół cytryny, wokół rozłóż ziemniaki, oliwę i resztę czosnku i piecz.",
+     "done": "74 °C w najgrubszej części uda, sok jest przejrzysty."
+    },
+    {
+     "text": "Wyjmij kurczaka i daj mu odpocząć.",
+     "tip": "Ziemniaki zostaw w wyłączonym piekarniku."
+    },
+    {
+     "text": "Podziel i podawaj z ziemniakami i resztą cytryny."
+    }
+   ]
+  },
+  "schnitzel": {
+   "title": "Kotlet schabowy",
+   "description": "Złocisty niedzielny kotlet z ziemniakami i natką.",
+   "steps": [
+    {
+     "text": "Ugotuj ziemniaki w osolonej wodzie.",
+     "done": "Nóż wchodzi łatwo."
+    },
+    {
+     "text": "Pokrój schab na 4 plastry, rozbij na 5 mm i posól."
+    },
+    {
+     "text": "Obtocz w mące, potem w roztrzepanym jajku i w bułce tartej.",
+     "tip": "Nie dociskaj bułki, a panierka będzie puszysta."
+    },
+    {
+     "text": "Smaż partiami w gorącym oleju po około 3 minuty z każdej strony.",
+     "done": "Mocno złocisty z zewnątrz, nie różowy w środku."
+    },
+    {
+     "text": "Wymieszaj ziemniaki z masłem i natką i podawaj z cytryną."
+    }
+   ]
+  },
+  "chicken_souvlaki": {
+   "title": "Souvlaki z kurczaka",
+   "description": "Greckie szaszłyki z chłodnym sosem jogurtowym.",
+   "steps": [
+    {
+     "text": "Pokrój paprykę i cukinię na kawałki, a potem na osobnej desce kurczaka w kostkę 3 cm."
+    },
+    {
+     "text": "Wymieszaj oliwę, sok z połowy cytryny, oregano i dwa rozgniecione ząbki czosnku. Obtocz kurczaka i wstaw do lodówki.",
+     "tip": "Drewniane patyczki namocz w tym czasie, żeby się nie przypaliły."
+    },
+    {
+     "text": "Zetrzyj ogórka, odciśnij i wymieszaj z jogurtem, resztą czosnku i solą."
+    },
+    {
+     "text": "Nadziej kurczaka i warzywa na patyczki i smaż na patelni grillowej, obracając.",
+     "done": "74 °C w środku mięsa."
+    },
+    {
+     "text": "Podawaj z sosem i cząstkami cytryny."
+    }
+   ]
+  },
+  "varenyky": {
+   "title": "Pierogi z ziemniakami",
+   "description": "Ukraińskie warenyky ze złocistą cebulką.",
+   "steps": [
+    {
+     "text": "Zagnieć miękkie ciasto z mąki, jajka, szczypty soli i około 180 ml ciepłej wody. Przykryj, aż ugotują się ziemniaki."
+    },
+    {
+     "text": "Obierz ziemniaki, ugotuj w osolonej wodzie, odcedź i utłucz."
+    },
+    {
+     "text": "Powoli smaż pokrojoną cebulę na maśle.",
+     "done": "Cebula jest złocista i słodka."
+    },
+    {
+     "text": "Wymieszaj ziemniaki z połową cebuli. Rozwałkuj ciasto, wytnij krążki, nałóż farsz i zlep.",
+     "tip": "Uważaj, by na brzegi nie trafiła mąka, bo się nie skleją."
+    },
+    {
+     "text": "Gotuj partiami w osolonej wodzie.",
+     "done": "Od wypłynięcia gotują się jeszcze 2 do 3 minut."
+    },
+    {
+     "text": "Podawaj z resztą cebuli i śmietaną."
+    }
+   ]
+  },
+  "holubtsi": {
+   "title": "Gołąbki",
+   "description": "Kapusta z wołowiną i ryżem w sosie pomidorowym.",
+   "steps": [
+    {
+     "text": "Wytnij głąb, obgotuj kapustę i zdejmij miękkie liście.",
+     "tip": "Zetnij grube nerwy, a liście będą się łatwo zwijać."
+    },
+    {
+     "text": "Ugotuj ryż na półtwardo i odcedź."
+    },
+    {
+     "text": "Usmaż na oleju pokrojoną cebulę i startą marchew."
+    },
+    {
+     "text": "Wymieszaj mięso, ryż, warzywa, czosnek i sól. Zawiń porcje farszu w liście."
+    },
+    {
+     "text": "Ułóż gołąbki ciasno w garnku, zalej pomidorami i szklanką wody i duś pod przykryciem.",
+     "done": "Liście są miękkie, w środku 71 °C."
+    },
+    {
+     "text": "Podawaj ze śmietaną."
+    }
+   ]
+  },
+  "deruny": {
+   "title": "Deruny",
+   "description": "Chrupiące ukraińskie placki ziemniaczane.",
+   "steps": [
+    {
+     "text": "Obierz i drobno zetrzyj ziemniaki i cebulę, a potem odciśnij sok.",
+     "tip": "Dzięki cebuli ziemniaki nie szarzeją."
+    },
+    {
+     "text": "Wymieszaj z jajkiem, mąką i solą."
+    },
+    {
+     "text": "Rozgrzej olej i nakładaj masę łyżką.",
+     "done": "Brzegi są brązowe i chrupiące."
+    },
+    {
+     "text": "Odwróć i usmaż drugą stronę.",
+     "done": "Środek jest miękki, bez smaku surowych ziemniaków."
+    },
+    {
+     "text": "Osącz na ręczniku papierowym i podawaj gorące ze śmietaną."
+    }
+   ]
+  },
+  "ratatouille": {
+   "title": "Ratatouille",
+   "description": "Prowansalskie warzywa zapiekane w spiralę.",
+   "steps": [
+    {
+     "text": "Pokrój bakłażana, cukinie i pomidory w cienkie plasterki. Paprykę i cebulę w kostkę, posiekaj czosnek."
+    },
+    {
+     "text": "Zeszklij cebulę, paprykę i czosnek na połowie oliwy."
+    },
+    {
+     "text": "Dodaj pomidory z puszki i gotuj na sos."
+    },
+    {
+     "text": "Rozprowadź sos w formie, ułóż plasterki w spiralę, posmaruj oliwą i piecz.",
+     "tip": "Przez pierwsze pół godziny przykryj papierem do pieczenia, by warzywa nie wyschły.",
+     "done": "Warzywa są miękkie i lekko zrumienione."
+    },
+    {
+     "text": "Posyp bazylią i podawaj z chlebem."
+    }
+   ]
+  },
+  "stuffed_peppers": {
+   "title": "Zapiekana faszerowana papryka",
+   "description": "Słodka pieczona papryka z wołowiną, ryżem i serem.",
+   "steps": [
+    {
+     "text": "Ugotuj ryż prawie do miękkości i odcedź."
+    },
+    {
+     "text": "Przekrój papryki wzdłuż i usuń nasiona. Posiekaj cebulę i czosnek."
+    },
+    {
+     "text": "Usmaż cebulę, czosnek i mięso na oliwie, dodaj pomidory i gotuj, aż zgęstnieją.",
+     "done": "Nie ma już różowego mięsa."
+    },
+    {
+     "text": "Wmieszaj ryż, napełnij papryki i posyp startym cheddarem."
+    },
+    {
+     "text": "Piecz.",
+     "done": "Papryki są miękkie, a ser złocisty."
+    },
+    {
+     "text": "Odstaw na 5 minut i podawaj."
+    }
+   ]
+  },
+  "hummus": {
+   "title": "Hummus z grzankami",
+   "description": "Jedwabista pasta z ciecierzycy w 15 minut.",
+   "steps": [
+    {
+     "text": "Zmiksuj tahini, sok z cytryny, czosnek i 3 łyżki lodowatej wody.",
+     "done": "Pasta jest jasna i puszysta."
+    },
+    {
+     "text": "Dodaj odsączoną ciecierzycę, kumin i sól i miksuj kilka minut.",
+     "tip": "Zdejmij skórki z ciecierzycy, a hummus będzie jeszcze gładszy."
+    },
+    {
+     "text": "Zrumień chleb na suchej patelni."
+    },
+    {
+     "text": "Rozsmaruj hummus na talerzu, polej oliwą i podawaj z grzankami."
+    }
+   ]
+  },
+  "caesar_salad": {
+   "title": "Sałatka Cezar z kurczakiem",
+   "description": "Chrupiące liście, ciepły kurczak i lekki sos jogurtowy.",
+   "steps": [
+    {
+     "text": "Posól kurczaka i usmaż na połowie oliwy, raz odwracając.",
+     "done": "74 °C w środku."
+    },
+    {
+     "text": "Pokrój chleb w kostkę i usmaż na reszcie oliwy na chrupko."
+    },
+    {
+     "text": "Rozgnieć anchois z czosnkiem, wymieszaj z jogurtem, sokiem z cytryny i połową parmezanu.",
+     "tip": "Jeśli nie jesz ryb, pomiń anchois i dodaj więcej soli."
+    },
+    {
+     "text": "Porwij sałatę, przekrój pomidorki na pół, a kurczaka pokrój w plastry."
+    },
+    {
+     "text": "Wymieszaj sałatę z sosem, na wierzch daj kurczaka, pomidorki, grzanki i parmezan."
+    }
+   ]
+  },
+  "brownies": {
+   "title": "Wilgotne brownie",
+   "description": "Popękana skórka i wilgotny czekoladowy środek.",
+   "steps": [
+    {
+     "text": "Rozpuść czekoladę z masłem nad garnkiem z ledwo wrzącą wodą."
+    },
+    {
+     "text": "Wbij cukier, potem po jednym jajka.",
+     "tip": "Ubijaj 2 minuty, wtedy powstanie lśniąca skórka."
+    },
+    {
+     "text": "Wmieszaj mąkę, kakao i szczyptę soli i przelej do wyłożonej formy 20 cm."
+    },
+    {
+     "text": "Piecz.",
+     "done": "Na patyczku zostają wilgotne okruszki."
+    },
+    {
+     "text": "Całkowicie ostudź w formie i pokrój w kwadraty."
+    }
+   ]
+  },
+  "apple_pie": {
+   "title": "Szarlotka z kratką",
+   "description": "Maślane ciasto i jabłka z cynamonem.",
+   "steps": [
+    {
+     "text": "Rozetrzyj zimne masło z mąką i szczyptą soli. Dodaj 5 łyżek lodowatej wody i zbierz ciasto.",
+     "tip": "Pracuj szybko: z zimnym masłem ciasto będzie kruche."
+    },
+    {
+     "text": "Podziel na pół, zawiń i schłodź."
+    },
+    {
+     "text": "Obierz jabłka, pokrój w plasterki i wymieszaj z sokiem z cytryny, cukrem i cynamonem."
+    },
+    {
+     "text": "Wyłóż połową ciasta formę 24 cm, dodaj jabłka, przykryj paskami ciasta i posmaruj roztrzepanym jajkiem."
+    },
+    {
+     "text": "Piecz.",
+     "done": "Ciasto jest złociste, a sok bulgocze."
+    },
+    {
+     "text": "Ostudź przed krojeniem, żeby nadzienie stężało."
+    }
+   ]
+  },
+  "tiramisu": {
+   "title": "Tiramisu",
+   "description": "Kawa, mascarpone i kakao w miękkich warstwach.",
+   "steps": [
+    {
+     "text": "Zaparz kawę w 300 ml wody i ostudź."
+    },
+    {
+     "text": "Ubijaj jajka z cukrem w misce nad gotującą się wodą.",
+     "tip": "Podgrzane jajka są bezpieczne, a krem pozostaje lekki.",
+     "done": "Gęsta jasna piana, 72 °C."
+    },
+    {
+     "text": "Zdejmij z ognia, ubijaj do ostygnięcia i partiami wmieszaj mascarpone."
+    },
+    {
+     "text": "Szybko maczaj biszkopty w kawie i układaj w formie na zmianę z kremem.",
+     "tip": "Wystarczy sekunda z każdej strony, inaczej rozmiękną."
+    },
+    {
+     "text": "Wstaw do lodówki na co najmniej 4 godziny."
+    },
+    {
+     "text": "Posyp kakao tuż przed podaniem."
+    }
+   ]
+  },
+  "banana_bread": {
+   "title": "Chlebek bananowy z orzechami",
+   "description": "Najlepszy los dla przejrzałych bananów.",
+   "steps": [
+    {
+     "text": "Rozgnieć trzy banany i wymieszaj z roztopionym masłem, cukrem i jajkami.",
+     "tip": "Im ciemniejsze banany, tym słodszy chlebek."
+    },
+    {
+     "text": "Dodaj mąkę, proszek do pieczenia, cynamon i posiekane orzechy i krótko wymieszaj."
+    },
+    {
+     "text": "Przelej do wyłożonej keksówki, na wierzchu ułóż plasterki czwartego banana i piecz.",
+     "done": "Patyczek wychodzi suchy."
+    },
+    {
+     "text": "Ostudź w formie i pokrój."
     }
    ]
   }

@@ -39,7 +39,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -72,6 +74,7 @@ import com.cookora.ui.amount
 import com.cookora.ui.components.DishImage
 import com.cookora.ui.components.FavoriteButton
 import com.cookora.ui.components.GlassCard
+import com.cookora.ui.components.Pill
 import com.cookora.ui.components.PrimaryButton
 import com.cookora.ui.components.ProgressRing
 import com.cookora.ui.components.SecondaryButton
@@ -82,6 +85,7 @@ import com.cookora.ui.components.Tag
 import com.cookora.ui.components.TopBar
 import com.cookora.ui.components.dishBrush
 import com.cookora.ui.components.dishDrawable
+import com.cookora.ui.components.dishPhoto
 import com.cookora.ui.components.sharedDish
 import com.cookora.ui.label
 import com.cookora.ui.money
@@ -217,10 +221,14 @@ private fun RecipeContent(state: RecipeState, viewModel: RecipeViewModel, onAskC
     }
 }
 
-/** The still flies in first; the live 3D model takes over when the transition is finished. */
+/** The still flies in first; the live 3D model takes over when the transition is finished, or on request if there is a photo. */
 @Composable
 private fun DishStage(recipe: Recipe) {
+    val photo = dishPhoto(recipe.id)
+    val model = recipe.model
+    val still = dishDrawable(model)
     var settled by rememberSaveable { mutableStateOf(false) }
+    var showModel by rememberSaveable { mutableStateOf(photo == null) }
     LaunchedEffect(Unit) {
         delay(450)
         settled = true
@@ -230,21 +238,31 @@ private fun DishStage(recipe: Recipe) {
             Modifier.fillMaxWidth().height(310.dp).clip(MaterialTheme.shapes.extraLarge).background(dishBrush(recipe)),
             contentAlignment = Alignment.Center,
         ) {
-            val model = recipe.model
-            val still = dishDrawable(model)
-            if (settled && model != null && still != null) {
+            if (settled && showModel && model != null && still != null) {
                 Dish3d(model, still, recipe.title, Modifier.fillMaxSize())
             } else {
-                DishImage(recipe, Modifier.size(300.dp).sharedDish(recipe.id))
+                DishImage(recipe, (if (photo != null) Modifier.fillMaxSize() else Modifier.size(300.dp)).sharedDish(recipe.id))
+            }
+            if (photo != null && still != null && LocalMotion.current.use3d) {
+                val label = stringResource(if (showModel) R.string.show_photo else R.string.show_3d)
+                Pill(label, false, { showModel = !showModel }, Modifier.align(Alignment.BottomEnd).padding(12.dp))
             }
         }
-        if (LocalMotion.current.use3d && dishDrawable(recipe.model) != null) {
-            Text(
-                stringResource(R.string.rotate_hint), Modifier.padding(top = 8.dp),
-                color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall,
-            )
+        if (photo != null && !showModel) {
+            val uri = LocalUriHandler.current
+            Caption(stringResource(R.string.photo_credit, photo.author), Modifier.clickable(role = Role.Button) { uri.openUri(photo.url) })
+        } else if (LocalMotion.current.use3d && still != null) {
+            Caption(stringResource(R.string.rotate_hint))
         }
     }
+}
+
+@Composable
+private fun Caption(text: String, modifier: Modifier = Modifier) {
+    Text(
+        text, modifier.padding(top = 8.dp),
+        color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall,
+    )
 }
 
 @OptIn(ExperimentalLayoutApi::class)

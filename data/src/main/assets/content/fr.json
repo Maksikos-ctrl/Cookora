@@ -46,7 +46,50 @@
   "oats": "Flocons d'avoine",
   "banana": "Banane",
   "yogurt": "Yaourt nature",
-  "tofu": "Tofu"
+  "tofu": "Tofu",
+  "tomatoes": "Tomates",
+  "canned_tomatoes": "Tomates en conserve",
+  "bell_pepper": "Poivron",
+  "zucchini": "Courgette",
+  "eggplant": "Aubergine",
+  "pumpkin": "Potiron",
+  "avocado": "Avocat",
+  "lettuce": "Laitue romaine",
+  "peas": "Petits pois",
+  "apple": "Pomme",
+  "ginger": "Gingembre frais",
+  "bread": "Tranches de pain",
+  "breadcrumbs": "Chapelure",
+  "burger_buns": "Pains à burger",
+  "tortillas": "Tortillas de blé",
+  "lasagna_sheets": "Feuilles de lasagne",
+  "risotto_rice": "Riz arborio",
+  "chickpeas": "Pois chiches en conserve",
+  "kidney_beans": "Haricots rouges en conserve",
+  "curd_cheese": "Fromage blanc égoutté",
+  "mozzarella": "Mozzarella",
+  "cheddar": "Cheddar",
+  "mascarpone": "Mascarpone",
+  "ground_beef": "Bœuf haché",
+  "pork_loin": "Longe de porc",
+  "whole_chicken": "Poulet entier",
+  "anchovies": "Filets d'anchois",
+  "broth": "Bouillon de légumes",
+  "coconut_milk": "Lait de coco",
+  "curry_powder": "Curry en poudre",
+  "paprika": "Paprika doux",
+  "cumin": "Cumin moulu",
+  "oregano": "Origan séché",
+  "cinnamon": "Cannelle",
+  "sunflower_oil": "Huile de tournesol",
+  "tahini": "Tahini",
+  "dark_chocolate": "Chocolat noir",
+  "cocoa": "Cacao en poudre",
+  "baking_powder": "Levure chimique",
+  "yeast": "Levure sèche de boulanger",
+  "coffee": "Café moulu",
+  "ladyfingers": "Biscuits à la cuillère",
+  "walnuts": "Noix"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -324,6 +367,911 @@
     },
     {
      "text": "Posez la feta en un seul morceau et servez aussitôt."
+    }
+   ]
+  },
+  "shakshuka": {
+   "title": "Chakchouka",
+   "description": "Œufs pochés dans une sauce épicée tomate et poivron.",
+   "steps": [
+    {
+     "text": "Coupez le poivron et l'oignon en dés, hachez finement l'ail et le persil."
+    },
+    {
+     "text": "Chauffez l'huile et faites fondre l'oignon et le poivron."
+    },
+    {
+     "text": "Ajoutez l'ail, le cumin et le paprika, puis les tomates, et laissez épaissir.",
+     "tip": "Goûtez la sauce à ce moment : une pincée de sucre adoucit les tomates acides."
+    },
+    {
+     "text": "Creusez quatre puits, cassez-y les œufs, couvrez et cuisez doucement.",
+     "done": "Le blanc est bien pris, le jaune à votre goût."
+    },
+    {
+     "text": "Parsemez de persil et servez dans la poêle."
+    }
+   ]
+  },
+  "syrniki": {
+   "title": "Syrniki",
+   "description": "Petites galettes ukrainiennes au fromage blanc et fruits rouges.",
+   "steps": [
+    {
+     "text": "Écrasez le fromage blanc avec l'œuf, le sucre, une pincée de sel et les deux tiers de la farine.",
+     "tip": "Prenez un fromage bien sec. S'il est humide, égouttez-le d'abord dans une passoire."
+    },
+    {
+     "text": "Formez 8 boules, roulez-les dans le reste de farine et aplatissez-les en palets épais."
+    },
+    {
+     "text": "Chauffez l'huile et faites dorer à feu moyen.",
+     "done": "Le dessous est bien doré."
+    },
+    {
+     "text": "Retournez, couvrez et cuisez l'autre côté.",
+     "done": "Ils sont élastiques au toucher et chauds à cœur."
+    },
+    {
+     "text": "Servez tiède avec la crème aigre et les fruits."
+    }
+   ]
+  },
+  "overnight_oats": {
+   "title": "Overnight oats aux fruits rouges",
+   "description": "On mélange le soir, on mange le matin. Sans cuisson.",
+   "steps": [
+    {
+     "text": "Mélangez les flocons, le lait, le yaourt et la moitié du miel."
+    },
+    {
+     "text": "Répartissez en couches avec la plupart des fruits dans deux bocaux."
+    },
+    {
+     "text": "Fermez et réfrigérez toute la nuit, au moins 6 heures.",
+     "tip": "Les bocaux se gardent jusqu'à 2 jours au frais."
+    },
+    {
+     "text": "Ajoutez le reste des fruits et du miel."
+    }
+   ]
+  },
+  "avocado_toast": {
+   "title": "Toast à l'avocat et œuf poché",
+   "description": "Pain croustillant, avocat fondant et jaune coulant.",
+   "steps": [
+    {
+     "text": "Toastez le pain à sec dans une poêle, des deux côtés."
+    },
+    {
+     "text": "Tranchez l'avocat, citronnez et salez, hachez finement le piment."
+    },
+    {
+     "text": "Glissez les œufs dans une eau à peine frémissante et pochez-les.",
+     "tip": "Cassez d'abord chaque œuf dans une tasse : il glissera dans l'eau sans se briser.",
+     "done": "Le blanc est ferme. Prolongez la cuisson si vous préférez un jaune pris."
+    },
+    {
+     "text": "Posez l'avocat et les œufs sur le pain, arrosez d'huile et parsemez de piment."
+    }
+   ]
+  },
+  "french_toast": {
+   "title": "Pain perdu",
+   "description": "Doré dehors, fondant dedans, avec banane et fruits rouges.",
+   "steps": [
+    {
+     "text": "Fouettez les œufs, le lait, la cannelle et une pincée de sel."
+    },
+    {
+     "text": "Faites tremper le pain en le retournant une fois.",
+     "tip": "Un pain un peu rassis absorbe mieux et ne se défait pas."
+    },
+    {
+     "text": "Faites fondre le beurre et dorez la première face à feu moyen.",
+     "done": "Le dessous est bien doré."
+    },
+    {
+     "text": "Retournez et dorez l'autre face.",
+     "done": "Aucun œuf liquide ne sort à la pression."
+    },
+    {
+     "text": "Empilez avec la banane et les fruits, puis arrosez de miel."
+    }
+   ]
+  },
+  "crepes": {
+   "title": "Crêpes fines",
+   "description": "De la dentelle pour un matin tranquille.",
+   "steps": [
+    {
+     "text": "Fouettez la farine, le sucre et les œufs, puis versez peu à peu le lait et la moitié du beurre fondu.",
+     "tip": "Versez le lait progressivement pour éviter les grumeaux."
+    },
+    {
+     "text": "Laissez reposer la pâte."
+    },
+    {
+     "text": "Beurrez une poêle chaude, versez une fine couche de pâte et étalez-la.",
+     "done": "Les bords sont secs et se décollent facilement."
+    },
+    {
+     "text": "Retournez et cuisez brièvement. Recommencez avec le reste de pâte."
+    },
+    {
+     "text": "Pliez et servez avec la crème aigre et les fruits."
+    }
+   ]
+  },
+  "apple_porridge": {
+   "title": "Porridge pomme-cannelle",
+   "description": "Un bol chaud au goût de tarte aux pommes.",
+   "steps": [
+    {
+     "text": "Pelez les pommes et coupez-les en petits dés."
+    },
+    {
+     "text": "Faites fondre le beurre et attendrissez la moitié des pommes avec la cannelle."
+    },
+    {
+     "text": "Ajoutez les flocons et le lait et laissez frémir en remuant.",
+     "done": "Le porridge est épais et crémeux."
+    },
+    {
+     "text": "Ajoutez la pomme crue et le miel."
+    }
+   ]
+  },
+  "smoothie_bowl": {
+   "title": "Smoothie bowl aux fruits rouges",
+   "description": "Épais, frais et rose, avec du croquant.",
+   "steps": [
+    {
+     "text": "Grillez les flocons avec le miel à sec en remuant, puis laissez refroidir.",
+     "done": "Les flocons sont dorés et sentent la noisette."
+    },
+    {
+     "text": "Coupez les bananes et réservez quelques rondelles."
+    },
+    {
+     "text": "Mixez la plupart des fruits avec la banane et le yaourt.",
+     "tip": "Utilisez des fruits surgelés : le bol sera assez épais pour la cuillère."
+    },
+    {
+     "text": "Versez dans des bols et garnissez de flocons, de rondelles de banane et de fruits."
+    }
+   ]
+  },
+  "chicken_noodle_soup": {
+   "title": "Soupe de poulet aux nouilles",
+   "description": "Un bouillon clair du dimanche, comme chez grand-mère.",
+   "steps": [
+    {
+     "text": "Couvrez le poulet et l'oignon coupé en deux de 1,5 litre d'eau froide, portez à ébullition, écumez et laissez mijoter.",
+     "tip": "Gardez un tout petit frémissement : le bouillon restera clair.",
+     "done": "74 °C au cœur du poulet."
+    },
+    {
+     "text": "Coupez les carottes et l'ail, hachez le persil."
+    },
+    {
+     "text": "Retirez le poulet et l'oignon. Cuisez les carottes et l'ail dans le bouillon et salez."
+    },
+    {
+     "text": "Cuisez les nouilles à part dans l'eau salée et égouttez."
+    },
+    {
+     "text": "Effilochez le poulet et servez dans le bouillon avec les nouilles et le persil."
+    }
+   ]
+  },
+  "tomato_soup": {
+   "title": "Velouté de tomates",
+   "description": "Un velouté avec les conserves du placard.",
+   "steps": [
+    {
+     "text": "Hachez l'oignon et l'ail."
+    },
+    {
+     "text": "Faites-les fondre dans l'huile d'olive."
+    },
+    {
+     "text": "Ajoutez les tomates, le sucre et le bouillon et laissez mijoter."
+    },
+    {
+     "text": "Ajoutez la crème et la moitié du basilic et mixez finement.",
+     "tip": "Laissez la vapeur s'échapper du mixeur si la soupe est chaude."
+    },
+    {
+     "text": "Servez avec du pain grillé et le reste de basilic."
+    }
+   ]
+  },
+  "pumpkin_soup": {
+   "title": "Soupe de potiron au gingembre",
+   "description": "Une soupe d'automne lumineuse à la feta salée.",
+   "steps": [
+    {
+     "text": "Pelez et épépinez le potiron, coupez-le en dés. Hachez l'oignon, l'ail et le gingembre.",
+     "tip": "Le potimarron n'a pas besoin d'être pelé."
+    },
+    {
+     "text": "Faites fondre l'oignon, l'ail et le gingembre dans l'huile."
+    },
+    {
+     "text": "Ajoutez le potiron et le bouillon et laissez mijoter.",
+     "done": "Le couteau s'enfonce sans effort dans le potiron."
+    },
+    {
+     "text": "Versez la crème et mixez jusqu'à obtenir un velouté."
+    },
+    {
+     "text": "Servez avec la feta émiettée et du poivre noir."
+    }
+   ]
+  },
+  "mushroom_soup": {
+   "title": "Velouté de champignons",
+   "description": "Un goût de champignon intense et des croûtons croustillants.",
+   "steps": [
+    {
+     "text": "Émincez les champignons, hachez l'oignon, l'ail et le persil, coupez le pain en cubes."
+    },
+    {
+     "text": "Faites revenir l'oignon, les champignons et l'ail dans la plus grande partie du beurre.",
+     "done": "Le liquide s'est évaporé et les champignons sont dorés."
+    },
+    {
+     "text": "Ajoutez la farine, versez le bouillon et laissez mijoter."
+    },
+    {
+     "text": "Dorez les cubes de pain dans le reste du beurre."
+    },
+    {
+     "text": "Ajoutez la crème, mixez et réchauffez sans faire bouillir."
+    },
+    {
+     "text": "Servez avec les croûtons et le persil."
+    }
+   ]
+  },
+  "beef_goulash": {
+   "title": "Goulasch de bœuf",
+   "description": "Du bœuf longuement mijoté dans une riche sauce au paprika.",
+   "steps": [
+    {
+     "text": "Coupez le bœuf en cubes de 3 cm, les oignons, pommes de terre et carottes en dés, écrasez l'ail."
+    },
+    {
+     "text": "Faites dorer lentement les oignons dans l'huile.",
+     "tip": "Prenez votre temps : ce sont les oignons qui lient la sauce."
+    },
+    {
+     "text": "Augmentez le feu et faites dorer le bœuf."
+    },
+    {
+     "text": "Hors du feu, ajoutez le paprika, l'ail, le cumin et le concentré. Couvrez d'eau et mijotez à couvert.",
+     "tip": "Le paprika brûle en quelques secondes et devient amer.",
+     "done": "Le bœuf est presque tendre."
+    },
+    {
+     "text": "Ajoutez les pommes de terre et les carottes et poursuivez.",
+     "done": "La viande se défait à la fourchette."
+    },
+    {
+     "text": "Salez, laissez reposer quelques minutes et servez."
+    }
+   ]
+  },
+  "pork_ramen": {
+   "title": "Ramen au porc",
+   "description": "Bouillon au soja, nouilles fermes et œuf fondant.",
+   "steps": [
+    {
+     "text": "Cuisez les œufs, refroidissez-les dans l'eau froide et écalez-les."
+    },
+    {
+     "text": "Dorez le porc entier dans l'huile de sésame en le tournant. Laissez reposer, puis tranchez finement.",
+     "done": "Au moins 70 °C à cœur."
+    },
+    {
+     "text": "Faites frémir le bouillon avec la sauce soja, l'ail et le gingembre en lamelles.",
+     "tip": "Filtrez-le si vous l'aimez clair."
+    },
+    {
+     "text": "Cuisez les nouilles et égouttez-les."
+    },
+    {
+     "text": "Répartissez nouilles et épinards dans les bols, versez le bouillon chaud et ajoutez le porc, les demi-œufs et l'oignon vert."
+    }
+   ]
+  },
+  "carbonara": {
+   "title": "Spaghetti carbonara",
+   "description": "Lard, œufs et fromage. Sans crème.",
+   "steps": [
+    {
+     "text": "Cuisez les pâtes dans une eau légèrement salée et gardez une tasse d'eau."
+    },
+    {
+     "text": "Coupez le lard en dés, faites-le croustiller, puis retirez la poêle du feu."
+    },
+    {
+     "text": "Fouettez les œufs avec la plus grande partie du parmesan et beaucoup de poivre noir.",
+     "tip": "Les œufs cuisent à peine : prenez-les extra-frais ou pasteurisés."
+    },
+    {
+     "text": "Hors du feu, mélangez les pâtes chaudes au lard, puis aux œufs avec un peu d'eau de cuisson.",
+     "done": "La sauce est brillante et crémeuse, pas brouillée."
+    },
+    {
+     "text": "Servez aussitôt avec le reste du parmesan."
+    }
+   ]
+  },
+  "bolognese": {
+   "title": "Spaghetti bolognaise",
+   "description": "Le classique familial à la sauce longuement mijotée.",
+   "steps": [
+    {
+     "text": "Coupez l'oignon et la carotte en petits dés, hachez l'ail."
+    },
+    {
+     "text": "Faites fondre les légumes dans l'huile d'olive."
+    },
+    {
+     "text": "Augmentez le feu, faites dorer la viande, puis ajoutez le concentré.",
+     "done": "Il ne reste plus de viande rose."
+    },
+    {
+     "text": "Ajoutez les tomates et un peu d'eau et mijotez à feu doux.",
+     "tip": "Plus c'est long, meilleur c'est : une demi-heure de plus ne fait que du bien."
+    },
+    {
+     "text": "Cuisez les pâtes dans l'eau salée et égouttez."
+    },
+    {
+     "text": "Mélangez à la sauce, ajoutez parmesan et basilic."
+    }
+   ]
+  },
+  "lasagna": {
+   "title": "Lasagnes",
+   "description": "Couches de sauce à la viande, de béchamel et de fromage fondu.",
+   "steps": [
+    {
+     "text": "Hachez l'oignon et l'ail et faites-les revenir dans l'huile avec la viande."
+    },
+    {
+     "text": "Ajoutez les tomates, assaisonnez et laissez réduire en sauce épaisse."
+    },
+    {
+     "text": "Dans une autre casserole, faites fondre le beurre, ajoutez la farine, puis le lait, et laissez frémir.",
+     "tip": "Fouettez sans arrêt en versant le lait.",
+     "done": "La béchamel nappe la cuillère."
+    },
+    {
+     "text": "Alternez dans un plat sauce, feuilles et béchamel. Terminez par béchamel, mozzarella et parmesan."
+    },
+    {
+     "text": "Enfournez.",
+     "done": "Le dessus est doré et le couteau s'enfonce facilement."
+    },
+    {
+     "text": "Laissez reposer pour que les parts se tiennent."
+    }
+   ]
+  },
+  "pizza_margherita": {
+   "title": "Pizza Margherita",
+   "description": "Tomate, mozzarella, basilic et croûte bien cuite.",
+   "steps": [
+    {
+     "text": "Mélangez la farine, la levure, une cuillère à café de sel, la moitié de l'huile et 190 ml d'eau tiède. Pétrissez 10 minutes.",
+     "done": "La pâte est lisse et élastique."
+    },
+    {
+     "text": "Couvrez et laissez lever au chaud.",
+     "done": "La pâte a doublé de volume."
+    },
+    {
+     "text": "Écrasez les tomates avec l'origan et du sel. Étirez la pâte en deux disques et nappez de sauce."
+    },
+    {
+     "text": "Déchirez la mozzarella dessus et cuisez sur une plaque brûlante.",
+     "tip": "Préchauffez le four avec la plaque au moins 20 minutes.",
+     "done": "Le bord est doré et le fromage bouillonne."
+    },
+    {
+     "text": "Ajoutez le basilic et le reste d'huile."
+    }
+   ]
+  },
+  "mushroom_risotto": {
+   "title": "Risotto aux champignons",
+   "description": "Un riz crémeux qui récompense la patience.",
+   "steps": [
+    {
+     "text": "Émincez les champignons, hachez finement l'oignon, l'ail et le persil. Chauffez le bouillon."
+    },
+    {
+     "text": "Dorez les champignons dans un tiers du beurre, ajoutez l'ail à la fin et réservez."
+    },
+    {
+     "text": "Faites fondre l'oignon dans un autre tiers du beurre, ajoutez le riz et remuez.",
+     "done": "Le bord des grains est translucide."
+    },
+    {
+     "text": "Versez le bouillon chaud louche par louche en remuant, en attendant chaque fois qu'il soit absorbé.",
+     "done": "Le riz est tendre avec un léger croquant."
+    },
+    {
+     "text": "Hors du feu, ajoutez les champignons, le reste du beurre et le parmesan.",
+     "tip": "Remuez vivement une minute : c'est ce qui le rend crémeux."
+    },
+    {
+     "text": "Servez aussitôt avec le persil."
+    }
+   ]
+  },
+  "chicken_curry": {
+   "title": "Curry de poulet à la noix de coco",
+   "description": "Doux, doré et prêt en moins d'une heure.",
+   "steps": [
+    {
+     "text": "Rincez le riz, couvrez du double d'eau et cuisez à couvert à feu doux."
+    },
+    {
+     "text": "Hachez l'oignon, l'ail et le gingembre. Coupez le poulet en cubes sur une autre planche.",
+     "tip": "Lavez mains, couteau et planche après le poulet cru."
+    },
+    {
+     "text": "Faites fondre l'oignon, l'ail et le gingembre dans l'huile, puis torréfiez le curry une minute."
+    },
+    {
+     "text": "Ajoutez le poulet et faites-le blanchir de tous côtés."
+    },
+    {
+     "text": "Versez le lait de coco et les tomates et laissez mijoter.",
+     "done": "74 °C au cœur du poulet, la sauce est épaisse."
+    },
+    {
+     "text": "Salez et servez avec le riz."
+    }
+   ]
+  },
+  "egg_fried_rice": {
+   "title": "Riz sauté aux œufs",
+   "description": "La meilleure idée pour le riz de la veille.",
+   "steps": [
+    {
+     "text": "Cuisez le riz, égouttez-le et étalez-le sur une plaque pour le refroidir.",
+     "tip": "Le riz de la veille est idéal. Refroidissez-le vite et gardez-le au frais."
+    },
+    {
+     "text": "Coupez la carotte en dés, émincez l'oignon vert et l'ail."
+    },
+    {
+     "text": "Brouillez les œufs dans la moitié de l'huile de sésame et réservez."
+    },
+    {
+     "text": "Faites sauter à feu vif la carotte, les petits pois et l'ail dans le reste d'huile."
+    },
+    {
+     "text": "Ajoutez le riz, la sauce soja et les œufs et faites sauter.",
+     "done": "Le riz est brûlant et les grains se détachent."
+    },
+    {
+     "text": "Parsemez d'oignon vert."
+    }
+   ]
+  },
+  "beef_tacos": {
+   "title": "Tacos au bœuf",
+   "description": "La soirée du vendredi en 25 minutes.",
+   "steps": [
+    {
+     "text": "Hachez l'oignon et l'ail, coupez les tomates en dés et la laitue en lanières."
+    },
+    {
+     "text": "Faites revenir la viande et l'oignon dans l'huile à feu vif.",
+     "done": "La viande est dorée, sans trace de rose."
+    },
+    {
+     "text": "Ajoutez l'ail, le cumin, le paprika et un peu d'eau et laissez mijoter."
+    },
+    {
+     "text": "Réchauffez les tortillas à sec dans une poêle.",
+     "tip": "Enveloppez-les dans un torchon : elles restent souples."
+    },
+    {
+     "text": "Garnissez de viande, de légumes et de cheddar râpé, puis citronnez."
+    }
+   ]
+  },
+  "cheeseburger": {
+   "title": "Cheeseburger maison",
+   "description": "Steak juteux, cheddar fondu et sauce minute.",
+   "steps": [
+    {
+     "text": "Formez 2 steaks un peu plus larges que les pains, sans pétrir la viande.",
+     "tip": "Creusez légèrement le centre : le steak restera plat."
+    },
+    {
+     "text": "Tranchez la tomate et l'oignon, lavez la laitue, mélangez le yaourt et le concentré."
+    },
+    {
+     "text": "Salez les steaks et saisissez la première face à feu vif."
+    },
+    {
+     "text": "Retournez, posez le cheddar et terminez la cuisson.",
+     "done": "71 °C à cœur."
+    },
+    {
+     "text": "Toastez les pains côté mie."
+    },
+    {
+     "text": "Tartinez les pains de sauce et montez avec laitue, steak, tomate et oignon."
+    }
+   ]
+  },
+  "chili_con_carne": {
+   "title": "Chili con carne",
+   "description": "Une seule marmite, un piquant doux, encore meilleur le lendemain.",
+   "steps": [
+    {
+     "text": "Coupez les poivrons et l'oignon en dés, hachez l'ail et le piment.",
+     "tip": "Ne vous touchez pas les yeux après le piment."
+    },
+    {
+     "text": "Faites dorer la viande dans l'huile.",
+     "done": "Il ne reste plus de viande rose."
+    },
+    {
+     "text": "Ajoutez les légumes, le cumin et le paprika et faites revenir."
+    },
+    {
+     "text": "Ajoutez les tomates et les haricots égouttés et mijotez.",
+     "done": "La sauce est épaisse et brillante."
+    },
+    {
+     "text": "Salez et servez bien chaud."
+    }
+   ]
+  },
+  "roast_chicken": {
+   "title": "Poulet rôti aux pommes de terre",
+   "description": "Peau croustillante, citron et ail sur une seule plaque.",
+   "steps": [
+    {
+     "text": "Coupez les pommes de terre en morceaux et le citron en deux."
+    },
+    {
+     "text": "Mélangez le beurre mou, le paprika, du sel et deux gousses d'ail écrasées. Séchez le poulet et frottez-le partout.",
+     "tip": "Ne rincez pas le poulet cru : les éclaboussures répandent les bactéries."
+    },
+    {
+     "text": "Glissez un demi-citron à l'intérieur, disposez autour pommes de terre, huile et reste d'ail, et rôtissez.",
+     "done": "74 °C au plus épais de la cuisse, jus clair."
+    },
+    {
+     "text": "Sortez le poulet et laissez-le reposer.",
+     "tip": "Gardez les pommes de terre dans le four éteint."
+    },
+    {
+     "text": "Découpez et servez avec les pommes de terre et le reste du citron."
+    }
+   ]
+  },
+  "schnitzel": {
+   "title": "Escalope de porc panée",
+   "description": "L'escalope dorée du dimanche et ses pommes de terre persillées.",
+   "steps": [
+    {
+     "text": "Cuisez les pommes de terre dans l'eau salée.",
+     "done": "Le couteau s'enfonce facilement."
+    },
+    {
+     "text": "Coupez le porc en 4 tranches, aplatissez-les à 5 mm et salez."
+    },
+    {
+     "text": "Passez dans la farine, puis l'œuf battu, puis la chapelure.",
+     "tip": "Ne tassez pas la chapelure : la panure sera aérienne."
+    },
+    {
+     "text": "Faites frire en plusieurs fois dans l'huile chaude, environ 3 minutes par face.",
+     "done": "Bien doré dehors, plus rose dedans."
+    },
+    {
+     "text": "Enrobez les pommes de terre de beurre et de persil et servez avec le citron."
+    }
+   ]
+  },
+  "chicken_souvlaki": {
+   "title": "Souvlaki de poulet",
+   "description": "Brochettes grecques et sauce fraîche au yaourt.",
+   "steps": [
+    {
+     "text": "Coupez les poivrons et la courgette en morceaux, puis le poulet en cubes de 3 cm sur une autre planche."
+    },
+    {
+     "text": "Mélangez l'huile, le jus d'un demi-citron, l'origan et deux gousses d'ail écrasées. Enrobez le poulet et mettez au frais.",
+     "tip": "Faites tremper les piques en bois pendant ce temps pour qu'elles ne brûlent pas."
+    },
+    {
+     "text": "Râpez le concombre, pressez-le et mélangez avec le yaourt, le reste d'ail et du sel."
+    },
+    {
+     "text": "Enfilez poulet et légumes sur les piques et grillez à la poêle en tournant.",
+     "done": "74 °C au cœur du poulet."
+    },
+    {
+     "text": "Servez avec la sauce et des quartiers de citron."
+    }
+   ]
+  },
+  "varenyky": {
+   "title": "Varenyky aux pommes de terre",
+   "description": "Raviolis ukrainiens aux oignons dorés.",
+   "steps": [
+    {
+     "text": "Pétrissez la farine, l'œuf, une pincée de sel et environ 180 ml d'eau tiède en une pâte souple. Couvrez-la pendant la cuisson des pommes de terre."
+    },
+    {
+     "text": "Pelez les pommes de terre, cuisez-les dans l'eau salée, égouttez et écrasez."
+    },
+    {
+     "text": "Faites dorer lentement les oignons en dés dans le beurre.",
+     "done": "Les oignons sont dorés et doux."
+    },
+    {
+     "text": "Mélangez les pommes de terre et la moitié des oignons. Étalez la pâte, découpez des disques, garnissez et soudez.",
+     "tip": "Pas de farine sur les bords, sinon ils ne se soudent pas."
+    },
+    {
+     "text": "Cuisez en plusieurs fois dans l'eau salée.",
+     "done": "Ils flottent depuis 2 à 3 minutes."
+    },
+    {
+     "text": "Servez avec le reste des oignons et la crème aigre."
+    }
+   ]
+  },
+  "holubtsi": {
+   "title": "Holubtsi",
+   "description": "Chou farci au bœuf et au riz, sauce tomate.",
+   "steps": [
+    {
+     "text": "Retirez le trognon, faites bouillir le chou et détachez les feuilles assouplies.",
+     "tip": "Amincissez les grosses nervures : les feuilles se rouleront facilement."
+    },
+    {
+     "text": "Cuisez le riz à moitié et égouttez."
+    },
+    {
+     "text": "Faites revenir l'oignon en dés et la carotte râpée dans l'huile."
+    },
+    {
+     "text": "Mélangez la viande, le riz, les légumes, l'ail et du sel. Enveloppez des portions de farce dans les feuilles."
+    },
+    {
+     "text": "Serrez les rouleaux dans une cocotte, versez les tomates et un verre d'eau et mijotez à couvert.",
+     "done": "Les feuilles sont tendres, 71 °C à cœur."
+    },
+    {
+     "text": "Servez avec la crème aigre."
+    }
+   ]
+  },
+  "deruny": {
+   "title": "Derouny",
+   "description": "Galettes de pommes de terre ukrainiennes croustillantes.",
+   "steps": [
+    {
+     "text": "Pelez et râpez finement les pommes de terre et l'oignon, puis pressez le jus.",
+     "tip": "L'oignon évite aux pommes de terre de noircir."
+    },
+    {
+     "text": "Mélangez avec l'œuf, la farine et du sel."
+    },
+    {
+     "text": "Chauffez l'huile et déposez des cuillerées de pâte.",
+     "done": "Les bords sont bruns et croustillants."
+    },
+    {
+     "text": "Retournez et dorez l'autre face.",
+     "done": "Le centre est tendre, sans goût de pomme de terre crue."
+    },
+    {
+     "text": "Égouttez sur du papier absorbant et servez chaud avec la crème aigre."
+    }
+   ]
+  },
+  "ratatouille": {
+   "title": "Ratatouille",
+   "description": "Légumes de Provence rôtis en spirale.",
+   "steps": [
+    {
+     "text": "Coupez l'aubergine, les courgettes et les tomates en fines rondelles. Coupez le poivron et l'oignon en dés, hachez l'ail."
+    },
+    {
+     "text": "Faites fondre l'oignon, le poivron et l'ail dans la moitié de l'huile."
+    },
+    {
+     "text": "Ajoutez les tomates en conserve et laissez réduire en sauce."
+    },
+    {
+     "text": "Étalez la sauce dans un plat, rangez les rondelles en spirale, huilez au pinceau et enfournez.",
+     "tip": "Couvrez de papier cuisson la première demi-heure pour ne pas dessécher les légumes.",
+     "done": "Les légumes sont fondants et légèrement dorés."
+    },
+    {
+     "text": "Parsemez de basilic et servez avec du pain."
+    }
+   ]
+  },
+  "stuffed_peppers": {
+   "title": "Poivrons farcis gratinés",
+   "description": "Poivrons doux rôtis au bœuf, riz et fromage.",
+   "steps": [
+    {
+     "text": "Cuisez le riz presque entièrement et égouttez."
+    },
+    {
+     "text": "Coupez les poivrons en deux dans la longueur et épépinez-les. Hachez l'oignon et l'ail."
+    },
+    {
+     "text": "Faites revenir l'oignon, l'ail et la viande dans l'huile, ajoutez les tomates et laissez épaissir.",
+     "done": "Il ne reste plus de viande rose."
+    },
+    {
+     "text": "Ajoutez le riz, garnissez les poivrons et couvrez de cheddar râpé."
+    },
+    {
+     "text": "Enfournez.",
+     "done": "Les poivrons sont tendres et le fromage doré."
+    },
+    {
+     "text": "Laissez reposer 5 minutes et servez."
+    }
+   ]
+  },
+  "hummus": {
+   "title": "Houmous et pain grillé",
+   "description": "Une crème de pois chiches soyeuse en 15 minutes.",
+   "steps": [
+    {
+     "text": "Mixez le tahini, le jus de citron, l'ail et 3 cuillères à soupe d'eau glacée.",
+     "done": "La pâte est claire et mousseuse."
+    },
+    {
+     "text": "Ajoutez les pois chiches égouttés, le cumin et du sel et mixez plusieurs minutes.",
+     "tip": "Retirez la peau des pois chiches pour un houmous encore plus lisse."
+    },
+    {
+     "text": "Grillez le pain à sec dans une poêle."
+    },
+    {
+     "text": "Étalez le houmous sur une assiette, arrosez d'huile d'olive et servez avec le pain."
+    }
+   ]
+  },
+  "caesar_salad": {
+   "title": "Salade César au poulet",
+   "description": "Feuilles croquantes, poulet tiède et sauce légère au yaourt.",
+   "steps": [
+    {
+     "text": "Salez le poulet et cuisez-le dans la moitié de l'huile en le retournant une fois.",
+     "done": "74 °C à cœur."
+    },
+    {
+     "text": "Coupez le pain en cubes et dorez-les dans le reste d'huile."
+    },
+    {
+     "text": "Écrasez les anchois avec l'ail, mélangez avec le yaourt, le jus de citron et la moitié du parmesan.",
+     "tip": "Sans poisson, supprimez les anchois et salez davantage."
+    },
+    {
+     "text": "Déchirez la laitue, coupez les tomates en deux et tranchez le poulet."
+    },
+    {
+     "text": "Mélangez la laitue à la sauce et ajoutez poulet, tomates, croûtons et parmesan."
+    }
+   ]
+  },
+  "brownies": {
+   "title": "Brownies fondants",
+   "description": "Croûte craquelée et cœur de chocolat moelleux.",
+   "steps": [
+    {
+     "text": "Faites fondre le chocolat et le beurre au-dessus d'une eau à peine frémissante."
+    },
+    {
+     "text": "Incorporez le sucre, puis les œufs un par un.",
+     "tip": "Battez 2 minutes : c'est le secret de la croûte brillante."
+    },
+    {
+     "text": "Ajoutez la farine, le cacao et une pincée de sel et versez dans un moule chemisé de 20 cm."
+    },
+    {
+     "text": "Enfournez.",
+     "done": "Un cure-dent ressort avec des miettes humides."
+    },
+    {
+     "text": "Laissez refroidir complètement dans le moule, puis coupez en carrés."
+    }
+   ]
+  },
+  "apple_pie": {
+   "title": "Tarte aux pommes à croisillons",
+   "description": "Pâte au beurre et pommes à la cannelle.",
+   "steps": [
+    {
+     "text": "Sablez le beurre froid avec la farine et une pincée de sel. Ajoutez 5 cuillères à soupe d'eau glacée et rassemblez la pâte.",
+     "tip": "Travaillez vite : le beurre froid rend la pâte feuilletée."
+    },
+    {
+     "text": "Divisez en deux, emballez et mettez au frais."
+    },
+    {
+     "text": "Pelez et tranchez les pommes, mélangez-les au jus de citron, au sucre et à la cannelle."
+    },
+    {
+     "text": "Foncez un moule de 24 cm avec la moitié de la pâte, ajoutez les pommes, couvrez de bandes de pâte et dorez à l'œuf battu."
+    },
+    {
+     "text": "Enfournez.",
+     "done": "La croûte est dorée et le jus bouillonne."
+    },
+    {
+     "text": "Laissez refroidir avant de couper pour que la garniture prenne."
+    }
+   ]
+  },
+  "tiramisu": {
+   "title": "Tiramisu",
+   "description": "Café, mascarpone et cacao en couches moelleuses.",
+   "steps": [
+    {
+     "text": "Préparez le café avec 300 ml d'eau et laissez-le refroidir."
+    },
+    {
+     "text": "Fouettez les œufs et le sucre dans un bol au-dessus d'une eau frémissante.",
+     "tip": "Chauffer les œufs rend le dessert sûr sans l'alourdir.",
+     "done": "Mousse épaisse et pâle, 72 °C."
+    },
+    {
+     "text": "Retirez du feu, fouettez jusqu'à refroidissement et incorporez le mascarpone en plusieurs fois."
+    },
+    {
+     "text": "Trempez vite les biscuits dans le café et alternez avec la crème dans un plat.",
+     "tip": "Une seconde par face suffit, sinon ils se détrempent."
+    },
+    {
+     "text": "Réfrigérez au moins 4 heures."
+    },
+    {
+     "text": "Poudrez de cacao juste avant de servir."
+    }
+   ]
+  },
+  "banana_bread": {
+   "title": "Banana bread aux noix",
+   "description": "Le plus beau destin des bananes trop mûres.",
+   "steps": [
+    {
+     "text": "Écrasez trois bananes et mélangez-les au beurre fondu, au sucre et aux œufs.",
+     "tip": "Plus les bananes sont noires, plus le cake est sucré."
+    },
+    {
+     "text": "Ajoutez la farine, la levure chimique, la cannelle et les noix hachées et mélangez brièvement."
+    },
+    {
+     "text": "Versez dans un moule à cake chemisé, posez la quatrième banane en rondelles et enfournez.",
+     "done": "Un cure-dent ressort propre."
+    },
+    {
+     "text": "Laissez refroidir dans le moule, puis tranchez."
     }
    ]
   }

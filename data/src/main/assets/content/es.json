@@ -46,7 +46,50 @@
   "oats": "Copos de avena",
   "banana": "Plátano",
   "yogurt": "Yogur natural",
-  "tofu": "Tofu"
+  "tofu": "Tofu",
+  "tomatoes": "Tomates",
+  "canned_tomatoes": "Tomate en conserva",
+  "bell_pepper": "Pimiento",
+  "zucchini": "Calabacín",
+  "eggplant": "Berenjena",
+  "pumpkin": "Calabaza",
+  "avocado": "Aguacate",
+  "lettuce": "Lechuga romana",
+  "peas": "Guisantes",
+  "apple": "Manzana",
+  "ginger": "Jengibre fresco",
+  "bread": "Rebanadas de pan",
+  "breadcrumbs": "Pan rallado",
+  "burger_buns": "Panes de hamburguesa",
+  "tortillas": "Tortillas de trigo",
+  "lasagna_sheets": "Placas de lasaña",
+  "risotto_rice": "Arroz arborio",
+  "chickpeas": "Garbanzos cocidos",
+  "kidney_beans": "Alubias rojas cocidas",
+  "curd_cheese": "Requesón seco",
+  "mozzarella": "Mozzarella",
+  "cheddar": "Cheddar",
+  "mascarpone": "Mascarpone",
+  "ground_beef": "Carne picada de ternera",
+  "pork_loin": "Lomo de cerdo",
+  "whole_chicken": "Pollo entero",
+  "anchovies": "Filetes de anchoa",
+  "broth": "Caldo de verduras",
+  "coconut_milk": "Leche de coco",
+  "curry_powder": "Curry en polvo",
+  "paprika": "Pimentón dulce",
+  "cumin": "Comino molido",
+  "oregano": "Orégano seco",
+  "cinnamon": "Canela",
+  "sunflower_oil": "Aceite de girasol",
+  "tahini": "Tahini",
+  "dark_chocolate": "Chocolate negro",
+  "cocoa": "Cacao en polvo",
+  "baking_powder": "Levadura química",
+  "yeast": "Levadura seca de panadería",
+  "coffee": "Café molido",
+  "ladyfingers": "Bizcochos de soletilla",
+  "walnuts": "Nueces"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -324,6 +367,911 @@
     },
     {
      "text": "Coloca la feta entera encima y sirve enseguida."
+    }
+   ]
+  },
+  "shakshuka": {
+   "title": "Shakshuka",
+   "description": "Huevos escalfados en salsa especiada de tomate y pimiento.",
+   "steps": [
+    {
+     "text": "Corta en dados el pimiento y la cebolla, pica fino el ajo y el perejil."
+    },
+    {
+     "text": "Calienta el aceite y pocha la cebolla con el pimiento."
+    },
+    {
+     "text": "Añade el ajo, el comino y el pimentón, luego el tomate, y cuece hasta que espese.",
+     "tip": "Prueba ahora la salsa: una pizca de azúcar suaviza el tomate ácido."
+    },
+    {
+     "text": "Haz cuatro huecos, casca dentro los huevos, tapa y cocina a fuego suave.",
+     "done": "La clara está cuajada del todo y la yema a tu gusto."
+    },
+    {
+     "text": "Espolvorea con perejil y sirve en la misma sartén."
+    }
+   ]
+  },
+  "syrniki": {
+   "title": "Syrniki",
+   "description": "Tortitas ucranianas de requesón con frutos rojos.",
+   "steps": [
+    {
+     "text": "Aplasta el requesón con el huevo, el azúcar, una pizca de sal y dos tercios de la harina.",
+     "tip": "Elige requesón seco. Si está húmedo, escúrrelo antes en un colador."
+    },
+    {
+     "text": "Forma 8 bolas, pásalas por el resto de la harina y aplánalas en discos gruesos."
+    },
+    {
+     "text": "Calienta el aceite y dora a fuego medio.",
+     "done": "La base está bien dorada."
+    },
+    {
+     "text": "Dales la vuelta, tapa y cocina el otro lado.",
+     "done": "Recuperan la forma al presionarlos y están calientes por dentro."
+    },
+    {
+     "text": "Sirve templados con nata agria y frutos rojos."
+    }
+   ]
+  },
+  "overnight_oats": {
+   "title": "Avena nocturna con frutos rojos",
+   "description": "Mezcla hoy, come mañana. Sin cocinar.",
+   "steps": [
+    {
+     "text": "Mezcla la avena, la leche, el yogur y la mitad de la miel."
+    },
+    {
+     "text": "Reparte en capas con casi todos los frutos rojos en dos tarros."
+    },
+    {
+     "text": "Cierra y deja en la nevera toda la noche, al menos 6 horas.",
+     "tip": "Los tarros aguantan hasta 2 días en la nevera."
+    },
+    {
+     "text": "Termina con el resto de los frutos rojos y la miel."
+    }
+   ]
+  },
+  "avocado_toast": {
+   "title": "Tostada de aguacate con huevo escalfado",
+   "description": "Pan crujiente, aguacate cremoso y yema líquida.",
+   "steps": [
+    {
+     "text": "Tuesta el pan en una sartén seca por ambos lados."
+    },
+    {
+     "text": "Corta el aguacate en láminas, añade limón y sal, y pica fina la guindilla."
+    },
+    {
+     "text": "Desliza los huevos en agua que apenas hierva y escálfalos.",
+     "tip": "Casca antes cada huevo en una taza: entrará en el agua sin romperse.",
+     "done": "La clara está firme. Cocina más si prefieres la yema cuajada."
+    },
+    {
+     "text": "Pon el aguacate y los huevos sobre el pan, riega con aceite y reparte la guindilla."
+    }
+   ]
+  },
+  "french_toast": {
+   "title": "Tostadas francesas",
+   "description": "Doradas por fuera, tiernas por dentro, con plátano y frutos rojos.",
+   "steps": [
+    {
+     "text": "Bate los huevos con la leche, la canela y una pizca de sal."
+    },
+    {
+     "text": "Remoja el pan y dale una vuelta.",
+     "tip": "El pan algo duro absorbe mejor y no se deshace."
+    },
+    {
+     "text": "Derrite la mantequilla y dora el primer lado a fuego medio.",
+     "done": "La base está bien dorada."
+    },
+    {
+     "text": "Dales la vuelta y dora el otro lado.",
+     "done": "Al presionar no sale huevo líquido."
+    },
+    {
+     "text": "Apila con plátano y frutos rojos y riega con miel."
+    }
+   ]
+  },
+  "crepes": {
+   "title": "Crepes finas",
+   "description": "Crepes de encaje para una mañana tranquila.",
+   "steps": [
+    {
+     "text": "Bate la harina, el azúcar y los huevos, y añade poco a poco la leche y la mitad de la mantequilla derretida.",
+     "tip": "Vierte la leche despacio y no habrá grumos."
+    },
+    {
+     "text": "Deja reposar la masa."
+    },
+    {
+     "text": "Engrasa una sartén caliente con mantequilla, vierte una capa fina de masa y extiéndela.",
+     "done": "Los bordes están secos y se despegan bien."
+    },
+    {
+     "text": "Dale la vuelta y cocina un momento. Repite con el resto de la masa."
+    },
+    {
+     "text": "Dobla y sirve con nata agria y frutos rojos."
+    }
+   ]
+  },
+  "apple_porridge": {
+   "title": "Gachas de avena con manzana y canela",
+   "description": "Un cuenco caliente con sabor a tarta de manzana.",
+   "steps": [
+    {
+     "text": "Pela las manzanas y córtalas en daditos."
+    },
+    {
+     "text": "Derrite la mantequilla y ablanda la mitad de la manzana con la canela."
+    },
+    {
+     "text": "Añade la avena y la leche y cuece removiendo.",
+     "done": "Las gachas están espesas y cremosas."
+    },
+    {
+     "text": "Termina con la manzana fresca y la miel."
+    }
+   ]
+  },
+  "smoothie_bowl": {
+   "title": "Smoothie bowl de frutos rojos",
+   "description": "Espeso, frío y rosa, con un toque crujiente.",
+   "steps": [
+    {
+     "text": "Tuesta la avena con la miel en una sartén seca, removiendo, y deja enfriar.",
+     "done": "La avena está dorada y huele a frutos secos."
+    },
+    {
+     "text": "Corta los plátanos y reserva unas rodajas."
+    },
+    {
+     "text": "Tritura casi todos los frutos rojos con el plátano y el yogur.",
+     "tip": "Usa fruta congelada: quedará tan espeso que se come con cuchara."
+    },
+    {
+     "text": "Vierte en cuencos y cubre con la avena, las rodajas de plátano y los frutos rojos."
+    }
+   ]
+  },
+  "chicken_noodle_soup": {
+   "title": "Sopa de pollo con fideos",
+   "description": "Un caldo claro de domingo, como el de la abuela.",
+   "steps": [
+    {
+     "text": "Cubre el pollo y la cebolla partida con 1,5 litros de agua fría, lleva a ebullición, espuma y cuece a fuego lento.",
+     "tip": "Que apenas burbujee: así el caldo queda claro.",
+     "done": "74 °C en el interior del pollo."
+    },
+    {
+     "text": "Corta la zanahoria y el ajo, pica el perejil."
+    },
+    {
+     "text": "Saca el pollo y la cebolla. Cuece la zanahoria y el ajo en el caldo y sala."
+    },
+    {
+     "text": "Cuece los fideos aparte en agua con sal y escurre."
+    },
+    {
+     "text": "Desmenuza el pollo y sirve en el caldo con los fideos y el perejil."
+    }
+   ]
+  },
+  "tomato_soup": {
+   "title": "Crema de tomate",
+   "description": "Una crema aterciopelada con latas de la despensa.",
+   "steps": [
+    {
+     "text": "Pica la cebolla y el ajo."
+    },
+    {
+     "text": "Póchalos en el aceite de oliva."
+    },
+    {
+     "text": "Añade el tomate, el azúcar y el caldo y cuece a fuego lento."
+    },
+    {
+     "text": "Agrega la nata y la mitad de la albahaca y tritura hasta que quede fina.",
+     "tip": "Si la sopa está caliente, deja salir el vapor de la batidora."
+    },
+    {
+     "text": "Sirve con pan tostado y el resto de la albahaca."
+    }
+   ]
+  },
+  "pumpkin_soup": {
+   "title": "Crema de calabaza con jengibre",
+   "description": "Una sopa de otoño luminosa con feta salado.",
+   "steps": [
+    {
+     "text": "Pela la calabaza, quita las semillas y córtala en dados. Pica la cebolla, el ajo y el jengibre.",
+     "tip": "La calabaza hokkaido no hace falta pelarla."
+    },
+    {
+     "text": "Pocha la cebolla, el ajo y el jengibre en el aceite."
+    },
+    {
+     "text": "Añade la calabaza y el caldo y cuece.",
+     "done": "El cuchillo entra en la calabaza sin esfuerzo."
+    },
+    {
+     "text": "Vierte la nata y tritura hasta que quede sedosa."
+    },
+    {
+     "text": "Sirve con feta desmenuzado y pimienta negra."
+    }
+   ]
+  },
+  "mushroom_soup": {
+   "title": "Crema de champiñones",
+   "description": "Sabor intenso a setas y picatostes crujientes.",
+   "steps": [
+    {
+     "text": "Lamina los champiñones, pica la cebolla, el ajo y el perejil, y corta el pan en dados."
+    },
+    {
+     "text": "Sofríe la cebolla, los champiñones y el ajo en casi toda la mantequilla.",
+     "done": "El líquido se ha evaporado y los champiñones están dorados."
+    },
+    {
+     "text": "Incorpora la harina, vierte el caldo y cuece a fuego lento."
+    },
+    {
+     "text": "Dora los dados de pan en el resto de la mantequilla."
+    },
+    {
+     "text": "Añade la nata, tritura y calienta sin que hierva."
+    },
+    {
+     "text": "Sirve con los picatostes y el perejil."
+    }
+   ]
+  },
+  "beef_goulash": {
+   "title": "Gulash de ternera",
+   "description": "Ternera cocinada sin prisa en una rica salsa de pimentón.",
+   "steps": [
+    {
+     "text": "Corta la carne en dados de 3 cm, la cebolla, las patatas y la zanahoria en dados, y machaca el ajo."
+    },
+    {
+     "text": "Dora despacio la cebolla en el aceite.",
+     "tip": "No tengas prisa con la cebolla: es la que espesa la salsa."
+    },
+    {
+     "text": "Sube el fuego y dora la carne."
+    },
+    {
+     "text": "Fuera del fuego añade el pimentón, el ajo, el comino y el concentrado. Cubre con agua y guisa tapado.",
+     "tip": "El pimentón se quema en segundos y amarga.",
+     "done": "La carne está casi tierna."
+    },
+    {
+     "text": "Añade las patatas y la zanahoria y sigue guisando.",
+     "done": "La carne se deshace con el tenedor."
+    },
+    {
+     "text": "Sala, deja reposar unos minutos y sirve."
+    }
+   ]
+  },
+  "pork_ramen": {
+   "title": "Ramen de cerdo",
+   "description": "Caldo de soja, fideos firmes y un huevo tierno.",
+   "steps": [
+    {
+     "text": "Cuece los huevos, enfríalos en agua fría y pélalos."
+    },
+    {
+     "text": "Dora el cerdo entero en el aceite de sésamo, dándole vueltas. Deja reposar y corta en lonchas finas.",
+     "done": "Al menos 70 °C en el centro."
+    },
+    {
+     "text": "Cuece el caldo con la salsa de soja y láminas de ajo y jengibre.",
+     "tip": "Cuélalo si te gusta claro."
+    },
+    {
+     "text": "Cuece los fideos y escurre."
+    },
+    {
+     "text": "Reparte fideos y espinacas en cuencos, vierte el caldo caliente y corona con cerdo, medios huevos y cebolleta."
+    }
+   ]
+  },
+  "carbonara": {
+   "title": "Espaguetis a la carbonara",
+   "description": "Beicon, huevos y queso. Sin nata.",
+   "steps": [
+    {
+     "text": "Cuece la pasta en agua con poca sal y guarda una taza del agua."
+    },
+    {
+     "text": "Corta el beicon en dados, fríelo hasta que cruja y retira la sartén del fuego."
+    },
+    {
+     "text": "Bate los huevos con casi todo el parmesano y mucha pimienta negra.",
+     "tip": "El huevo se cocina muy poco: usa huevos muy frescos o pasteurizados."
+    },
+    {
+     "text": "Fuera del fuego mezcla la pasta caliente con el beicon y luego con el huevo y un poco de agua de cocción.",
+     "done": "La salsa brilla y es cremosa, sin cuajarse."
+    },
+    {
+     "text": "Sirve al momento con el resto del parmesano."
+    }
+   ]
+  },
+  "bolognese": {
+   "title": "Espaguetis a la boloñesa",
+   "description": "El clásico familiar con salsa de carne a fuego lento.",
+   "steps": [
+    {
+     "text": "Pica en daditos la cebolla y la zanahoria, y pica el ajo."
+    },
+    {
+     "text": "Pocha las verduras en el aceite de oliva."
+    },
+    {
+     "text": "Sube el fuego, dora la carne y añade el concentrado.",
+     "done": "No queda carne rosada."
+    },
+    {
+     "text": "Agrega el tomate y un poco de agua y cuece a fuego lento.",
+     "tip": "Cuanto más, mejor: media hora extra solo la mejora."
+    },
+    {
+     "text": "Cuece la pasta en agua con sal y escurre."
+    },
+    {
+     "text": "Mezcla con la salsa y termina con parmesano y albahaca."
+    }
+   ]
+  },
+  "lasagna": {
+   "title": "Lasaña",
+   "description": "Capas de carne, bechamel y queso fundido.",
+   "steps": [
+    {
+     "text": "Pica la cebolla y el ajo y sofríelos en el aceite con la carne."
+    },
+    {
+     "text": "Añade el tomate, sazona y cuece hasta lograr una salsa espesa."
+    },
+    {
+     "text": "En otra cazuela derrite la mantequilla, añade la harina, vierte la leche y cuece.",
+     "tip": "Bate sin parar mientras añades la leche.",
+     "done": "La bechamel cubre la cuchara."
+    },
+    {
+     "text": "Monta en una fuente capas de carne, placas y bechamel. Termina con bechamel, mozzarella y parmesano."
+    },
+    {
+     "text": "Hornea.",
+     "done": "La superficie está dorada y el cuchillo entra con facilidad."
+    },
+    {
+     "text": "Deja reposar para que las porciones mantengan la forma."
+    }
+   ]
+  },
+  "pizza_margherita": {
+   "title": "Pizza margarita",
+   "description": "Tomate, mozzarella, albahaca y un borde bien tostado.",
+   "steps": [
+    {
+     "text": "Mezcla la harina, la levadura, una cucharadita de sal, la mitad del aceite y 190 ml de agua templada. Amasa 10 minutos.",
+     "done": "La masa está lisa y elástica."
+    },
+    {
+     "text": "Tapa y deja en un lugar cálido.",
+     "done": "La masa ha doblado su volumen."
+    },
+    {
+     "text": "Aplasta el tomate con el orégano y sal. Estira la masa en dos discos y cubre con la salsa."
+    },
+    {
+     "text": "Reparte la mozzarella en trozos y hornea sobre una bandeja muy caliente.",
+     "tip": "Precalienta el horno con la bandeja dentro al menos 20 minutos.",
+     "done": "El borde está tostado y el queso burbujea."
+    },
+    {
+     "text": "Añade la albahaca y el resto del aceite."
+    }
+   ]
+  },
+  "mushroom_risotto": {
+   "title": "Risotto de champiñones",
+   "description": "Un arroz cremoso que premia la paciencia.",
+   "steps": [
+    {
+     "text": "Lamina los champiñones y pica fino la cebolla, el ajo y el perejil. Calienta el caldo."
+    },
+    {
+     "text": "Dora los champiñones en un tercio de la mantequilla, añade el ajo al final y reserva."
+    },
+    {
+     "text": "Pocha la cebolla en otro tercio de la mantequilla, añade el arroz y remueve.",
+     "done": "El borde de los granos está translúcido."
+    },
+    {
+     "text": "Vierte el caldo caliente cazo a cazo, removiendo y esperando a que se absorba.",
+     "done": "El arroz está tierno, con un punto firme."
+    },
+    {
+     "text": "Fuera del fuego incorpora los champiñones, el resto de la mantequilla y el parmesano.",
+     "tip": "Remueve con energía un minuto: eso lo hace cremoso."
+    },
+    {
+     "text": "Sirve al momento con perejil."
+    }
+   ]
+  },
+  "chicken_curry": {
+   "title": "Curry de pollo con coco",
+   "description": "Suave, dorado y listo en menos de una hora.",
+   "steps": [
+    {
+     "text": "Lava el arroz, cubre con el doble de agua y cuece tapado a fuego suave."
+    },
+    {
+     "text": "Pica la cebolla, el ajo y el jengibre. Corta el pollo en dados en otra tabla.",
+     "tip": "Lava manos, cuchillo y tabla después del pollo crudo."
+    },
+    {
+     "text": "Pocha la cebolla, el ajo y el jengibre en el aceite y tuesta el curry un minuto."
+    },
+    {
+     "text": "Añade el pollo y cocina hasta que esté blanco por todos lados."
+    },
+    {
+     "text": "Vierte la leche de coco y el tomate y cuece a fuego lento.",
+     "done": "74 °C en el interior del pollo, la salsa está espesa."
+    },
+    {
+     "text": "Sala y sirve con el arroz."
+    }
+   ]
+  },
+  "egg_fried_rice": {
+   "title": "Arroz frito con huevo",
+   "description": "El mejor destino para el arroz de ayer.",
+   "steps": [
+    {
+     "text": "Cuece el arroz, escurre y extiéndelo en una bandeja para que se enfríe.",
+     "tip": "El arroz del día anterior es ideal. Enfríalo rápido y guárdalo en la nevera."
+    },
+    {
+     "text": "Corta la zanahoria en dados y lamina la cebolleta y el ajo."
+    },
+    {
+     "text": "Haz un revuelto con los huevos en la mitad del aceite de sésamo y reserva."
+    },
+    {
+     "text": "Saltea a fuego fuerte la zanahoria, los guisantes y el ajo en el resto del aceite."
+    },
+    {
+     "text": "Añade el arroz, la salsa de soja y los huevos y saltea.",
+     "done": "El arroz está muy caliente y suelto."
+    },
+    {
+     "text": "Espolvorea con la cebolleta."
+    }
+   ]
+  },
+  "beef_tacos": {
+   "title": "Tacos de ternera",
+   "description": "La noche del viernes en 25 minutos.",
+   "steps": [
+    {
+     "text": "Pica la cebolla y el ajo, corta los tomates en dados y la lechuga en tiras."
+    },
+    {
+     "text": "Fríe la carne con la cebolla en el aceite a fuego fuerte.",
+     "done": "La carne está dorada, sin zonas rosadas."
+    },
+    {
+     "text": "Añade el ajo, el comino, el pimentón y un poco de agua y cuece."
+    },
+    {
+     "text": "Calienta las tortillas en una sartén seca.",
+     "tip": "Envuélvelas en un paño y seguirán tiernas."
+    },
+    {
+     "text": "Rellena con la carne, las verduras y el cheddar rallado y exprime el limón."
+    }
+   ]
+  },
+  "cheeseburger": {
+   "title": "Hamburguesa con queso casera",
+   "description": "Carne jugosa, cheddar fundido y salsa rápida.",
+   "steps": [
+    {
+     "text": "Forma 2 hamburguesas algo más anchas que el pan, sin amasar la carne.",
+     "tip": "Marca un hueco en el centro y la carne quedará plana."
+    },
+    {
+     "text": "Corta el tomate y la cebolla, lava la lechuga y mezcla el yogur con el concentrado."
+    },
+    {
+     "text": "Sala la carne y dora el primer lado a fuego fuerte."
+    },
+    {
+     "text": "Dale la vuelta, pon el cheddar y termina de cocinar.",
+     "done": "71 °C en el centro."
+    },
+    {
+     "text": "Tuesta el pan por la parte del corte."
+    },
+    {
+     "text": "Unta el pan con la salsa y monta con lechuga, carne, tomate y cebolla."
+    }
+   ]
+  },
+  "chili_con_carne": {
+   "title": "Chili con carne",
+   "description": "Una sola olla, picante suave, mejor al día siguiente.",
+   "steps": [
+    {
+     "text": "Corta en dados los pimientos y la cebolla, pica el ajo y la guindilla.",
+     "tip": "No te toques los ojos después de la guindilla."
+    },
+    {
+     "text": "Dora la carne en el aceite.",
+     "done": "No queda carne rosada."
+    },
+    {
+     "text": "Añade las verduras, el comino y el pimentón y sofríe."
+    },
+    {
+     "text": "Agrega el tomate y las alubias escurridas y cuece a fuego lento.",
+     "done": "La salsa está espesa y brillante."
+    },
+    {
+     "text": "Sala y sirve caliente."
+    }
+   ]
+  },
+  "roast_chicken": {
+   "title": "Pollo asado con patatas",
+   "description": "Piel crujiente, limón y ajo en una sola bandeja.",
+   "steps": [
+    {
+     "text": "Corta las patatas en trozos y el limón por la mitad."
+    },
+    {
+     "text": "Mezcla la mantequilla blanda con el pimentón, sal y dos dientes de ajo machacados. Seca el pollo y úntalo bien.",
+     "tip": "No laves el pollo crudo: las salpicaduras esparcen bacterias."
+    },
+    {
+     "text": "Mete medio limón dentro, reparte alrededor las patatas, el aceite y el resto del ajo y asa.",
+     "done": "74 °C en la parte más gruesa del muslo, jugo claro."
+    },
+    {
+     "text": "Saca el pollo y déjalo reposar.",
+     "tip": "Deja las patatas en el horno apagado."
+    },
+    {
+     "text": "Trincha y sirve con las patatas y el resto del limón."
+    }
+   ]
+  },
+  "schnitzel": {
+   "title": "Filete de cerdo empanado",
+   "description": "El filete dorado del domingo con patatas al perejil.",
+   "steps": [
+    {
+     "text": "Cuece las patatas en agua con sal.",
+     "done": "El cuchillo entra con facilidad."
+    },
+    {
+     "text": "Corta el cerdo en 4 filetes, aplánalos a 5 mm y sala."
+    },
+    {
+     "text": "Pasa por harina, luego por huevo batido y después por pan rallado.",
+     "tip": "No aprietes el pan rallado y el empanado quedará aireado."
+    },
+    {
+     "text": "Fríe por tandas en aceite caliente, unos 3 minutos por lado.",
+     "done": "Bien dorado por fuera, sin rosa por dentro."
+    },
+    {
+     "text": "Mezcla las patatas con mantequilla y perejil y sirve con limón."
+    }
+   ]
+  },
+  "chicken_souvlaki": {
+   "title": "Souvlaki de pollo",
+   "description": "Brochetas griegas con salsa fresca de yogur.",
+   "steps": [
+    {
+     "text": "Corta los pimientos y el calabacín en trozos, y después el pollo en dados de 3 cm en otra tabla."
+    },
+    {
+     "text": "Mezcla el aceite, el zumo de medio limón, el orégano y dos dientes de ajo machacados. Unta el pollo y enfría.",
+     "tip": "Mientras tanto, remoja las brochetas de madera para que no se quemen."
+    },
+    {
+     "text": "Ralla el pepino, escúrrelo y mézclalo con el yogur, el resto del ajo y sal."
+    },
+    {
+     "text": "Ensarta el pollo y las verduras y cocina en una sartén grill, dándoles vueltas.",
+     "done": "74 °C en el interior del pollo."
+    },
+    {
+     "text": "Sirve con la salsa y gajos de limón."
+    }
+   ]
+  },
+  "varenyky": {
+   "title": "Varenyky de patata",
+   "description": "Empanadillas ucranianas con cebolla dorada.",
+   "steps": [
+    {
+     "text": "Amasa la harina, el huevo, una pizca de sal y unos 180 ml de agua templada hasta tener una masa suave. Cúbrela mientras se cuecen las patatas."
+    },
+    {
+     "text": "Pela las patatas, cuécelas en agua con sal, escurre y aplasta."
+    },
+    {
+     "text": "Dora despacio la cebolla en dados en la mantequilla.",
+     "done": "La cebolla está dorada y dulce."
+    },
+    {
+     "text": "Mezcla las patatas con la mitad de la cebolla. Estira la masa, corta círculos, rellena y cierra.",
+     "tip": "Que no llegue harina a los bordes o no se pegarán."
+    },
+    {
+     "text": "Cuece por tandas en agua con sal.",
+     "done": "Llevan flotando de 2 a 3 minutos."
+    },
+    {
+     "text": "Sirve con el resto de la cebolla y nata agria."
+    }
+   ]
+  },
+  "holubtsi": {
+   "title": "Holubtsi",
+   "description": "Rollitos de col con ternera y arroz en salsa de tomate.",
+   "steps": [
+    {
+     "text": "Retira el tronco, hierve la col y separa las hojas tiernas.",
+     "tip": "Rebaja los nervios gruesos y las hojas se enrollarán bien."
+    },
+    {
+     "text": "Cuece el arroz a medias y escurre."
+    },
+    {
+     "text": "Sofríe en el aceite la cebolla en dados y la zanahoria rallada."
+    },
+    {
+     "text": "Mezcla la carne, el arroz, las verduras, el ajo y sal. Envuelve porciones de relleno en las hojas."
+    },
+    {
+     "text": "Coloca los rollitos bien juntos en una olla, vierte el tomate y un vaso de agua y guisa tapado.",
+     "done": "Las hojas están tiernas, 71 °C por dentro."
+    },
+    {
+     "text": "Sirve con nata agria."
+    }
+   ]
+  },
+  "deruny": {
+   "title": "Deruny",
+   "description": "Tortitas ucranianas de patata muy crujientes.",
+   "steps": [
+    {
+     "text": "Pela y ralla fino las patatas y la cebolla, y exprime el jugo.",
+     "tip": "La cebolla evita que la patata se oscurezca."
+    },
+    {
+     "text": "Mezcla con el huevo, la harina y sal."
+    },
+    {
+     "text": "Calienta el aceite y echa cucharadas de masa.",
+     "done": "Los bordes están tostados y crujientes."
+    },
+    {
+     "text": "Dales la vuelta y dora el otro lado.",
+     "done": "El centro está tierno, sin sabor a patata cruda."
+    },
+    {
+     "text": "Escurre sobre papel de cocina y sirve caliente con nata agria."
+    }
+   ]
+  },
+  "ratatouille": {
+   "title": "Ratatouille",
+   "description": "Verduras provenzales al horno en espiral.",
+   "steps": [
+    {
+     "text": "Corta en rodajas finas la berenjena, los calabacines y los tomates. Corta en dados el pimiento y la cebolla, pica el ajo."
+    },
+    {
+     "text": "Pocha la cebolla, el pimiento y el ajo en la mitad del aceite."
+    },
+    {
+     "text": "Añade el tomate en conserva y cuece hasta hacer una salsa."
+    },
+    {
+     "text": "Extiende la salsa en una fuente, coloca las rodajas en espiral, pincela con aceite y hornea.",
+     "tip": "Cubre con papel de horno la primera media hora para que no se seque.",
+     "done": "Las verduras están blandas y algo doradas."
+    },
+    {
+     "text": "Reparte la albahaca y sirve con pan."
+    }
+   ]
+  },
+  "stuffed_peppers": {
+   "title": "Pimientos rellenos gratinados",
+   "description": "Pimientos dulces asados con ternera, arroz y queso.",
+   "steps": [
+    {
+     "text": "Cuece el arroz casi del todo y escurre."
+    },
+    {
+     "text": "Parte los pimientos a lo largo y quita las semillas. Pica la cebolla y el ajo."
+    },
+    {
+     "text": "Sofríe la cebolla, el ajo y la carne en el aceite, añade el tomate y cuece hasta que espese.",
+     "done": "No queda carne rosada."
+    },
+    {
+     "text": "Incorpora el arroz, rellena los pimientos y cubre con cheddar rallado."
+    },
+    {
+     "text": "Hornea.",
+     "done": "Los pimientos están tiernos y el queso dorado."
+    },
+    {
+     "text": "Deja reposar 5 minutos y sirve."
+    }
+   ]
+  },
+  "hummus": {
+   "title": "Hummus con tostadas",
+   "description": "Crema sedosa de garbanzos en 15 minutos.",
+   "steps": [
+    {
+     "text": "Tritura el tahini, el zumo de limón, el ajo y 3 cucharadas de agua helada.",
+     "done": "La pasta está clara y esponjosa."
+    },
+    {
+     "text": "Añade los garbanzos escurridos, el comino y sal y tritura varios minutos.",
+     "tip": "Quita la piel a los garbanzos y quedará aún más fino."
+    },
+    {
+     "text": "Tuesta el pan en una sartén seca."
+    },
+    {
+     "text": "Extiende el hummus en un plato, riega con aceite de oliva y sirve con las tostadas."
+    }
+   ]
+  },
+  "caesar_salad": {
+   "title": "Ensalada César con pollo",
+   "description": "Hojas crujientes, pollo templado y aliño ligero de yogur.",
+   "steps": [
+    {
+     "text": "Sala el pollo y dóralo en la mitad del aceite, dándole una vuelta.",
+     "done": "74 °C en el centro."
+    },
+    {
+     "text": "Corta el pan en dados y fríelo en el resto del aceite hasta que cruja."
+    },
+    {
+     "text": "Machaca las anchoas con el ajo y mezcla con el yogur, el zumo de limón y la mitad del parmesano.",
+     "tip": "Si no comes pescado, omite las anchoas y añade más sal."
+    },
+    {
+     "text": "Trocea la lechuga, parte los tomates por la mitad y corta el pollo en láminas."
+    },
+    {
+     "text": "Mezcla la lechuga con el aliño y corona con pollo, tomates, picatostes y parmesano."
+    }
+   ]
+  },
+  "brownies": {
+   "title": "Brownies jugosos",
+   "description": "Corteza agrietada y centro húmedo de chocolate.",
+   "steps": [
+    {
+     "text": "Derrite el chocolate y la mantequilla sobre una olla con agua que apenas hierva."
+    },
+    {
+     "text": "Incorpora el azúcar y luego los huevos de uno en uno.",
+     "tip": "Bate 2 minutos: así sale la corteza brillante."
+    },
+    {
+     "text": "Añade la harina, el cacao y una pizca de sal y vierte en un molde forrado de 20 cm."
+    },
+    {
+     "text": "Hornea.",
+     "done": "El palillo sale con migas húmedas."
+    },
+    {
+     "text": "Deja enfriar del todo en el molde y corta en cuadrados."
+    }
+   ]
+  },
+  "apple_pie": {
+   "title": "Tarta de manzana con enrejado",
+   "description": "Masa de mantequilla y manzanas con canela.",
+   "steps": [
+    {
+     "text": "Mezcla con los dedos la mantequilla fría, la harina y una pizca de sal. Añade 5 cucharadas de agua helada y une la masa.",
+     "tip": "Trabaja rápido: con la mantequilla fría la masa queda hojaldrada."
+    },
+    {
+     "text": "Divide en dos, envuelve y enfría."
+    },
+    {
+     "text": "Pela y corta las manzanas en láminas y mézclalas con el zumo de limón, el azúcar y la canela."
+    },
+    {
+     "text": "Forra un molde de 24 cm con la mitad de la masa, añade las manzanas, cubre con tiras de masa y pinta con huevo batido."
+    },
+    {
+     "text": "Hornea.",
+     "done": "La masa está dorada y el jugo burbujea."
+    },
+    {
+     "text": "Deja enfriar antes de cortar para que el relleno cuaje."
+    }
+   ]
+  },
+  "tiramisu": {
+   "title": "Tiramisú",
+   "description": "Café, mascarpone y cacao en capas suaves.",
+   "steps": [
+    {
+     "text": "Prepara el café con 300 ml de agua y deja que se enfríe."
+    },
+    {
+     "text": "Bate los huevos y el azúcar en un bol sobre agua hirviendo a fuego lento.",
+     "tip": "Calentar los huevos hace el postre seguro sin quitarle ligereza.",
+     "done": "Espuma espesa y pálida, 72 °C."
+    },
+    {
+     "text": "Retira del fuego, bate hasta que se enfríe e incorpora el mascarpone por partes."
+    },
+    {
+     "text": "Moja rápido los bizcochos en el café y alterna con la crema en una fuente.",
+     "tip": "Basta un segundo por lado o se empaparán."
+    },
+    {
+     "text": "Enfría al menos 4 horas."
+    },
+    {
+     "text": "Espolvorea con cacao justo antes de servir."
+    }
+   ]
+  },
+  "banana_bread": {
+   "title": "Pan de plátano con nueces",
+   "description": "El mejor destino para los plátanos muy maduros.",
+   "steps": [
+    {
+     "text": "Aplasta tres plátanos y mézclalos con la mantequilla derretida, el azúcar y los huevos.",
+     "tip": "Cuanto más oscuros los plátanos, más dulce el pan."
+    },
+    {
+     "text": "Añade la harina, la levadura química, la canela y las nueces picadas y mezcla brevemente."
+    },
+    {
+     "text": "Vierte en un molde alargado forrado, coloca encima el cuarto plátano en rodajas y hornea.",
+     "done": "El palillo sale limpio."
+    },
+    {
+     "text": "Deja enfriar en el molde y corta."
     }
    ]
   }

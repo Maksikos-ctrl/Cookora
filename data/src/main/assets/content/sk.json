@@ -46,7 +46,50 @@
   "oats": "Ovsené vločky",
   "banana": "Banán",
   "yogurt": "Biely jogurt",
-  "tofu": "Tofu"
+  "tofu": "Tofu",
+  "tomatoes": "Paradajky",
+  "canned_tomatoes": "Paradajky v konzerve",
+  "bell_pepper": "Paprika",
+  "zucchini": "Cuketa",
+  "eggplant": "Baklažán",
+  "pumpkin": "Tekvica",
+  "avocado": "Avokádo",
+  "lettuce": "Rímsky šalát",
+  "peas": "Zelený hrášok",
+  "apple": "Jablko",
+  "ginger": "Čerstvý zázvor",
+  "bread": "Krajce chleba",
+  "breadcrumbs": "Strúhanka",
+  "burger_buns": "Burgerové žemle",
+  "tortillas": "Pšeničné tortilly",
+  "lasagna_sheets": "Lasagne pláty",
+  "risotto_rice": "Ryža arborio",
+  "chickpeas": "Cícer v konzerve",
+  "kidney_beans": "Červená fazuľa v konzerve",
+  "curd_cheese": "Tvaroh",
+  "mozzarella": "Mozzarella",
+  "cheddar": "Čedar",
+  "mascarpone": "Mascarpone",
+  "ground_beef": "Mleté hovädzie",
+  "pork_loin": "Bravčové karé",
+  "whole_chicken": "Celé kurča",
+  "anchovies": "Filety ančovičiek",
+  "broth": "Zeleninový vývar",
+  "coconut_milk": "Kokosové mlieko",
+  "curry_powder": "Karí korenie",
+  "paprika": "Sladká mletá paprika",
+  "cumin": "Mletá rasca rímska",
+  "oregano": "Sušené oregano",
+  "cinnamon": "Škorica",
+  "sunflower_oil": "Slnečnicový olej",
+  "tahini": "Tahini",
+  "dark_chocolate": "Horká čokoláda",
+  "cocoa": "Kakao",
+  "baking_powder": "Kypriaci prášok",
+  "yeast": "Sušené droždie",
+  "coffee": "Mletá káva",
+  "ladyfingers": "Cukrárske piškóty",
+  "walnuts": "Vlašské orechy"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -324,6 +367,911 @@
     },
     {
      "text": "Navrch položte fetu vcelku a hneď podávajte."
+    }
+   ]
+  },
+  "shakshuka": {
+   "title": "Shakshuka",
+   "description": "Vajcia v pikantnej paradajkovo-paprikovej omáčke.",
+   "steps": [
+    {
+     "text": "Papriku a cibuľu nakrájajte na kocky, cesnak a petržlenovú vňať nasekajte nadrobno."
+    },
+    {
+     "text": "Rozohrejte olej a cibuľu s paprikou opečte domäkka."
+    },
+    {
+     "text": "Vmiešajte cesnak, rascu rímsku a mletú papriku, pridajte paradajky a varte, kým omáčka nezhustne.",
+     "tip": "Omáčku ochutnajte teraz: štipka cukru zjemní kyslé paradajky."
+    },
+    {
+     "text": "Urobte štyri jamky, rozbite do nich vajcia, prikryte a varte na miernom ohni.",
+     "done": "Bielok je úplne stuhnutý, žĺtok podľa vašej chuti."
+    },
+    {
+     "text": "Posypte petržlenovou vňaťou a podávajte priamo na panvici."
+    }
+   ]
+  },
+  "syrniki": {
+   "title": "Syrniky",
+   "description": "Jemné ukrajinské tvarohové placky s ovocím.",
+   "steps": [
+    {
+     "text": "Tvaroh roztlačte s vajcom, cukrom, štipkou soli a dvoma tretinami múky.",
+     "tip": "Vyberte suchý tvaroh. Vlhký nechajte najprv odkvapkať na sitku."
+    },
+    {
+     "text": "Vytvarujte 8 guľôčok, obaľte ich vo zvyšnej múke a pritlačte na hrubé placky."
+    },
+    {
+     "text": "Rozohrejte olej a opekajte na strednom ohni.",
+     "done": "Spodok je zlatohnedý."
+    },
+    {
+     "text": "Otočte, prikryte a opečte druhú stranu.",
+     "done": "Po stlačení pružia a v strede sú horúce."
+    },
+    {
+     "text": "Podávajte teplé s kyslou smotanou a ovocím."
+    }
+   ]
+  },
+  "overnight_oats": {
+   "title": "Ovsené vločky cez noc s ovocím",
+   "description": "Večer zamiešate, ráno zjete. Bez varenia.",
+   "steps": [
+    {
+     "text": "Zmiešajte vločky, mlieko, jogurt a polovicu medu."
+    },
+    {
+     "text": "Vločky a väčšinu ovocia navrstvite do dvoch pohárov."
+    },
+    {
+     "text": "Zatvorte a dajte na noc do chladničky, aspoň na 6 hodín.",
+     "tip": "V chladničke vydržia až 2 dni."
+    },
+    {
+     "text": "Ozdobte zvyšným ovocím a medom."
+    }
+   ]
+  },
+  "avocado_toast": {
+   "title": "Avokádový toast so strateným vajcom",
+   "description": "Chrumkavý chlieb, krémové avokádo a tekutý žĺtok.",
+   "steps": [
+    {
+     "text": "Chlieb opečte na suchej panvici z oboch strán."
+    },
+    {
+     "text": "Avokádo nakrájajte, pokvapkajte citrónom a osoľte, čili nasekajte nadrobno."
+    },
+    {
+     "text": "Vajcia vložte do sotva vriacej vody a varte.",
+     "tip": "Vajce najprv rozbite do šálky, do vody sa tak zošmykne celé.",
+     "done": "Bielok je pevný. Ak máte radi tuhý žĺtok, varte dlhšie."
+    },
+    {
+     "text": "Na toasty položte avokádo a vajcia, pokvapkajte olejom a posypte čili."
+    }
+   ]
+  },
+  "french_toast": {
+   "title": "Francúzske toasty",
+   "description": "Zvonka zlaté, vnútri jemné, s banánom a ovocím.",
+   "steps": [
+    {
+     "text": "Vyšľahajte vajcia s mliekom, škoricou a štipkou soli."
+    },
+    {
+     "text": "Chlieb namočte a raz otočte.",
+     "tip": "Mierne starší chlieb lepšie nasiakne a nerozpadne sa."
+    },
+    {
+     "text": "Roztopte maslo a prvú stranu opečte na strednom ohni.",
+     "done": "Spodok je sýto zlatý."
+    },
+    {
+     "text": "Otočte a opečte druhú stranu.",
+     "done": "Po stlačení nevyteká tekuté vajce."
+    },
+    {
+     "text": "Navrstvite s banánom a ovocím a polejte medom."
+    }
+   ]
+  },
+  "crepes": {
+   "title": "Tenké francúzske palacinky",
+   "description": "Čipkované palacinky na pomalé ráno.",
+   "steps": [
+    {
+     "text": "Vyšľahajte múku, cukor a vajcia, postupne prilejte mlieko a polovicu roztopeného masla.",
+     "tip": "Mlieko lejte pomaly a nevzniknú hrudky."
+    },
+    {
+     "text": "Cesto nechajte odstáť."
+    },
+    {
+     "text": "Horúcu panvicu potrite maslom, nalejte tenkú vrstvu cesta a rozkrúžte.",
+     "done": "Okraje sú suché a ľahko sa odliepajú."
+    },
+    {
+     "text": "Otočte a krátko dopečte. Opakujte so zvyšným cestom."
+    },
+    {
+     "text": "Poskladajte a podávajte s kyslou smotanou a ovocím."
+    }
+   ]
+  },
+  "apple_porridge": {
+   "title": "Ovsená kaša s jablkom a škoricou",
+   "description": "Teplá miska s chuťou jablkového koláča.",
+   "steps": [
+    {
+     "text": "Jablká ošúpte a nakrájajte na malé kocky."
+    },
+    {
+     "text": "Roztopte maslo a polovicu jabĺk so škoricou duste domäkka."
+    },
+    {
+     "text": "Pridajte vločky a mlieko a za stáleho miešania varte.",
+     "done": "Kaša je hustá a krémová."
+    },
+    {
+     "text": "Pridajte čerstvé jablko a med."
+    }
+   ]
+  },
+  "smoothie_bowl": {
+   "title": "Ovocná smoothie miska",
+   "description": "Hustá, studená a ružová, s chrumkavou posýpkou.",
+   "steps": [
+    {
+     "text": "Vločky s medom opražte na suchej panvici, miešajte a nechajte vychladnúť.",
+     "done": "Vločky sú zlaté a voňajú po orieškoch."
+    },
+    {
+     "text": "Banány nakrájajte a pár koliesok odložte."
+    },
+    {
+     "text": "Väčšinu ovocia rozmixujte s banánom a jogurtom.",
+     "tip": "Použite mrazené ovocie: miska bude taká hustá, že sa dá jesť lyžicou."
+    },
+    {
+     "text": "Nalejte do misiek a navrch dajte vločky, kolieska banána a ovocie."
+    }
+   ]
+  },
+  "chicken_noodle_soup": {
+   "title": "Kuracia polievka s rezancami",
+   "description": "Číry nedeľný vývar ako od babky.",
+   "steps": [
+    {
+     "text": "Kuracie mäso a rozpolenú cibuľu zalejte 1,5 litrom studenej vody, priveďte do varu, zoberte penu a mierne varte.",
+     "tip": "Vývar nechajte len jemne bublať, zostane číry.",
+     "done": "74 °C vnútri mäsa."
+    },
+    {
+     "text": "Mrkvu a cesnak nakrájajte, petržlenovú vňať nasekajte."
+    },
+    {
+     "text": "Vyberte mäso a cibuľu. Vo vývare uvarte mrkvu s cesnakom a osoľte."
+    },
+    {
+     "text": "Rezance uvarte zvlášť v osolenej vode a sceďte."
+    },
+    {
+     "text": "Mäso natrhajte a podávajte vo vývare s rezancami a petržlenovou vňaťou."
+    }
+   ]
+  },
+  "tomato_soup": {
+   "title": "Krémová paradajková polievka",
+   "description": "Zamatová polievka z konzervy, ktorú máte doma.",
+   "steps": [
+    {
+     "text": "Nakrájajte cibuľu a cesnak."
+    },
+    {
+     "text": "Opečte ich domäkka na olivovom oleji."
+    },
+    {
+     "text": "Pridajte paradajky, cukor a vývar a mierne varte."
+    },
+    {
+     "text": "Pridajte smotanu a polovicu bazalky a rozmixujte dohladka.",
+     "tip": "Ak je polievka horúca, z mixéra vypúšťajte paru."
+    },
+    {
+     "text": "Podávajte s opečeným chlebom a zvyšnou bazalkou."
+    }
+   ]
+  },
+  "pumpkin_soup": {
+   "title": "Tekvicová polievka so zázvorom",
+   "description": "Žiarivá jesenná polievka so slanou fetou.",
+   "steps": [
+    {
+     "text": "Tekvicu ošúpte, zbavte semien a nakrájajte na kocky. Nasekajte cibuľu, cesnak a zázvor.",
+     "tip": "Tekvicu hokkaido netreba šúpať."
+    },
+    {
+     "text": "Cibuľu, cesnak a zázvor opečte na oleji domäkka."
+    },
+    {
+     "text": "Pridajte tekvicu a vývar a varte.",
+     "done": "Nôž vojde do tekvice bez odporu."
+    },
+    {
+     "text": "Prilejte smotanu a rozmixujte dohladka."
+    },
+    {
+     "text": "Podávajte s rozdrobenou fetou a čiernym korením."
+    }
+   ]
+  },
+  "mushroom_soup": {
+   "title": "Krémová hubová polievka",
+   "description": "Výrazná hubová chuť a chrumkavé krutóny.",
+   "steps": [
+    {
+     "text": "Huby nakrájajte na plátky, cibuľu, cesnak a petržlenovú vňať nasekajte, chlieb nakrájajte na kocky."
+    },
+    {
+     "text": "Cibuľu, huby a cesnak opečte na väčšine masla.",
+     "done": "Tekutina sa odparila a huby zhnedli."
+    },
+    {
+     "text": "Vmiešajte múku, prilejte vývar a mierne varte."
+    },
+    {
+     "text": "Kocky chleba opečte na zvyšnom masle dochrumkava."
+    },
+    {
+     "text": "Pridajte smotanu, rozmixujte a prehrejte, ale nevarte."
+    },
+    {
+     "text": "Podávajte s krutónmi a petržlenovou vňaťou."
+    }
+   ]
+  },
+  "beef_goulash": {
+   "title": "Hovädzí guláš",
+   "description": "Pomaly dusené hovädzie v hustej paprikovej omáčke.",
+   "steps": [
+    {
+     "text": "Hovädzie nakrájajte na 3 cm kocky, cibuľu, zemiaky a mrkvu na kocky, cesnak pretlačte."
+    },
+    {
+     "text": "Cibuľu pomaly opekajte na oleji dozlatista.",
+     "tip": "S cibuľou sa neponáhľajte, práve ona zahustí omáčku."
+    },
+    {
+     "text": "Zvýšte oheň a hovädzie opečte."
+    },
+    {
+     "text": "Odstavte a vmiešajte mletú papriku, cesnak, rascu rímsku a pretlak. Zalejte vodou a duste pod pokrievkou.",
+     "tip": "Paprika sa spáli za pár sekúnd a zhorkne.",
+     "done": "Mäso je takmer mäkké."
+    },
+    {
+     "text": "Pridajte zemiaky a mrkvu a duste ďalej.",
+     "done": "Mäso sa pod vidličkou rozpadá."
+    },
+    {
+     "text": "Osoľte, nechajte pár minút odstáť a podávajte."
+    }
+   ]
+  },
+  "pork_ramen": {
+   "title": "Ramen s bravčovým",
+   "description": "Sójový vývar, pružné rezance a krémové vajce.",
+   "steps": [
+    {
+     "text": "Uvarte vajcia, schlaďte ich v studenej vode a olúpte."
+    },
+    {
+     "text": "Bravčové opečte vcelku na sezamovom oleji a otáčajte. Nechajte odpočinúť a nakrájajte natenko.",
+     "done": "V strede aspoň 70 °C."
+    },
+    {
+     "text": "Vývar povarte so sójovou omáčkou, plátkami cesnaku a zázvoru.",
+     "tip": "Ak chcete číry vývar, preceďte ho."
+    },
+    {
+     "text": "Uvarte rezance a sceďte."
+    },
+    {
+     "text": "Rezance a špenát dajte do misiek, zalejte horúcim vývarom a navrch položte bravčové, polovice vajec a jarnú cibuľku."
+    }
+   ]
+  },
+  "carbonara": {
+   "title": "Špagety carbonara",
+   "description": "Slanina, vajcia a syr. Žiadna smotana.",
+   "steps": [
+    {
+     "text": "Cestoviny uvarte v mierne osolenej vode a šálku vody si odložte."
+    },
+    {
+     "text": "Slaninu nakrájajte na kocky, opečte dochrumkava a panvicu odstavte."
+    },
+    {
+     "text": "Vajcia vyšľahajte s väčšinou parmezánu a poriadnou dávkou čierneho korenia.",
+     "tip": "Vajcia sa len jemne prehrejú, preto použite veľmi čerstvé alebo pasterizované."
+    },
+    {
+     "text": "Mimo ohňa zmiešajte horúce cestoviny so slaninou, potom s vajcami a trochou vody z cestovín.",
+     "done": "Omáčka je lesklá a krémová, vajcia sa nezrazili."
+    },
+    {
+     "text": "Hneď podávajte so zvyšným parmezánom."
+    }
+   ]
+  },
+  "bolognese": {
+   "title": "Špagety po bolonsky",
+   "description": "Rodinná klasika s pomalou mäsovou omáčkou.",
+   "steps": [
+    {
+     "text": "Cibuľu a mrkvu nakrájajte nadrobno, cesnak nasekajte."
+    },
+    {
+     "text": "Zeleninu opečte domäkka na olivovom oleji."
+    },
+    {
+     "text": "Zvýšte oheň, opečte mleté mäso a potom vmiešajte pretlak.",
+     "done": "Nezostalo žiadne ružové mäso."
+    },
+    {
+     "text": "Pridajte paradajky a trochu vody a varte na miernom ohni.",
+     "tip": "Dlhšie je lepšie: polhodina navyše len prospeje."
+    },
+    {
+     "text": "Cestoviny uvarte v osolenej vode a sceďte."
+    },
+    {
+     "text": "Zmiešajte s omáčkou, posypte parmezánom a bazalkou."
+    }
+   ]
+  },
+  "lasagna": {
+   "title": "Lasagne",
+   "description": "Vrstvy mäsovej omáčky, bešamelu a roztopeného syra.",
+   "steps": [
+    {
+     "text": "Nasekajte cibuľu a cesnak a opečte ich na oleji s mletým mäsom."
+    },
+    {
+     "text": "Pridajte paradajky, dochuťte a varte na hustú omáčku."
+    },
+    {
+     "text": "V druhom hrnci roztopte maslo, vmiešajte múku, prilejte mlieko a povarte.",
+     "tip": "Pri prilievaní mlieka neprestajne šľahajte metličkou.",
+     "done": "Bešamel obaľuje lyžicu."
+    },
+    {
+     "text": "Do formy vrstvite mäsovú omáčku, pláty a bešamel. Navrch dajte bešamel, mozzarellu a parmezán."
+    },
+    {
+     "text": "Pečte.",
+     "done": "Povrch je zlatý a nôž vojde ľahko."
+    },
+    {
+     "text": "Nechajte odstáť, aby kúsky držali tvar."
+    }
+   ]
+  },
+  "pizza_margherita": {
+   "title": "Pizza Margherita",
+   "description": "Paradajky, mozzarella, bazalka a chrumkavý okraj.",
+   "steps": [
+    {
+     "text": "Zmiešajte múku, droždie, lyžičku soli, polovicu oleja a 190 ml teplej vody. Mieste 10 minút.",
+     "done": "Cesto je hladké a pružné."
+    },
+    {
+     "text": "Prikryte a nechajte na teplom mieste.",
+     "done": "Cesto zdvojnásobilo objem."
+    },
+    {
+     "text": "Paradajky roztlačte s oreganom a soľou. Cesto roztiahnite na dva kruhy a potrite omáčkou."
+    },
+    {
+     "text": "Navrch natrhajte mozzarellu a pečte na veľmi horúcom plechu.",
+     "tip": "Rúru rozohrievajte aj s plechom aspoň 20 minút.",
+     "done": "Okraj zhnedol a syr bublá."
+    },
+    {
+     "text": "Pridajte bazalku a zvyšný olej."
+    }
+   ]
+  },
+  "mushroom_risotto": {
+   "title": "Hubové rizoto",
+   "description": "Krémová ryža, ktorá odmení trpezlivých.",
+   "steps": [
+    {
+     "text": "Huby nakrájajte, cibuľu, cesnak a petržlenovú vňať nasekajte nadrobno. Zohrejte vývar."
+    },
+    {
+     "text": "Huby opečte na tretine masla, na konci pridajte cesnak a odložte."
+    },
+    {
+     "text": "Na ďalšej tretine masla opečte cibuľu domäkka, pridajte ryžu a miešajte.",
+     "done": "Okraje zŕn sú priesvitné."
+    },
+    {
+     "text": "Po naberačkách prilievajte horúci vývar, miešajte a čakajte, kým sa vsiakne.",
+     "done": "Ryža je mäkká, no na skus."
+    },
+    {
+     "text": "Mimo ohňa vmiešajte huby, zvyšné maslo a parmezán.",
+     "tip": "Minútu energicky miešajte, práve tak vznikne krémovosť."
+    },
+    {
+     "text": "Hneď podávajte s petržlenovou vňaťou."
+    }
+   ]
+  },
+  "chicken_curry": {
+   "title": "Kuracie karí s kokosom",
+   "description": "Jemné, zlaté a hotové do hodiny.",
+   "steps": [
+    {
+     "text": "Ryžu prepláchnite, zalejte dvojnásobkom vody a varte pod pokrievkou na miernom ohni."
+    },
+    {
+     "text": "Nasekajte cibuľu, cesnak a zázvor. Kuracie mäso nakrájajte na kocky na samostatnej doske.",
+     "tip": "Po surovom kurati umyte ruky, nôž a dosku."
+    },
+    {
+     "text": "Cibuľu, cesnak a zázvor opečte na oleji domäkka, potom minútu opražte karí korenie."
+    },
+    {
+     "text": "Pridajte kuracie mäso a opekajte, kým nezbelie zo všetkých strán."
+    },
+    {
+     "text": "Prilejte kokosové mlieko a paradajky a duste.",
+     "done": "74 °C vnútri mäsa, omáčka je hustá."
+    },
+    {
+     "text": "Osoľte a podávajte s ryžou."
+    }
+   ]
+  },
+  "egg_fried_rice": {
+   "title": "Vyprážaná ryža s vajcom",
+   "description": "Najlepšie využitie včerajšej ryže.",
+   "steps": [
+    {
+     "text": "Ryžu uvarte, sceďte a rozprestrite na plech, aby vychladla.",
+     "tip": "Ideálna je ryža z predošlého dňa. Rýchlo ju schlaďte a uložte do chladničky."
+    },
+    {
+     "text": "Mrkvu nakrájajte na kocky, jarnú cibuľku a cesnak na plátky."
+    },
+    {
+     "text": "Na polovici sezamového oleja pripravte praženicu a odložte."
+    },
+    {
+     "text": "Mrkvu, hrášok a cesnak opečte na zvyšnom oleji na prudkom ohni."
+    },
+    {
+     "text": "Pridajte ryžu, sójovú omáčku a vajcia a za miešania opekajte.",
+     "done": "Ryža je horúca a sypká."
+    },
+    {
+     "text": "Posypte jarnou cibuľkou."
+    }
+   ]
+  },
+  "beef_tacos": {
+   "title": "Hovädzie tacos",
+   "description": "Piatkový večer za 25 minút.",
+   "steps": [
+    {
+     "text": "Nasekajte cibuľu a cesnak, paradajky nakrájajte na kocky a šalát na pásiky."
+    },
+    {
+     "text": "Mleté mäso s cibuľou opečte na oleji na prudkom ohni.",
+     "done": "Mäso zhnedlo a nie je ružové."
+    },
+    {
+     "text": "Pridajte cesnak, rascu rímsku, mletú papriku a trochu vody a poduste."
+    },
+    {
+     "text": "Tortilly zohrejte na suchej panvici.",
+     "tip": "Zabaľte ich do utierky a zostanú mäkké."
+    },
+    {
+     "text": "Naplňte mäsom, zeleninou a strúhaným čedarom a pokvapkajte citrónom."
+    }
+   ]
+  },
+  "cheeseburger": {
+   "title": "Domáci cheeseburger",
+   "description": "Šťavnaté mäso, roztopený čedar a rýchla omáčka.",
+   "steps": [
+    {
+     "text": "Z mletého mäsa vytvarujte 2 placky o niečo širšie než žemle, bez miesenia.",
+     "tip": "Do stredu vtlačte jamku a mäso zostane ploché."
+    },
+    {
+     "text": "Paradajku a cibuľu nakrájajte, šalát umyte, jogurt zmiešajte s pretlakom."
+    },
+    {
+     "text": "Placky osoľte a prvú stranu opečte na prudkom ohni."
+    },
+    {
+     "text": "Otočte, položte čedar a dopečte.",
+     "done": "71 °C v strede."
+    },
+    {
+     "text": "Žemle opečte na rezných plochách."
+    },
+    {
+     "text": "Žemle potrite omáčkou a navrstvite šalát, mäso, paradajku a cibuľu."
+    }
+   ]
+  },
+  "chili_con_carne": {
+   "title": "Chilli con carne",
+   "description": "Jeden hrniec, jemná pálivosť, na druhý deň ešte lepšie.",
+   "steps": [
+    {
+     "text": "Papriky a cibuľu nakrájajte na kocky, cesnak a čili nasekajte.",
+     "tip": "Po čili sa nedotýkajte očí."
+    },
+    {
+     "text": "Mleté mäso opečte na oleji.",
+     "done": "Nezostalo žiadne ružové mäso."
+    },
+    {
+     "text": "Pridajte zeleninu, rascu rímsku a mletú papriku a opekajte."
+    },
+    {
+     "text": "Pridajte paradajky a scedenú fazuľu a duste.",
+     "done": "Omáčka je hustá a lesklá."
+    },
+    {
+     "text": "Osoľte a podávajte horúce."
+    }
+   ]
+  },
+  "roast_chicken": {
+   "title": "Pečené kurča so zemiakmi",
+   "description": "Chrumkavá kožka, citrón a cesnak na jednom plechu.",
+   "steps": [
+    {
+     "text": "Zemiaky nakrájajte na väčšie kusy, citrón prekrojte."
+    },
+    {
+     "text": "Mäkké maslo zmiešajte s mletou paprikou, soľou a dvoma pretlačenými strúčikmi cesnaku. Kurča osušte a potrite.",
+     "tip": "Surové kurča neumývajte: kvapky šíria baktérie."
+    },
+    {
+     "text": "Dovnútra vložte polovicu citróna, okolo rozložte zemiaky, olej a zvyšný cesnak a pečte.",
+     "done": "74 °C v najhrubšej časti stehna, šťava je číra."
+    },
+    {
+     "text": "Kurča vyberte a nechajte odpočinúť.",
+     "tip": "Zemiaky nechajte vo vypnutej rúre."
+    },
+    {
+     "text": "Rozporciujte a podávajte so zemiakmi a zvyšným citrónom."
+    }
+   ]
+  },
+  "schnitzel": {
+   "title": "Vyprážaný bravčový rezeň",
+   "description": "Zlatý nedeľný rezeň s petržlenovými zemiakmi.",
+   "steps": [
+    {
+     "text": "Zemiaky uvarte v osolenej vode.",
+     "done": "Nôž vojde ľahko."
+    },
+    {
+     "text": "Bravčové nakrájajte na 4 plátky, naklepte na 5 mm a osoľte."
+    },
+    {
+     "text": "Obaľte v múke, potom v rozšľahanom vajci a v strúhanke.",
+     "tip": "Strúhanku nepritláčajte a obal bude nadýchaný."
+    },
+    {
+     "text": "Vyprážajte v horúcom oleji asi 3 minúty z každej strany, po častiach.",
+     "done": "Zvonka sýto zlatý, vnútri nie ružový."
+    },
+    {
+     "text": "Zemiaky premiešajte s maslom a petržlenovou vňaťou a podávajte s citrónom."
+    }
+   ]
+  },
+  "chicken_souvlaki": {
+   "title": "Kuracie souvlaki",
+   "description": "Grécke špízy s chladivou jogurtovou omáčkou.",
+   "steps": [
+    {
+     "text": "Papriky a cuketu nakrájajte na kúsky, potom na samostatnej doske kuracie mäso na 3 cm kocky."
+    },
+    {
+     "text": "Zmiešajte olej, šťavu z polovice citróna, oregano a dva pretlačené strúčiky cesnaku. Mäso obaľte a dajte do chladu.",
+     "tip": "Drevené špajdle zatiaľ namočte, aby sa nepripálili."
+    },
+    {
+     "text": "Uhorku nastrúhajte, vyžmýkajte a zmiešajte s jogurtom, zvyšným cesnakom a soľou."
+    },
+    {
+     "text": "Mäso a zeleninu napichnite na špajdle a opekajte na grilovacej panvici, otáčajte.",
+     "done": "74 °C vnútri mäsa."
+    },
+    {
+     "text": "Podávajte s omáčkou a mesiačikmi citróna."
+    }
+   ]
+  },
+  "varenyky": {
+   "title": "Zemiakové varenyky",
+   "description": "Ukrajinské pirohy so zlatou cibuľkou.",
+   "steps": [
+    {
+     "text": "Z múky, vajca, štipky soli a asi 180 ml teplej vody vymieste mäkké cesto. Prikryte ho, kým sa varia zemiaky."
+    },
+    {
+     "text": "Zemiaky ošúpte, uvarte v osolenej vode, sceďte a roztlačte."
+    },
+    {
+     "text": "Nakrájanú cibuľu pomaly opečte na masle.",
+     "done": "Cibuľa je zlatá a sladká."
+    },
+    {
+     "text": "Zemiaky zmiešajte s polovicou cibule. Cesto rozvaľkajte, vykrojte kruhy, naplňte a zlepte.",
+     "tip": "Na okraje sa nesmie dostať múka, inak sa nezlepia."
+    },
+    {
+     "text": "Varte po častiach v osolenej vode.",
+     "done": "Po vyplávaní sa varia ešte 2 až 3 minúty."
+    },
+    {
+     "text": "Podávajte so zvyšnou cibuľou a kyslou smotanou."
+    }
+   ]
+  },
+  "holubtsi": {
+   "title": "Holubky",
+   "description": "Kapustné závitky s hovädzím a ryžou v paradajkovej omáčke.",
+   "steps": [
+    {
+     "text": "Vyrežte hlúb, hlávku uvarte a oddeľte zmäknuté listy.",
+     "tip": "Hrubé žilky zrežte a listy sa budú ľahko zvíjať."
+    },
+    {
+     "text": "Ryžu uvarte do polomäkka a sceďte."
+    },
+    {
+     "text": "Na oleji opečte nakrájanú cibuľu a strúhanú mrkvu."
+    },
+    {
+     "text": "Zmiešajte mleté mäso, ryžu, zeleninu, cesnak a soľ. Porcie plnky zabaľte do listov."
+    },
+    {
+     "text": "Závitky natesno uložte do hrnca, zalejte paradajkami a pohárom vody a duste pod pokrievkou.",
+     "done": "Listy sú mäkké, vnútri 71 °C."
+    },
+    {
+     "text": "Podávajte s kyslou smotanou."
+    }
+   ]
+  },
+  "deruny": {
+   "title": "Deruny",
+   "description": "Chrumkavé ukrajinské zemiakové placky.",
+   "steps": [
+    {
+     "text": "Zemiaky a cibuľu ošúpte, nadrobno nastrúhajte a vyžmýkajte šťavu.",
+     "tip": "Vďaka cibuli zemiaky nezošednú."
+    },
+    {
+     "text": "Zmiešajte s vajcom, múkou a soľou."
+    },
+    {
+     "text": "Rozohrejte olej a lyžicou naberajte cesto.",
+     "done": "Okraje sú hnedé a chrumkavé."
+    },
+    {
+     "text": "Otočte a opečte druhú stranu.",
+     "done": "Stred je mäkký, bez chuti surových zemiakov."
+    },
+    {
+     "text": "Osušte na papierovej utierke a podávajte horúce s kyslou smotanou."
+    }
+   ]
+  },
+  "ratatouille": {
+   "title": "Ratatouille",
+   "description": "Provensálska zelenina zapečená do špirály.",
+   "steps": [
+    {
+     "text": "Baklažán, cukety a paradajky nakrájajte na tenké plátky. Papriku a cibuľu na kocky, cesnak nasekajte."
+    },
+    {
+     "text": "Cibuľu, papriku a cesnak opečte domäkka na polovici oleja."
+    },
+    {
+     "text": "Pridajte paradajky z konzervy a varte na omáčku."
+    },
+    {
+     "text": "Omáčku rozotrite vo forme, plátky poukladajte do špirály, potrite olejom a pečte.",
+     "tip": "Prvú polhodinu prikryte papierom na pečenie, aby zelenina nevyschla.",
+     "done": "Zelenina je mäkká a jemne opečená."
+    },
+    {
+     "text": "Posypte bazalkou a podávajte s chlebom."
+    }
+   ]
+  },
+  "stuffed_peppers": {
+   "title": "Zapekaná plnená paprika",
+   "description": "Sladká pečená paprika s hovädzím, ryžou a syrom.",
+   "steps": [
+    {
+     "text": "Ryžu uvarte takmer domäkka a sceďte."
+    },
+    {
+     "text": "Papriky pozdĺžne rozrežte a zbavte semien. Nasekajte cibuľu a cesnak."
+    },
+    {
+     "text": "Cibuľu, cesnak a mleté mäso opečte na oleji, pridajte paradajky a varte, kým nezhustnú.",
+     "done": "Nezostalo žiadne ružové mäso."
+    },
+    {
+     "text": "Vmiešajte ryžu, naplňte papriky a posypte strúhaným čedarom."
+    },
+    {
+     "text": "Pečte.",
+     "done": "Papriky sú mäkké a syr zlatý."
+    },
+    {
+     "text": "Nechajte 5 minút odstáť a podávajte."
+    }
+   ]
+  },
+  "hummus": {
+   "title": "Hummus s toastmi",
+   "description": "Hodvábna cícerová nátierka za 15 minút.",
+   "steps": [
+    {
+     "text": "Rozmixujte tahini, citrónovú šťavu, cesnak a 3 lyžice ľadovej vody.",
+     "done": "Pasta je svetlá a nadýchaná."
+    },
+    {
+     "text": "Pridajte scedený cícer, rascu rímsku a soľ a mixujte niekoľko minút.",
+     "tip": "Cícer zbavte šupiek a hummus bude ešte jemnejší."
+    },
+    {
+     "text": "Chlieb opečte na suchej panvici."
+    },
+    {
+     "text": "Hummus rozotrite na tanier, polejte olivovým olejom a podávajte s toastmi."
+    }
+   ]
+  },
+  "caesar_salad": {
+   "title": "Caesar šalát s kuracím mäsom",
+   "description": "Chrumkavé listy, teplé kura a ľahký jogurtový dresing.",
+   "steps": [
+    {
+     "text": "Kuracie mäso osoľte a opečte na polovici oleja, raz otočte.",
+     "done": "74 °C v strede."
+    },
+    {
+     "text": "Chlieb nakrájajte na kocky a opečte na zvyšnom oleji dochrumkava."
+    },
+    {
+     "text": "Ančovičky roztlačte s cesnakom a zmiešajte s jogurtom, citrónovou šťavou a polovicou parmezánu.",
+     "tip": "Ak nejete ryby, ančovičky vynechajte a viac osoľte."
+    },
+    {
+     "text": "Šalát natrhajte, paradajky rozpoľte a mäso nakrájajte na plátky."
+    },
+    {
+     "text": "Šalát premiešajte s dresingom a navrch dajte mäso, paradajky, krutóny a parmezán."
+    }
+   ]
+  },
+  "brownies": {
+   "title": "Vláčne brownies",
+   "description": "Popraskaný povrch a vlhký čokoládový stred.",
+   "steps": [
+    {
+     "text": "Čokoládu s maslom roztopte nad hrncom so sotva vriacou vodou."
+    },
+    {
+     "text": "Zašľahajte cukor, potom po jednom vajcia.",
+     "tip": "Šľahajte 2 minúty, vznikne lesklá kôrka."
+    },
+    {
+     "text": "Vmiešajte múku, kakao a štipku soli a vylejte do vystlanej 20 cm formy."
+    },
+    {
+     "text": "Pečte.",
+     "done": "Na špáradle zostanú vlhké omrvinky."
+    },
+    {
+     "text": "Nechajte vo forme úplne vychladnúť a nakrájajte na štvorce."
+    }
+   ]
+  },
+  "apple_pie": {
+   "title": "Mriežkový jablkový koláč",
+   "description": "Maslové cesto a jablká so škoricou.",
+   "steps": [
+    {
+     "text": "Studené maslo rozdrobte s múkou a štipkou soli. Pridajte 5 lyžíc ľadovej vody a spojte cesto.",
+     "tip": "Pracujte rýchlo: so studeným maslom bude cesto krehké."
+    },
+    {
+     "text": "Rozdeľte na polovicu, zabaľte a dajte vychladiť."
+    },
+    {
+     "text": "Jablká ošúpte, nakrájajte na plátky a zmiešajte s citrónovou šťavou, cukrom a škoricou."
+    },
+    {
+     "text": "Polovicou cesta vyložte 24 cm formu, pridajte jablká, prikryte pásikmi cesta a potrite rozšľahaným vajcom."
+    },
+    {
+     "text": "Pečte.",
+     "done": "Kôrka je zlatá a šťava bublá."
+    },
+    {
+     "text": "Pred krájaním nechajte vychladnúť, aby plnka stuhla."
+    }
+   ]
+  },
+  "tiramisu": {
+   "title": "Tiramisu",
+   "description": "Káva, mascarpone a kakao v jemných vrstvách.",
+   "steps": [
+    {
+     "text": "Kávu uvarte s 300 ml vody a nechajte vychladnúť."
+    },
+    {
+     "text": "Vajcia s cukrom šľahajte v miske nad vriacou vodou.",
+     "tip": "Zohriate vajcia sú bezpečné a krém zostane ľahký.",
+     "done": "Hustá svetlá pena, 72 °C."
+    },
+    {
+     "text": "Odstavte, šľahajte do vychladnutia a po častiach vmiešajte mascarpone."
+    },
+    {
+     "text": "Piškóty rýchlo namáčajte v káve a vrstvite s krémom do formy.",
+     "tip": "Stačí sekunda z každej strany, inak sa rozmočia."
+    },
+    {
+     "text": "Dajte do chladničky aspoň na 4 hodiny."
+    },
+    {
+     "text": "Tesne pred podávaním posypte kakaom."
+    }
+   ]
+  },
+  "banana_bread": {
+   "title": "Banánový chlieb s orechmi",
+   "description": "Najlepší osud prezretých banánov.",
+   "steps": [
+    {
+     "text": "Tri banány roztlačte a zmiešajte s roztopeným maslom, cukrom a vajcami.",
+     "tip": "Čím tmavšie banány, tým sladší chlieb."
+    },
+    {
+     "text": "Pridajte múku, kypriaci prášok, škoricu a nasekané orechy a krátko premiešajte."
+    },
+    {
+     "text": "Vylejte do vystlanej chlebovej formy, navrch položte kolieska štvrtého banána a pečte.",
+     "done": "Špáradlo vyjde čisté."
+    },
+    {
+     "text": "Nechajte vo forme vychladnúť a nakrájajte."
     }
    ]
   }

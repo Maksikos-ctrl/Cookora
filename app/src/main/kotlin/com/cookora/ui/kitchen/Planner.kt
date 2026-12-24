@@ -272,7 +272,7 @@ private fun MealRow(recipe: Recipe, onClick: () -> Unit, modifier: Modifier = Mo
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        DishImage(recipe, Modifier.clip(MaterialTheme.shapes.small).background(dishBrush(recipe)).size(58.dp).padding(4.dp))
+        DishImage(recipe, Modifier.clip(MaterialTheme.shapes.small).background(dishBrush(recipe)).size(58.dp), 4.dp)
         Column {
             Text(recipe.title, style = MaterialTheme.typography.titleSmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
             Text(stringResource(R.string.minutes_short, recipe.totalMinutes), style = MaterialTheme.typography.bodySmall)

@@ -73,6 +73,7 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -83,6 +84,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import coil3.compose.AsyncImage
+import coil3.request.ImageRequest
 import com.cookora.R
 import com.cookora.domain.model.Recipe
 import com.cookora.ui.label
@@ -479,14 +482,26 @@ fun dishDrawable(model: String?): Int? = when (model) {
     else -> null
 }
 
-/** Built-in dishes have a render. AI recipes show their main ingredients instead of a picture of something else. */
+/**
+ * Built-in dishes have a photo or a render. AI recipes show their main ingredients instead of a picture of something else.
+ * A photo fills its frame, everything else keeps the [inset].
+ */
 @Composable
-fun DishImage(recipe: Recipe, modifier: Modifier = Modifier) {
+fun DishImage(recipe: Recipe, modifier: Modifier = Modifier, inset: Dp = 0.dp) {
+    val photo = dishPhoto(recipe.id)
     val drawable = dishDrawable(recipe.model)
-    if (drawable != null) {
-        Image(painterResource(drawable), null, modifier, contentScale = ContentScale.Fit)
+    if (photo != null) {
+        // Whatever size is already in memory is shown until the right one is decoded, so the flying dish never blinks.
+        val request = ImageRequest.Builder(LocalContext.current)
+            .data(photo.image)
+            .memoryCacheKey("dish-${recipe.id}")
+            .placeholderMemoryCacheKey("dish-${recipe.id}")
+            .build()
+        AsyncImage(request, null, modifier, contentScale = ContentScale.Crop)
+    } else if (drawable != null) {
+        Image(painterResource(drawable), null, modifier.padding(inset), contentScale = ContentScale.Fit)
     } else {
-        Box(modifier, contentAlignment = Alignment.Center) {
+        Box(modifier.padding(inset), contentAlignment = Alignment.Center) {
             Row(
                 Modifier.clip(CircleShape).background(MaterialTheme.colorScheme.primaryContainer).padding(18.dp),
                 horizontalArrangement = Arrangement.spacedBy(4.dp),
@@ -527,7 +542,7 @@ fun RecipeCard(
             .clickable(source, null, role = Role.Button, onClick = onClick),
     ) {
         Box(Modifier.fillMaxWidth().aspectRatio(1.15f).background(dishBrush(recipe))) {
-            DishImage(recipe, Modifier.fillMaxSize().padding(8.dp).sharedDish(recipe.id))
+            DishImage(recipe, Modifier.fillMaxSize().sharedDish(recipe.id), 8.dp)
             FavoriteButton(favorite, onFavorite, Modifier.align(Alignment.TopEnd).padding(6.dp))
         }
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {

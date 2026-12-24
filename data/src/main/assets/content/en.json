@@ -46,7 +46,50 @@
   "oats": "Rolled oats",
   "banana": "Banana",
   "yogurt": "Plain yogurt",
-  "tofu": "Tofu"
+  "tofu": "Tofu",
+  "tomatoes": "Tomatoes",
+  "canned_tomatoes": "Canned tomatoes",
+  "bell_pepper": "Bell pepper",
+  "zucchini": "Courgette",
+  "eggplant": "Aubergine",
+  "pumpkin": "Pumpkin",
+  "avocado": "Avocado",
+  "lettuce": "Romaine lettuce",
+  "peas": "Green peas",
+  "apple": "Apple",
+  "ginger": "Fresh ginger",
+  "bread": "Bread slices",
+  "breadcrumbs": "Breadcrumbs",
+  "burger_buns": "Burger buns",
+  "tortillas": "Wheat tortillas",
+  "lasagna_sheets": "Lasagne sheets",
+  "risotto_rice": "Risotto rice",
+  "chickpeas": "Canned chickpeas",
+  "kidney_beans": "Canned kidney beans",
+  "curd_cheese": "Curd cheese",
+  "mozzarella": "Mozzarella",
+  "cheddar": "Cheddar",
+  "mascarpone": "Mascarpone",
+  "ground_beef": "Minced beef",
+  "pork_loin": "Pork loin",
+  "whole_chicken": "Whole chicken",
+  "anchovies": "Anchovy fillets",
+  "broth": "Vegetable broth",
+  "coconut_milk": "Coconut milk",
+  "curry_powder": "Curry powder",
+  "paprika": "Sweet paprika",
+  "cumin": "Ground cumin",
+  "oregano": "Dried oregano",
+  "cinnamon": "Cinnamon",
+  "sunflower_oil": "Sunflower oil",
+  "tahini": "Tahini",
+  "dark_chocolate": "Dark chocolate",
+  "cocoa": "Cocoa powder",
+  "baking_powder": "Baking powder",
+  "yeast": "Dry yeast",
+  "coffee": "Ground coffee",
+  "ladyfingers": "Ladyfingers",
+  "walnuts": "Walnuts"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -324,6 +367,911 @@
     },
     {
      "text": "Lay the feta on top in one slab and serve at once."
+    }
+   ]
+  },
+  "shakshuka": {
+   "title": "Shakshuka",
+   "description": "Eggs poached in a spicy tomato and pepper sauce.",
+   "steps": [
+    {
+     "text": "Dice the pepper and onion, finely chop the garlic and parsley."
+    },
+    {
+     "text": "Heat the oil and soften the onion and pepper."
+    },
+    {
+     "text": "Stir in the garlic, cumin and paprika, add the tomatoes and simmer until thick.",
+     "tip": "Taste the sauce now: a pinch of sugar tames sour tomatoes."
+    },
+    {
+     "text": "Make four wells, crack in the eggs, cover and cook gently.",
+     "done": "Whites are fully set, yolks as firm as you like."
+    },
+    {
+     "text": "Scatter with parsley and bring to the table in the pan."
+    }
+   ]
+  },
+  "syrniki": {
+   "title": "Syrniki",
+   "description": "Tender Ukrainian curd cheese pancakes with berries.",
+   "steps": [
+    {
+     "text": "Mash the curd cheese with the egg, sugar, a pinch of salt and two thirds of the flour.",
+     "tip": "Choose dry curd cheese. Drain a wet one in a sieve first."
+    },
+    {
+     "text": "Shape 8 balls, roll them in the remaining flour and flatten into thick rounds."
+    },
+    {
+     "text": "Heat the oil and fry on medium heat.",
+     "done": "The underside is golden brown."
+    },
+    {
+     "text": "Flip, cover and cook the other side.",
+     "done": "They spring back when pressed and are hot in the centre."
+    },
+    {
+     "text": "Serve warm with sour cream and berries."
+    }
+   ]
+  },
+  "overnight_oats": {
+   "title": "Overnight Oats with Berries",
+   "description": "Stir tonight, eat tomorrow. No cooking at all.",
+   "steps": [
+    {
+     "text": "Stir the oats, milk, yogurt and half of the honey."
+    },
+    {
+     "text": "Layer the oats and most of the berries in two jars."
+    },
+    {
+     "text": "Close and chill overnight, for at least 6 hours.",
+     "tip": "The jars keep for up to 2 days in the fridge."
+    },
+    {
+     "text": "Top with the remaining berries and honey."
+    }
+   ]
+  },
+  "avocado_toast": {
+   "title": "Avocado Toast with Poached Egg",
+   "description": "Crisp bread, creamy avocado and a runny yolk.",
+   "steps": [
+    {
+     "text": "Toast the bread in a dry pan on both sides."
+    },
+    {
+     "text": "Slice the avocado, sprinkle with lemon juice and salt, and finely chop the chilli."
+    },
+    {
+     "text": "Slide the eggs into barely simmering water and poach.",
+     "tip": "Crack each egg into a cup first: it slips in without breaking.",
+     "done": "The white is firm. Cook longer if you prefer a set yolk."
+    },
+    {
+     "text": "Lay the avocado and eggs on the toast, drizzle with oil and sprinkle with chilli."
+    }
+   ]
+  },
+  "french_toast": {
+   "title": "French Toast",
+   "description": "Golden outside, custardy inside, with banana and berries.",
+   "steps": [
+    {
+     "text": "Whisk the eggs, milk, cinnamon and a pinch of salt."
+    },
+    {
+     "text": "Soak the bread, turning it once.",
+     "tip": "Slightly stale bread soaks better and does not fall apart."
+    },
+    {
+     "text": "Melt the butter and fry the first side on medium heat.",
+     "done": "The bottom is deep golden."
+    },
+    {
+     "text": "Flip and fry the other side.",
+     "done": "No liquid egg comes out when pressed."
+    },
+    {
+     "text": "Pile up with banana and berries and drizzle with honey."
+    }
+   ]
+  },
+  "crepes": {
+   "title": "Thin French Crêpes",
+   "description": "Lacy crêpes for a slow morning.",
+   "steps": [
+    {
+     "text": "Whisk the flour, sugar and eggs, then add the milk little by little and half the melted butter.",
+     "tip": "Add the milk gradually and there will be no lumps."
+    },
+    {
+     "text": "Let the batter rest."
+    },
+    {
+     "text": "Butter a hot pan, pour in a thin layer of batter and swirl.",
+     "done": "The edges are dry and lift easily."
+    },
+    {
+     "text": "Flip and cook briefly. Repeat with the rest of the batter."
+    },
+    {
+     "text": "Fold and serve with sour cream and berries."
+    }
+   ]
+  },
+  "apple_porridge": {
+   "title": "Apple Cinnamon Porridge",
+   "description": "A warm bowl that tastes like apple pie.",
+   "steps": [
+    {
+     "text": "Peel the apples and cut them into small cubes."
+    },
+    {
+     "text": "Melt the butter and soften half the apples with the cinnamon."
+    },
+    {
+     "text": "Add the oats and milk and simmer, stirring.",
+     "done": "The porridge is thick and creamy."
+    },
+    {
+     "text": "Top with the fresh apple and honey."
+    }
+   ]
+  },
+  "smoothie_bowl": {
+   "title": "Berry Smoothie Bowl",
+   "description": "Thick, cold and pink, with a crunchy topping.",
+   "steps": [
+    {
+     "text": "Toast the oats with the honey in a dry pan, stirring, then let them cool.",
+     "done": "The oats are golden and smell nutty."
+    },
+    {
+     "text": "Slice the bananas and set a few slices aside."
+    },
+    {
+     "text": "Blend most of the berries with the banana and yogurt.",
+     "tip": "Use frozen berries: the bowl will be thick enough for a spoon."
+    },
+    {
+     "text": "Pour into bowls and top with the oats, banana slices and berries."
+    }
+   ]
+  },
+  "chicken_noodle_soup": {
+   "title": "Chicken Noodle Soup",
+   "description": "A clear Sunday broth like at grandma's.",
+   "steps": [
+    {
+     "text": "Cover the chicken and the halved onion with 1.5 litres of cold water, bring to the boil, skim and simmer.",
+     "tip": "Keep it barely bubbling and the broth stays clear.",
+     "done": "74 °C inside the chicken."
+    },
+    {
+     "text": "Slice the carrots and garlic, chop the parsley."
+    },
+    {
+     "text": "Take out the chicken and onion. Simmer the carrots and garlic in the broth and season with salt."
+    },
+    {
+     "text": "Boil the noodles separately in salted water and drain."
+    },
+    {
+     "text": "Shred the chicken and serve in the broth with noodles and parsley."
+    }
+   ]
+  },
+  "tomato_soup": {
+   "title": "Creamy Tomato Soup",
+   "description": "Velvety soup from tins you already have.",
+   "steps": [
+    {
+     "text": "Chop the onion and garlic."
+    },
+    {
+     "text": "Soften them in the olive oil."
+    },
+    {
+     "text": "Add the tomatoes, sugar and broth and simmer."
+    },
+    {
+     "text": "Add the cream and half the basil and blend until smooth.",
+     "tip": "Let the steam out of the blender when the soup is hot."
+    },
+    {
+     "text": "Serve with toasted bread and the remaining basil."
+    }
+   ]
+  },
+  "pumpkin_soup": {
+   "title": "Pumpkin Soup with Ginger",
+   "description": "Bright autumn soup with salty feta.",
+   "steps": [
+    {
+     "text": "Peel and seed the pumpkin and cut it into cubes. Chop the onion, garlic and ginger.",
+     "tip": "Hokkaido pumpkin does not need peeling."
+    },
+    {
+     "text": "Soften the onion, garlic and ginger in the oil."
+    },
+    {
+     "text": "Add the pumpkin and broth and simmer.",
+     "done": "A knife slides into the pumpkin with no effort."
+    },
+    {
+     "text": "Pour in the cream and blend until silky."
+    },
+    {
+     "text": "Serve with crumbled feta and black pepper."
+    }
+   ]
+  },
+  "mushroom_soup": {
+   "title": "Cream of Mushroom Soup",
+   "description": "Deep mushroom flavour with crunchy croutons.",
+   "steps": [
+    {
+     "text": "Slice the mushrooms, chop the onion, garlic and parsley, cube the bread."
+    },
+    {
+     "text": "Fry the onion, mushrooms and garlic in most of the butter.",
+     "done": "The liquid has gone and the mushrooms are browned."
+    },
+    {
+     "text": "Stir in the flour, pour in the broth and simmer."
+    },
+    {
+     "text": "Fry the bread cubes in the remaining butter until crisp."
+    },
+    {
+     "text": "Add the cream, blend and warm through without boiling."
+    },
+    {
+     "text": "Serve with the croutons and parsley."
+    }
+   ]
+  },
+  "beef_goulash": {
+   "title": "Beef Goulash",
+   "description": "Slow-cooked beef in a rich paprika sauce.",
+   "steps": [
+    {
+     "text": "Cut the beef into 3 cm cubes, dice the onions, potatoes and carrots, crush the garlic."
+    },
+    {
+     "text": "Slowly fry the onions in the oil until golden.",
+     "tip": "Do not rush the onions: they thicken the sauce."
+    },
+    {
+     "text": "Turn up the heat and brown the beef."
+    },
+    {
+     "text": "Off the heat stir in the paprika, garlic, cumin and tomato paste. Cover with water and simmer under a lid.",
+     "tip": "Paprika burns in seconds and turns bitter.",
+     "done": "The beef is almost tender."
+    },
+    {
+     "text": "Add the potatoes and carrots and simmer.",
+     "done": "The meat falls apart under a fork."
+    },
+    {
+     "text": "Season with salt, rest for a few minutes and serve."
+    }
+   ]
+  },
+  "pork_ramen": {
+   "title": "Pork Ramen",
+   "description": "Soy broth, springy noodles and a soft egg.",
+   "steps": [
+    {
+     "text": "Boil the eggs, cool them in cold water and peel."
+    },
+    {
+     "text": "Fry the pork in one piece in the sesame oil, turning it. Rest it, then slice thinly.",
+     "done": "At least 70 °C in the centre."
+    },
+    {
+     "text": "Simmer the broth with the soy sauce, sliced garlic and ginger.",
+     "tip": "Strain the broth if you like it clear."
+    },
+    {
+     "text": "Cook the noodles and drain."
+    },
+    {
+     "text": "Put the noodles and spinach into bowls, pour over the hot broth and top with pork, halved eggs and spring onion."
+    }
+   ]
+  },
+  "carbonara": {
+   "title": "Spaghetti Carbonara",
+   "description": "Bacon, eggs and cheese. No cream.",
+   "steps": [
+    {
+     "text": "Cook the pasta in lightly salted water and keep a cup of the water."
+    },
+    {
+     "text": "Cube the bacon and fry until crisp, then take the pan off the heat."
+    },
+    {
+     "text": "Whisk the eggs with most of the parmesan and plenty of black pepper.",
+     "tip": "The eggs are cooked only gently, so use very fresh or pasteurised ones."
+    },
+    {
+     "text": "Toss the hot pasta with the bacon, then with the eggs and a splash of pasta water, off the heat.",
+     "done": "The sauce is glossy and creamy, not scrambled."
+    },
+    {
+     "text": "Serve at once with the remaining parmesan."
+    }
+   ]
+  },
+  "bolognese": {
+   "title": "Spaghetti Bolognese",
+   "description": "The family classic with a slow meat sauce.",
+   "steps": [
+    {
+     "text": "Finely dice the onion and carrot, chop the garlic."
+    },
+    {
+     "text": "Soften the vegetables in the olive oil."
+    },
+    {
+     "text": "Turn up the heat, add the mince and brown it, then stir in the tomato paste.",
+     "done": "No pink meat is left."
+    },
+    {
+     "text": "Add the tomatoes and a splash of water and simmer on low heat.",
+     "tip": "Longer is better: an extra half hour only improves it."
+    },
+    {
+     "text": "Cook the pasta in salted water and drain."
+    },
+    {
+     "text": "Toss with the sauce and top with parmesan and basil."
+    }
+   ]
+  },
+  "lasagna": {
+   "title": "Lasagne",
+   "description": "Layers of meat sauce, béchamel and melted cheese.",
+   "steps": [
+    {
+     "text": "Chop the onion and garlic, fry them in the oil and brown the mince."
+    },
+    {
+     "text": "Add the tomatoes, season and simmer into a thick sauce."
+    },
+    {
+     "text": "In another pot melt the butter, stir in the flour, then whisk in the milk and simmer.",
+     "tip": "Whisk without stopping while adding the milk.",
+     "done": "The béchamel coats a spoon."
+    },
+    {
+     "text": "Layer the meat sauce, pasta sheets and béchamel in a dish. Finish with béchamel, mozzarella and parmesan."
+    },
+    {
+     "text": "Bake.",
+     "done": "The top is golden and a knife goes through easily."
+    },
+    {
+     "text": "Let it rest so the slices hold their shape."
+    }
+   ]
+  },
+  "pizza_margherita": {
+   "title": "Pizza Margherita",
+   "description": "Tomato, mozzarella, basil and a blistered crust.",
+   "steps": [
+    {
+     "text": "Mix the flour, yeast, a teaspoon of salt, half the oil and 190 ml of warm water. Knead for 10 minutes.",
+     "done": "The dough is smooth and elastic."
+    },
+    {
+     "text": "Cover and leave in a warm place.",
+     "done": "The dough has doubled."
+    },
+    {
+     "text": "Crush the tomatoes with the oregano and salt. Stretch the dough into two rounds and spread with the sauce."
+    },
+    {
+     "text": "Tear the mozzarella over the top and bake on a very hot tray.",
+     "tip": "Heat the oven with the tray inside for at least 20 minutes.",
+     "done": "The crust is browned and the cheese bubbles."
+    },
+    {
+     "text": "Top with basil and the remaining oil."
+    }
+   ]
+  },
+  "mushroom_risotto": {
+   "title": "Mushroom Risotto",
+   "description": "Creamy rice that rewards patience.",
+   "steps": [
+    {
+     "text": "Slice the mushrooms, finely chop the onion, garlic and parsley. Heat the broth."
+    },
+    {
+     "text": "Brown the mushrooms in a third of the butter, add the garlic at the end and set aside."
+    },
+    {
+     "text": "Soften the onion in another third of the butter, add the rice and stir.",
+     "done": "The edges of the grains are translucent."
+    },
+    {
+     "text": "Add the hot broth ladle by ladle, stirring, and wait until each one is absorbed.",
+     "done": "The rice is tender with a slight bite."
+    },
+    {
+     "text": "Off the heat stir in the mushrooms, remaining butter and parmesan.",
+     "tip": "Beat hard for a minute: this is what makes it creamy."
+    },
+    {
+     "text": "Serve at once with parsley."
+    }
+   ]
+  },
+  "chicken_curry": {
+   "title": "Coconut Chicken Curry",
+   "description": "Mild, golden and ready in under an hour.",
+   "steps": [
+    {
+     "text": "Rinse the rice, cover with double the water and cook under a lid on low heat."
+    },
+    {
+     "text": "Chop the onion, garlic and ginger. Cut the chicken into cubes on a separate board.",
+     "tip": "Wash hands, knife and board after raw chicken."
+    },
+    {
+     "text": "Soften the onion, garlic and ginger in the oil, then toast the curry powder for a minute."
+    },
+    {
+     "text": "Add the chicken and fry until it turns white on all sides."
+    },
+    {
+     "text": "Pour in the coconut milk and tomatoes and simmer.",
+     "done": "74 °C inside the chicken, the sauce is thick."
+    },
+    {
+     "text": "Season with salt and serve with the rice."
+    }
+   ]
+  },
+  "egg_fried_rice": {
+   "title": "Egg Fried Rice",
+   "description": "The best use for yesterday's rice.",
+   "steps": [
+    {
+     "text": "Boil the rice, drain and spread it on a tray to cool.",
+     "tip": "Rice from the day before is ideal. Cool it quickly and keep it in the fridge."
+    },
+    {
+     "text": "Dice the carrot, slice the spring onion and garlic."
+    },
+    {
+     "text": "Scramble the eggs in half the sesame oil and set aside."
+    },
+    {
+     "text": "Stir-fry the carrot, peas and garlic in the remaining oil over high heat."
+    },
+    {
+     "text": "Add the rice, soy sauce and eggs and stir-fry.",
+     "done": "The rice is steaming hot and the grains are separate."
+    },
+    {
+     "text": "Sprinkle with the spring onion."
+    }
+   ]
+  },
+  "beef_tacos": {
+   "title": "Beef Tacos",
+   "description": "Friday night in 25 minutes.",
+   "steps": [
+    {
+     "text": "Chop the onion and garlic, dice the tomatoes and shred the lettuce."
+    },
+    {
+     "text": "Fry the mince and onion in the oil over high heat.",
+     "done": "The meat is browned with no pink left."
+    },
+    {
+     "text": "Add the garlic, cumin, paprika and a splash of water and simmer."
+    },
+    {
+     "text": "Warm the tortillas in a dry pan.",
+     "tip": "Wrap them in a towel and they stay soft."
+    },
+    {
+     "text": "Fill with the meat, vegetables and grated cheddar and squeeze over the lemon."
+    }
+   ]
+  },
+  "cheeseburger": {
+   "title": "Homemade Cheeseburger",
+   "description": "A juicy patty, melted cheddar and a quick sauce.",
+   "steps": [
+    {
+     "text": "Shape the mince into 2 patties slightly wider than the buns, without kneading.",
+     "tip": "Press a dent into the middle and the patty stays flat."
+    },
+    {
+     "text": "Slice the tomato and onion, wash the lettuce, stir the yogurt with the tomato paste."
+    },
+    {
+     "text": "Salt the patties and fry the first side on high heat."
+    },
+    {
+     "text": "Flip, lay the cheddar on top and finish cooking.",
+     "done": "71 °C in the centre."
+    },
+    {
+     "text": "Toast the cut sides of the buns."
+    },
+    {
+     "text": "Spread the buns with sauce and stack with lettuce, patty, tomato and onion."
+    }
+   ]
+  },
+  "chili_con_carne": {
+   "title": "Chili con Carne",
+   "description": "One pot, a gentle burn, better the next day.",
+   "steps": [
+    {
+     "text": "Dice the peppers and onion, chop the garlic and chilli.",
+     "tip": "Do not touch your eyes after the chilli."
+    },
+    {
+     "text": "Brown the mince in the oil.",
+     "done": "No pink meat is left."
+    },
+    {
+     "text": "Add the vegetables, cumin and paprika and fry."
+    },
+    {
+     "text": "Add the tomatoes and drained beans and simmer.",
+     "done": "The sauce is thick and glossy."
+    },
+    {
+     "text": "Season with salt and serve hot."
+    }
+   ]
+  },
+  "roast_chicken": {
+   "title": "Roast Chicken with Potatoes",
+   "description": "Crisp skin, lemon and garlic, one tray.",
+   "steps": [
+    {
+     "text": "Cut the potatoes into chunks and the lemon in half."
+    },
+    {
+     "text": "Mix the soft butter with the paprika, salt and two crushed garlic cloves. Pat the chicken dry and rub it all over.",
+     "tip": "Do not rinse raw chicken: splashes spread bacteria."
+    },
+    {
+     "text": "Put half the lemon inside, spread the potatoes, oil and remaining garlic around and roast.",
+     "done": "74 °C in the thickest part of the thigh, clear juices."
+    },
+    {
+     "text": "Take out the chicken and let it rest.",
+     "tip": "Leave the potatoes in the switched-off oven."
+    },
+    {
+     "text": "Carve and serve with the potatoes and the remaining lemon."
+    }
+   ]
+  },
+  "schnitzel": {
+   "title": "Pork Schnitzel",
+   "description": "Golden Sunday schnitzel with parsley potatoes.",
+   "steps": [
+    {
+     "text": "Boil the potatoes in salted water.",
+     "done": "A knife goes in easily."
+    },
+    {
+     "text": "Cut the pork into 4 slices, pound them to 5 mm and season with salt."
+    },
+    {
+     "text": "Coat in flour, then beaten egg, then breadcrumbs.",
+     "tip": "Do not press the crumbs and the coating will puff up."
+    },
+    {
+     "text": "Fry in hot oil for about 3 minutes per side, in batches.",
+     "done": "Deep golden outside, no pink inside."
+    },
+    {
+     "text": "Toss the potatoes with butter and parsley and serve with lemon."
+    }
+   ]
+  },
+  "chicken_souvlaki": {
+   "title": "Chicken Souvlaki",
+   "description": "Greek skewers with a cool yogurt sauce.",
+   "steps": [
+    {
+     "text": "Cut the peppers and courgette into pieces, then the chicken into 3 cm cubes on a separate board."
+    },
+    {
+     "text": "Mix the oil, juice of half the lemon, oregano and two crushed garlic cloves. Coat the chicken and chill.",
+     "tip": "Soak wooden skewers in water meanwhile so they do not burn."
+    },
+    {
+     "text": "Grate the cucumber, squeeze it out and mix with the yogurt, remaining garlic and salt."
+    },
+    {
+     "text": "Thread the chicken and vegetables onto skewers and fry in a grill pan, turning.",
+     "done": "74 °C inside the chicken."
+    },
+    {
+     "text": "Serve with the sauce and lemon wedges."
+    }
+   ]
+  },
+  "varenyky": {
+   "title": "Potato Varenyky",
+   "description": "Ukrainian dumplings with golden onions.",
+   "steps": [
+    {
+     "text": "Knead the flour, egg, a pinch of salt and about 180 ml of warm water into a soft dough. Cover it while the potatoes cook."
+    },
+    {
+     "text": "Peel the potatoes, boil them in salted water, drain and mash."
+    },
+    {
+     "text": "Slowly fry the diced onions in the butter.",
+     "done": "The onions are golden and sweet."
+    },
+    {
+     "text": "Mix the potatoes with half the onions. Roll out the dough, cut circles, fill and pinch shut.",
+     "tip": "Keep flour off the edges or they will not seal."
+    },
+    {
+     "text": "Boil in batches in salted water.",
+     "done": "They float for 2 to 3 minutes."
+    },
+    {
+     "text": "Serve with the remaining onions and sour cream."
+    }
+   ]
+  },
+  "holubtsi": {
+   "title": "Holubtsi",
+   "description": "Cabbage rolls with beef and rice in tomato sauce.",
+   "steps": [
+    {
+     "text": "Cut out the cabbage core, boil the head and peel off the softened leaves.",
+     "tip": "Shave down the thick veins and the leaves will roll easily."
+    },
+    {
+     "text": "Boil the rice until half done and drain."
+    },
+    {
+     "text": "Fry the diced onion and grated carrot in the oil."
+    },
+    {
+     "text": "Mix the mince, rice, vegetables, garlic and salt. Wrap portions of the filling in the leaves."
+    },
+    {
+     "text": "Pack the rolls into a pot, pour over the tomatoes and a glass of water and simmer under a lid.",
+     "done": "The leaves are tender, 71 °C inside."
+    },
+    {
+     "text": "Serve with sour cream."
+    }
+   ]
+  },
+  "deruny": {
+   "title": "Deruny",
+   "description": "Crisp Ukrainian potato pancakes.",
+   "steps": [
+    {
+     "text": "Peel and finely grate the potatoes and onion, then squeeze out the juice.",
+     "tip": "Onion keeps the potatoes from turning grey."
+    },
+    {
+     "text": "Mix with the egg, flour and salt."
+    },
+    {
+     "text": "Heat the oil and fry spoonfuls of the batter.",
+     "done": "The edges are brown and crisp."
+    },
+    {
+     "text": "Flip and fry the other side.",
+     "done": "The centre is soft with no raw potato taste."
+    },
+    {
+     "text": "Drain on a paper towel and serve hot with sour cream."
+    }
+   ]
+  },
+  "ratatouille": {
+   "title": "Ratatouille",
+   "description": "Provençal vegetables baked in a spiral.",
+   "steps": [
+    {
+     "text": "Slice the aubergine, courgettes and tomatoes thinly. Dice the pepper and onion, chop the garlic."
+    },
+    {
+     "text": "Soften the onion, pepper and garlic in half the oil."
+    },
+    {
+     "text": "Add the canned tomatoes and simmer into a sauce."
+    },
+    {
+     "text": "Spread the sauce in a dish, arrange the slices upright in a spiral, brush with oil and bake.",
+     "tip": "Cover with baking paper for the first half hour so nothing dries out.",
+     "done": "The vegetables are soft and lightly browned."
+    },
+    {
+     "text": "Scatter with basil and serve with bread."
+    }
+   ]
+  },
+  "stuffed_peppers": {
+   "title": "Stuffed Peppers",
+   "description": "Sweet baked peppers with beef, rice and cheese.",
+   "steps": [
+    {
+     "text": "Boil the rice until almost done and drain."
+    },
+    {
+     "text": "Halve the peppers lengthways and remove the seeds. Chop the onion and garlic."
+    },
+    {
+     "text": "Fry the onion, garlic and mince in the oil, add the tomatoes and cook until thick.",
+     "done": "No pink meat is left."
+    },
+    {
+     "text": "Mix in the rice, fill the peppers and cover with grated cheddar."
+    },
+    {
+     "text": "Bake.",
+     "done": "The peppers are tender and the cheese is golden."
+    },
+    {
+     "text": "Let them stand for 5 minutes and serve."
+    }
+   ]
+  },
+  "hummus": {
+   "title": "Hummus with Toast",
+   "description": "Silky chickpea dip in 15 minutes.",
+   "steps": [
+    {
+     "text": "Blend the tahini, lemon juice, garlic and 3 tablespoons of ice water.",
+     "done": "The paste is pale and fluffy."
+    },
+    {
+     "text": "Add the drained chickpeas, cumin and salt and blend for several minutes.",
+     "tip": "Rub the skins off the chickpeas for an extra smooth hummus."
+    },
+    {
+     "text": "Toast the bread in a dry pan."
+    },
+    {
+     "text": "Spread the hummus on a plate, pour over the olive oil and serve with the toast."
+    }
+   ]
+  },
+  "caesar_salad": {
+   "title": "Chicken Caesar Salad",
+   "description": "Crunchy leaves, warm chicken and a light yogurt dressing.",
+   "steps": [
+    {
+     "text": "Salt the chicken and fry in half the oil, turning once.",
+     "done": "74 °C in the centre."
+    },
+    {
+     "text": "Cube the bread and fry in the remaining oil until crisp."
+    },
+    {
+     "text": "Mash the anchovies with the garlic and stir with the yogurt, lemon juice and half the parmesan.",
+     "tip": "Leave out the anchovies if you do not eat fish and add more salt."
+    },
+    {
+     "text": "Tear the lettuce, halve the tomatoes and slice the chicken."
+    },
+    {
+     "text": "Toss the lettuce with the dressing and top with chicken, tomatoes, croutons and parmesan."
+    }
+   ]
+  },
+  "brownies": {
+   "title": "Fudgy Brownies",
+   "description": "Crackly top and a moist chocolate centre.",
+   "steps": [
+    {
+     "text": "Melt the chocolate and butter over a pot of barely simmering water."
+    },
+    {
+     "text": "Beat in the sugar, then the eggs one by one.",
+     "tip": "Beat for 2 minutes: this gives the shiny crust."
+    },
+    {
+     "text": "Fold in the flour, cocoa and a pinch of salt and pour into a lined 20 cm tin."
+    },
+    {
+     "text": "Bake.",
+     "done": "A toothpick comes out with moist crumbs."
+    },
+    {
+     "text": "Cool completely in the tin, then cut into squares."
+    }
+   ]
+  },
+  "apple_pie": {
+   "title": "Lattice Apple Pie",
+   "description": "Buttery crust and cinnamon apples.",
+   "steps": [
+    {
+     "text": "Rub the cold butter into the flour with a pinch of salt. Add 5 tablespoons of ice water and gather into a dough.",
+     "tip": "Work fast: cold butter makes the crust flaky."
+    },
+    {
+     "text": "Divide in two, wrap and chill."
+    },
+    {
+     "text": "Peel and slice the apples and toss them with the lemon juice, sugar and cinnamon."
+    },
+    {
+     "text": "Line a 24 cm tin with half the dough, add the apples, cover with strips of dough and brush with beaten egg."
+    },
+    {
+     "text": "Bake.",
+     "done": "The crust is golden and the juices bubble."
+    },
+    {
+     "text": "Cool before slicing so the filling sets."
+    }
+   ]
+  },
+  "tiramisu": {
+   "title": "Tiramisu",
+   "description": "Coffee, mascarpone and cocoa in soft layers.",
+   "steps": [
+    {
+     "text": "Brew the coffee with 300 ml of water and let it cool."
+    },
+    {
+     "text": "Whisk the eggs and sugar in a bowl over simmering water.",
+     "tip": "Heating the eggs makes the dessert safe without losing its lightness.",
+     "done": "Thick, pale foam at 72 °C."
+    },
+    {
+     "text": "Take off the heat, whisk until cool and fold in the mascarpone in parts."
+    },
+    {
+     "text": "Quickly dip the ladyfingers in the coffee and layer them with the cream in a dish.",
+     "tip": "One second per side is enough, or they turn soggy."
+    },
+    {
+     "text": "Chill for at least 4 hours."
+    },
+    {
+     "text": "Dust with cocoa just before serving."
+    }
+   ]
+  },
+  "banana_bread": {
+   "title": "Banana Bread with Walnuts",
+   "description": "The best fate for overripe bananas.",
+   "steps": [
+    {
+     "text": "Mash three bananas and mix with the melted butter, sugar and eggs.",
+     "tip": "The darker the bananas, the sweeter the bread."
+    },
+    {
+     "text": "Add the flour, baking powder, cinnamon and chopped walnuts and stir briefly."
+    },
+    {
+     "text": "Pour into a lined loaf tin, lay the sliced fourth banana on top and bake.",
+     "done": "A toothpick comes out clean."
+    },
+    {
+     "text": "Let it cool in the tin, then slice."
     }
    ]
   }

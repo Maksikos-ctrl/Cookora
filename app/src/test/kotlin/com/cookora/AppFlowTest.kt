@@ -15,16 +15,23 @@ import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
 import androidx.test.core.app.ActivityScenario
+import coil3.ImageLoader
+import coil3.SingletonImageLoader
+import coil3.annotation.DelicateCoilApi
 import com.cookora.domain.model.Allergen
 import com.cookora.domain.model.UserPreferences
 import com.cookora.domain.repository.CookingRepository
 import com.cookora.domain.repository.JourneyRepository
 import com.cookora.domain.repository.PreferencesRepository
+import com.cookora.domain.repository.RecipeRepository
+import com.cookora.ui.components.dishDrawable
+import com.cookora.ui.components.dishPhoto
 import com.github.takahirom.roborazzi.captureRoboImage
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import dagger.hilt.android.testing.HiltTestApplication
 import javax.inject.Inject
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.After
@@ -53,10 +60,16 @@ class AppFlowTest {
     @Inject lateinit var preferences: PreferencesRepository
     @Inject lateinit var cooking: CookingRepository
     @Inject lateinit var journey: JourneyRepository
+    @Inject lateinit var recipes: RecipeRepository
 
     private var scenario: ActivityScenario<MainActivity>? = null
 
-    @Before fun inject() = hilt.inject()
+    /** Pictures are decoded in place, because the test does not wait for background threads. */
+    @OptIn(DelicateCoilApi::class)
+    @Before fun prepare() {
+        hilt.inject()
+        SingletonImageLoader.setUnsafe { ImageLoader.Builder(it).coroutineContext(Dispatchers.Unconfined).build() }
+    }
 
     @After fun close() {
         scenario?.close()
@@ -134,6 +147,13 @@ class AppFlowTest {
         waitFor(hasText("Demo Mode", substring = true))
         waitFor(hasText("Demo Market", substring = true))
         shot("12-stores")
+    }
+
+    @Test fun `every built-in dish has a picture of its own`() {
+        val all = runBlocking { recipes.recipes.first { it.isNotEmpty() } }
+        assertEquals(emptyList<String>(), all.filter { dishPhoto(it.id) == null && dishDrawable(it.model) == null }.map { it.id })
+        val photos = all.mapNotNull { dishPhoto(it.id) }
+        assertEquals(photos.size, photos.map { it.image }.toSet().size)
     }
 
     @Test fun `the demo chef answers and says that it is a demo`() {

@@ -70,6 +70,7 @@ import com.cookora.ui.components.RecipeCard
 import com.cookora.ui.components.SectionTitle
 import com.cookora.ui.components.Skeleton
 import com.cookora.ui.components.Tag
+import com.cookora.ui.components.dishPhoto
 import com.cookora.ui.components.sharedDish
 import com.cookora.ui.emoji
 import com.cookora.ui.label
@@ -228,6 +229,8 @@ private fun Greeting(name: String, onExplore: (RecipeCategory?) -> Unit) {
 @Composable
 private fun HeroCard(recipe: Recipe, favorite: Boolean, list: LazyListState, onClick: () -> Unit, onFavorite: () -> Unit) {
     val parallax = !LocalMotion.current.reduced
+    // A photo has no empty edges like a render, so it is smaller to stay clear of the title.
+    val photo = dishPhoto(recipe.id) != null
     Box(
         Modifier
             .padding(horizontal = 20.dp)
@@ -241,12 +244,13 @@ private fun HeroCard(recipe: Recipe, favorite: Boolean, list: LazyListState, onC
             Modifier
                 .align(Alignment.CenterEnd)
                 .offset(x = 74.dp)
-                .size(260.dp)
+                .size(if (photo) 230.dp else 260.dp)
                 .graphicsLayer {
                     val item = list.layoutInfo.visibleItemsInfo.firstOrNull { it.key == "hero" }
                     translationY = if (parallax && item != null) (item.offset - 500) * 0.06f else 0f
                 }
-                .sharedDish(recipe.id),
+                .sharedDish(recipe.id)
+                .then(if (photo) Modifier.clip(CircleShape) else Modifier),
         )
         Column(
             Modifier.heightIn(min = 250.dp).fillMaxWidth(0.6f).padding(start = 22.dp, top = 24.dp, bottom = 24.dp),
@@ -267,7 +271,7 @@ private fun HeroCard(recipe: Recipe, favorite: Boolean, list: LazyListState, onC
 private fun ContinueCard(recipe: Recipe, session: CookingSession, onClick: () -> Unit) {
     GlassCard(Modifier.padding(horizontal = 20.dp).fillMaxWidth(), onClick, PaddingValues(12.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            DishImage(recipe, Modifier.size(64.dp))
+            DishImage(recipe, Modifier.size(64.dp).clip(MaterialTheme.shapes.small))
             Column(Modifier.weight(1f)) {
                 Text(stringResource(R.string.home_continue), color = MaterialTheme.colorScheme.secondary, style = MaterialTheme.typography.labelMedium)
                 Text(recipe.title, style = MaterialTheme.typography.titleMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
