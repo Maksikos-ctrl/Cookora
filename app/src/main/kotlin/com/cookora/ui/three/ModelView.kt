@@ -35,6 +35,7 @@ import com.google.android.filament.EntityManager
 import com.google.android.filament.IndirectLight
 import com.google.android.filament.LightManager
 import com.google.android.filament.View
+import com.google.android.filament.android.UiHelper
 import com.google.android.filament.utils.Manipulator
 import com.google.android.filament.utils.ModelViewer
 import com.google.android.filament.utils.Utils
@@ -207,7 +208,9 @@ private class FilamentScene(
             .orbitHomePosition(0f, camera.height.toFloat(), OBJECT_Z + camera.distance.toFloat())
             .viewport(1, 1)
             .build(Manipulator.Mode.ORBIT)
-        viewer = ModelViewer(view, manipulator = manipulator)
+        // Without a transparent swap chain the model stands on a black square.
+        val surface = UiHelper(UiHelper.ContextErrorPolicy.DONT_CHECK).apply { isOpaque = false }
+        viewer = ModelViewer(view, uiHelper = surface, manipulator = manipulator)
         viewer.loadModelGlb(ByteBuffer.allocateDirect(glb.size).order(ByteOrder.nativeOrder()).apply { put(glb).rewind() })
         viewer.scene.skybox = null
         viewer.view.blendMode = View.BlendMode.TRANSLUCENT
