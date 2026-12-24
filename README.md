@@ -144,11 +144,36 @@ Fill in `.env` before the last command. API docs open at <http://localhost:8000/
 | `GEMINI_API_KEY` | [Google AI Studio](https://aistudio.google.com/apikey) |
 | `GOOGLE_MAPS_API_KEY` | Google Cloud, with Places API (New) and Routes API enabled |
 | `FIREBASE_PROJECT_ID` | Firebase project settings |
-| `DEV_TOKEN` | Any long random string, for development only |
+| `DEV_TOKEN` | Any long random string, for personal use without Firebase |
 
 The default model is `gemini-3.8-flash`. Set `GEMINI_MODEL` to use another one.
 
 The free tier is enough for development, but Google may use its requests to improve its products. Before you offer the app to users in the EEA, Switzerland or the UK, enable billing for the key's project: the [Gemini API terms](https://ai.google.dev/gemini-api/terms) allow only paid services there.
+
+#### Run it in the cloud
+
+On a server in [AWS Lightsail](https://aws.amazon.com/lightsail/pricing) the phone reaches the backend from any network. It costs $7 a month, until you delete it, for 1 GB of memory, 40 GB of disk and a fixed address.
+
+1. Sign in to the AWS console and open [CloudShell](https://eu-central-1.console.aws.amazon.com/cloudshell/home?region=eu-central-1).
+2. Run the script. It shows the price before it creates anything, then asks for the Gemini key.
+
+   ```bash
+   git clone https://github.com/Maksikos-ctrl/Cookora.git
+   bash Cookora/backend/deploy/lightsail.sh
+   ```
+
+3. Copy the two lines it prints into `local.properties` and rebuild the app.
+
+The server is in Frankfurt. Set `COOKORA_REGION` before the first run to choose another region, and keep it the same later. HTTPS works without a domain: the address is the server's IP under [sslip.io](https://sslip.io).
+
+| Task | How |
+| --- | --- |
+| Update the code | `git -C Cookora pull`, then run the script again. Data and keys stay |
+| Change a key or the model | Open the server in the [Lightsail console](https://lightsail.aws.amazon.com), press **Connect using SSH**, then `cd cookora`, `nano .env`, `sudo docker compose up -d` |
+| See the logs | On the server: `cd cookora && sudo docker compose logs -f api` |
+| Stop paying | Delete the instance `cookora` **and** the static IP `cookora-ip` in the console. This deletes the synced data. Stopping the instance is not enough |
+
+Everyone with the `DEV_TOKEN` shares one account on the server. That suits your own phone. Before you give the app to others, connect Firebase and empty `DEV_TOKEN`.
 
 ### 2. App
 
@@ -163,7 +188,7 @@ FIREBASE_APP_ID=
 FIREBASE_PROJECT_ID=
 ```
 
-- **Address:** use your computer's local IP for a phone on the same Wi-Fi, or `http://10.0.2.2:8000` for an emulator. Plain HTTP is allowed only in debug builds.
+- **Address:** for a backend [in the cloud](#run-it-in-the-cloud), use the address the script printed. For one on your computer, use its local IP for a phone on the same Wi-Fi, or `http://10.0.2.2:8000` for an emulator. Plain HTTP is allowed only in debug builds.
 - **Maps:** the key needs Maps SDK for Android. Restrict it to the package name (`com.cookora`, or `com.cookora.debug` for debug) and your signing fingerprint.
 - **Firebase:** enable email and anonymous sign-in. `google-services.json` is not needed.
 
