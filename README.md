@@ -152,26 +152,30 @@ The free tier is enough for development, but Google may use its requests to impr
 
 #### Run it in the cloud
 
-On a server in [AWS Lightsail](https://aws.amazon.com/lightsail/pricing) the phone reaches the backend from any network. It costs $7 a month, until you delete it, for 1 GB of memory, 40 GB of disk and a fixed address.
+On a server in [Azure for Students](https://azure.microsoft.com/en-us/free/students) the phone reaches the backend from any network, and you pay no money. The server and its disk use the free offer for the first 12 months. The public address costs about $3.65 a month from the student credit of $100 a year. After those 12 months the server itself may also use the credit. Other servers in the same subscription share the free hours and the credit.
 
-1. Sign in to the AWS console and open [CloudShell](https://eu-central-1.console.aws.amazon.com/cloudshell/home?region=eu-central-1).
-2. Run the script. It shows the price before it creates anything, then asks for the Gemini key.
+1. Open [Azure Cloud Shell](https://shell.azure.com/bash), sign in and choose **Bash**. If it asks about storage, choose **No storage account required**.
+2. Run the script. It creates a server in the first region that your subscription allows, then asks for the Gemini key.
 
    ```bash
    git clone https://github.com/Maksikos-ctrl/Cookora.git
-   bash Cookora/backend/deploy/lightsail.sh
+   bash Cookora/backend/deploy/azure.sh
    ```
 
 3. Copy the two lines it prints into `local.properties` and rebuild the app.
 
-The server is in Frankfurt. Set `COOKORA_REGION` before the first run to choose another region, and keep it the same later. HTTPS works without a domain: the address is the server's IP under [sslip.io](https://sslip.io).
+Everything it creates is in the resource group `cookora`, and it changes nothing else. HTTPS works without a domain: the address is the server's IP under [sslip.io](https://sslip.io).
 
 | Task | How |
 | --- | --- |
-| Update the code | `git -C Cookora pull`, then run the script again. Data and keys stay |
-| Change a key or the model | Open the server in the [Lightsail console](https://lightsail.aws.amazon.com), press **Connect using SSH**, then `cd cookora`, `nano .env`, `sudo docker compose up -d` |
+| Update the code | Do steps 1 and 2 again. If the folder `Cookora` is still there, run `git -C Cookora pull` instead of `git clone`. Data and keys stay |
+| Open the server | After the script has run in the same Cloud Shell: `ssh -i ~/.ssh/cookora cookora@IP` |
+| Change a key or the model | On the server: `cd cookora`, `nano .env`, `sudo docker compose up -d` |
 | See the logs | On the server: `cd cookora && sudo docker compose logs -f api` |
-| Stop paying | Delete the instance `cookora` **and** the static IP `cookora-ip` in the console. This deletes the synced data. Stopping the instance is not enough |
+| Check the credit | In the [Azure portal](https://portal.azure.com), search for **Education** and open **Overview** |
+| Delete everything | In Cloud Shell: `az group delete -n cookora`. This also deletes the synced data |
+
+When the credit runs out, Azure disables the subscription and the server stops. No card is charged unless you switch to pay-as-you-go yourself.
 
 Everyone with the `DEV_TOKEN` shares one account on the server. That suits your own phone. Before you give the app to others, connect Firebase and empty `DEV_TOKEN`.
 
