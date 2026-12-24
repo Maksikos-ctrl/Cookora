@@ -2,8 +2,11 @@ import json
 import os
 from types import SimpleNamespace
 
+import httpx2
 import pytest
 from fastapi.testclient import TestClient
+from google.genai import types
+from google.genai.errors import APIError
 
 os.environ.setdefault("DATABASE_URL", "postgresql+psycopg://cookora:cookora@localhost:5432/cookora_test")
 
@@ -18,7 +21,7 @@ IMAGE = {"data": "aGk=", "media_type": "image/jpeg"}
 
 @pytest.fixture
 def settings():
-    value = Settings(_env_file=None, dev_token="secret", anthropic_api_key="k", google_maps_api_key="m", ai_daily_limit=3)
+    value = Settings(_env_file=None, dev_token="secret", gemini_api_key="k", google_maps_api_key="m", ai_daily_limit=3)
     app.dependency_overrides[get_settings] = lambda: value
     yield value
     app.dependency_overrides.clear()
@@ -31,36 +34,27 @@ def client(settings):
         yield test_client
 
 
-class FakeStream:
-    def __init__(self, text, stop_reason="end_turn"):
-        self.text, self.stop_reason = text, stop_reason
-
-    async def __aenter__(self):
-        return self
-
-    async def __aexit__(self, *_):
-        return False
-
-    @property
-    async def text_stream(self):
-        for part in self.text.split("|"):
-            yield part
-
-    async def get_final_message(self):
-        return SimpleNamespace(stop_reason=self.stop_reason, content=[SimpleNamespace(type="text", text=self.text)])
-
-
 @pytest.fixture
 def model(monkeypatch):
     """Replaces the network call and records the request that would have been sent."""
-    state = SimpleNamespace(text="", stop_reason="end_turn", request=None)
+    state = SimpleNamespace(text="", finish_reason="STOP", error=None, request=None)
 
-    def stream(**request):
+    async def chunks():
+        for text in state.text.split("|"):
+            yield types.GenerateContentResponse(candidates=[{"content": {"role": "model", "parts": [{"text": text}]}}])
+        # A blocked prompt comes back without candidates.
+        last = [{"finish_reason": state.finish_reason}] if state.finish_reason else None
+        yield types.GenerateContentResponse(candidates=last)
+
+    async def generate_content_stream(**request):
+        types.GenerateContentConfig.model_validate(request["config"])
         state.request = request
-        return FakeStream(state.text, state.stop_reason)
+        if state.error:
+            raise state.error
+        return chunks()
 
-    fake = SimpleNamespace(beta=SimpleNamespace(messages=SimpleNamespace(stream=stream)))
-    monkeypatch.setattr(chef, "client", lambda: fake)
+    models = SimpleNamespace(generate_content_stream=generate_content_stream)
+    monkeypatch.setattr(chef, "client", lambda: SimpleNamespace(aio=SimpleNamespace(models=models)))
     return state
 
 
@@ -86,13 +80,26 @@ def test_chat_streams_text_and_sends_context(client, model):
     deltas = [json.loads(line[6:]) for line in response.text.splitlines() if line.startswith("data: ")]
     assert "".join(d.get("text", "") for d in deltas) == "Add salt"
     assert "event: done" in response.text
-    sent = model.request["messages"][0]["content"][0]["text"]
+    sent = model.request["contents"][0]["parts"][0]["text"]
     assert "MILK" in sent and "code: sk" in sent
     assert sent.count("</app_data>") == 1
 
 
-def test_chat_reports_a_broken_off_answer(client, model):
-    model.text, model.stop_reason = "Add", "max_tokens"
+def test_chat_sends_history_with_gemini_roles(client, model):
+    turns = [
+        {"role": "user", "text": "Hi"},
+        {"role": "assistant", "text": "Hello"},
+        {"role": "user", "text": "", "image": IMAGE},
+    ]
+    client.post("/v1/chef/chat", json={"turns": turns}, headers=AUTH)
+    contents = model.request["contents"]
+    assert [turn["role"] for turn in contents] == ["user", "model", "user"]
+    assert contents[2]["parts"][1]["inline_data"] == {"mime_type": "image/jpeg", "data": "aGk="}
+
+
+@pytest.mark.parametrize("finish_reason", ["MAX_TOKENS", "SAFETY", None])
+def test_chat_reports_a_broken_off_answer(client, model, finish_reason):
+    model.text, model.finish_reason = "Add", finish_reason
     response = client.post("/v1/chef/chat", json={"turns": [{"role": "user", "text": "Hi"}]}, headers=AUTH)
     assert "event: error" in response.text and "event: done" not in response.text
 
@@ -110,16 +117,26 @@ def test_invalid_model_output_is_a_502(client, model):
     assert client.post("/v1/vision/dish", json={"image": IMAGE}, headers=AUTH).status_code == 502
 
 
+@pytest.mark.parametrize(
+    ("error", "code"),
+    [(APIError(429, {}), 429), (APIError(503, {}), 502), (httpx2.ConnectError("offline"), 502)],
+)
+def test_provider_errors_are_reported(client, model, error, code):
+    model.error = error
+    assert client.post("/v1/vision/dish", json={"image": IMAGE}, headers=AUTH).status_code == code
+    chat = client.post("/v1/chef/chat", json={"turns": [{"role": "user", "text": "Hi"}]}, headers=AUTH)
+    assert "event: error" in chat.text
+
+
 def test_recipe_schema_is_strict(client, model):
     model.text = "{}"
     client.post("/v1/chef/recipe", json={"wishes": "soup", "servings": 2}, headers=AUTH)
-    schema = model.request["output_config"]["format"]["schema"]
-    assert schema["additionalProperties"] is False
+    schema = model.request["config"]["response_json_schema"]
     assert set(schema["required"]) == set(schema["properties"])
 
 
 def test_ai_without_key_is_unavailable(client, settings):
-    settings.anthropic_api_key = ""
+    settings.gemini_api_key = ""
     assert client.post("/v1/vision/dish", json={"image": IMAGE}, headers=AUTH).status_code == 503
 
 

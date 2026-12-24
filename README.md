@@ -141,12 +141,14 @@ Fill in `.env` before the last command. API docs open at <http://localhost:8000/
 
 | Variable | Where to get it |
 | --- | --- |
-| `ANTHROPIC_API_KEY` | [platform.claude.com](https://platform.claude.com) |
+| `GEMINI_API_KEY` | [Google AI Studio](https://aistudio.google.com/apikey) |
 | `GOOGLE_MAPS_API_KEY` | Google Cloud, with Places API (New) and Routes API enabled |
 | `FIREBASE_PROJECT_ID` | Firebase project settings |
 | `DEV_TOKEN` | Any long random string, for development only |
 
-The default model is `claude-opus-5-6`. It requires Anthropic to retain data for 30 days. If your organisation uses zero data retention, set `ANTHROPIC_MODEL=claude-opus-5-5`. If the model declines a request, a fallback model answers automatically.
+The default model is `gemini-3.8-flash`. Set `GEMINI_MODEL` to use another one.
+
+The free tier is enough for development, but Google may use its requests to improve its products. Before you offer the app to users in the EEA, Switzerland or the UK, enable billing for the key's project: the [Gemini API terms](https://ai.google.dev/gemini-api/terms) allow only paid services there.
 
 ### 2. App
 

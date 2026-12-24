@@ -4,10 +4,10 @@ from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from typing import Annotated
 
-import anthropic
 import httpx
 from fastapi import Depends, FastAPI, HTTPException, Request, status
 from fastapi.responses import JSONResponse, StreamingResponse
+from google.genai.errors import APIError
 from sqlalchemy import delete, select, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
@@ -60,10 +60,10 @@ async def chef_error(_: Request, error: chef.ChefError) -> JSONResponse:
     return JSONResponse({"detail": f"The chef could not answer: {error}"}, status.HTTP_502_BAD_GATEWAY)
 
 
-@app.exception_handler(anthropic.APIError)
-async def ai_error(_: Request, error: anthropic.APIError) -> JSONResponse:
+@app.exception_handler(APIError)
+async def ai_error(_: Request, error: APIError) -> JSONResponse:
     log.error("AI provider error: %s", error)
-    code = 429 if isinstance(error, anthropic.RateLimitError) else 502
+    code = 429 if error.code == 429 else 502
     return JSONResponse({"detail": "The AI service is unavailable"}, code)
 
 
@@ -75,7 +75,7 @@ async def maps_error(_: Request, error: httpx.HTTPError) -> JSONResponse:
 
 def ai_quota(user: CurrentUser, db: Db, settings: Config) -> None:
     """Counts the request atomically, so parallel calls cannot slip past the daily limit."""
-    if not settings.anthropic_api_key:
+    if not settings.gemini_api_key:
         raise HTTPException(status.HTTP_503_SERVICE_UNAVAILABLE, "AI is not configured on this server")
     statement = (
         insert(AiUsage)
@@ -98,7 +98,7 @@ def maps_enabled(_: CurrentUser, settings: Config) -> None:
 
 @app.get("/health")
 def health(settings: Config) -> dict[str, bool]:
-    return {"ok": True, "ai": bool(settings.anthropic_api_key), "maps": bool(settings.google_maps_api_key)}
+    return {"ok": True, "ai": bool(settings.gemini_api_key), "maps": bool(settings.google_maps_api_key)}
 
 
 @app.post("/v1/chef/chat", dependencies=[Depends(ai_quota)])
@@ -111,7 +111,7 @@ async def chat(request: ChatRequest) -> StreamingResponse:
         try:
             async for text in chef.chat(request):
                 yield f"event: delta\ndata: {json.dumps({'text': text}, ensure_ascii=False)}\n\n"
-        except (chef.ChefError, anthropic.APIError) as error:
+        except (chef.ChefError, APIError) as error:
             log.error("Chat failed: %s", error)
             yield "event: error\ndata: {}\n\n"
         else:
