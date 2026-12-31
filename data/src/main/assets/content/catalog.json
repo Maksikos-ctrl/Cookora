@@ -1487,6 +1487,420 @@
     "NUTS"
    ],
    "substitutes": []
+  },
+  {
+   "id": "pickles",
+   "emoji": "🥒",
+   "category": "PANTRY",
+   "kcal": 14.0,
+   "protein": 0.7,
+   "fat": 0.2,
+   "carbs": 2.0,
+   "packPriceEur": 1.49,
+   "packGrams": 350.0,
+   "gramsPerPiece": 60.0,
+   "allergens": [],
+   "substitutes": [
+    "cucumber",
+    "olives"
+   ]
+  },
+  {
+   "id": "mayonnaise",
+   "emoji": "🥚",
+   "category": "PANTRY",
+   "kcal": 680.0,
+   "protein": 1.0,
+   "fat": 75.0,
+   "carbs": 2.0,
+   "packPriceEur": 1.99,
+   "packGrams": 400.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "EGGS"
+   ],
+   "substitutes": [
+    "yogurt",
+    "sour_cream"
+   ]
+  },
+  {
+   "id": "herring",
+   "emoji": "🐟",
+   "category": "MEAT_FISH",
+   "kcal": 205.0,
+   "protein": 17.0,
+   "fat": 15.0,
+   "carbs": 0.0,
+   "packPriceEur": 2.99,
+   "packGrams": 250.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "FISH"
+   ],
+   "substitutes": [
+    "anchovies",
+    "salmon"
+   ]
+  },
+  {
+   "id": "salmon_roe",
+   "emoji": "🍣",
+   "category": "MEAT_FISH",
+   "kcal": 245.0,
+   "protein": 31.0,
+   "fat": 13.0,
+   "carbs": 2.0,
+   "packPriceEur": 7.99,
+   "packGrams": 100.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "FISH"
+   ],
+   "substitutes": [
+    "salmon"
+   ]
+  },
+  {
+   "id": "smoked_sausage",
+   "emoji": "🌭",
+   "category": "MEAT_FISH",
+   "kcal": 310.0,
+   "protein": 14.0,
+   "fat": 28.0,
+   "carbs": 2.0,
+   "packPriceEur": 3.49,
+   "packGrams": 300.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "bacon"
+   ]
+  },
+  {
+   "id": "ham",
+   "emoji": "🍖",
+   "category": "MEAT_FISH",
+   "kcal": 115.0,
+   "protein": 19.0,
+   "fat": 4.0,
+   "carbs": 1.0,
+   "packPriceEur": 2.99,
+   "packGrams": 200.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "chicken_breast",
+    "smoked_sausage"
+   ]
+  },
+  {
+   "id": "sauerkraut",
+   "emoji": "🥬",
+   "category": "PANTRY",
+   "kcal": 20.0,
+   "protein": 1.0,
+   "fat": 0.1,
+   "carbs": 3.0,
+   "packPriceEur": 1.29,
+   "packGrams": 500.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "cabbage"
+   ]
+  },
+  {
+   "id": "pork_shoulder",
+   "emoji": "🥩",
+   "category": "MEAT_FISH",
+   "kcal": 200.0,
+   "protein": 18.0,
+   "fat": 14.0,
+   "carbs": 0.0,
+   "packPriceEur": 6.99,
+   "packGrams": 1000.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "pork_loin",
+    "beef"
+   ]
+  },
+  {
+   "id": "pork_knuckle",
+   "emoji": "🍖",
+   "category": "MEAT_FISH",
+   "kcal": 180.0,
+   "protein": 18.0,
+   "fat": 12.0,
+   "carbs": 0.0,
+   "packPriceEur": 4.99,
+   "packGrams": 1200.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "pork_shoulder"
+   ]
+  },
+  {
+   "id": "bay_leaf",
+   "emoji": "🍃",
+   "category": "HERBS",
+   "kcal": 313.0,
+   "protein": 8.0,
+   "fat": 8.0,
+   "carbs": 49.0,
+   "packPriceEur": 0.79,
+   "packGrams": 10.0,
+   "gramsPerPiece": 0.3,
+   "allergens": [],
+   "substitutes": []
+  },
+  {
+   "id": "orange",
+   "emoji": "🍊",
+   "category": "FRUIT",
+   "kcal": 47.0,
+   "protein": 0.9,
+   "fat": 0.1,
+   "carbs": 9.0,
+   "packPriceEur": 0.45,
+   "packGrams": 180.0,
+   "gramsPerPiece": 180.0,
+   "allergens": [],
+   "substitutes": [
+    "lemon",
+    "apple"
+   ]
+  },
+  {
+   "id": "buckwheat",
+   "emoji": "🌾",
+   "category": "GRAINS",
+   "kcal": 343.0,
+   "protein": 13.0,
+   "fat": 3.4,
+   "carbs": 62.0,
+   "packPriceEur": 1.79,
+   "packGrams": 500.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "rice"
+   ]
+  },
+  {
+   "id": "white_fish",
+   "emoji": "🐟",
+   "category": "MEAT_FISH",
+   "kcal": 80.0,
+   "protein": 18.0,
+   "fat": 0.8,
+   "carbs": 0.0,
+   "packPriceEur": 5.49,
+   "packGrams": 400.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "FISH"
+   ],
+   "substitutes": [
+    "salmon"
+   ]
+  },
+  {
+   "id": "shrimp",
+   "emoji": "🦐",
+   "category": "MEAT_FISH",
+   "kcal": 85.0,
+   "protein": 19.0,
+   "fat": 1.0,
+   "carbs": 0.0,
+   "packPriceEur": 5.99,
+   "packGrams": 250.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "SHELLFISH"
+   ],
+   "substitutes": [
+    "chicken_breast",
+    "tofu"
+   ]
+  },
+  {
+   "id": "rice_noodles",
+   "emoji": "🍜",
+   "category": "GRAINS",
+   "kcal": 360.0,
+   "protein": 7.0,
+   "fat": 0.7,
+   "carbs": 80.0,
+   "packPriceEur": 1.79,
+   "packGrams": 250.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "noodles"
+   ]
+  },
+  {
+   "id": "peanuts",
+   "emoji": "🥜",
+   "category": "PANTRY",
+   "kcal": 590.0,
+   "protein": 26.0,
+   "fat": 49.0,
+   "carbs": 12.0,
+   "packPriceEur": 1.49,
+   "packGrams": 200.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "NUTS"
+   ],
+   "substitutes": [
+    "walnuts"
+   ]
+  },
+  {
+   "id": "phyllo",
+   "emoji": "🥐",
+   "category": "GRAINS",
+   "kcal": 300.0,
+   "protein": 8.0,
+   "fat": 4.0,
+   "carbs": 57.0,
+   "packPriceEur": 2.29,
+   "packGrams": 250.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [
+    "GLUTEN"
+   ],
+   "substitutes": []
+  },
+  {
+   "id": "gelatin",
+   "emoji": "🫙",
+   "category": "PANTRY",
+   "kcal": 340.0,
+   "protein": 85.0,
+   "fat": 0.0,
+   "carbs": 0.0,
+   "packPriceEur": 0.89,
+   "packGrams": 20.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": []
+  },
+  {
+   "id": "vanilla_sugar",
+   "emoji": "🍚",
+   "category": "PANTRY",
+   "kcal": 390.0,
+   "protein": 0.0,
+   "fat": 0.0,
+   "carbs": 97.0,
+   "packPriceEur": 0.69,
+   "packGrams": 40.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "sugar"
+   ]
+  },
+  {
+   "id": "mustard",
+   "emoji": "🌭",
+   "category": "PANTRY",
+   "kcal": 90.0,
+   "protein": 6.0,
+   "fat": 5.0,
+   "carbs": 5.0,
+   "packPriceEur": 0.99,
+   "packGrams": 200.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": []
+  },
+  {
+   "id": "split_peas",
+   "emoji": "🫛",
+   "category": "GRAINS",
+   "kcal": 340.0,
+   "protein": 23.0,
+   "fat": 1.5,
+   "carbs": 57.0,
+   "packPriceEur": 1.39,
+   "packGrams": 500.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "red_lentils"
+   ]
+  },
+  {
+   "id": "beef_steak",
+   "emoji": "🥩",
+   "category": "MEAT_FISH",
+   "kcal": 190.0,
+   "protein": 22.0,
+   "fat": 11.0,
+   "carbs": 0.0,
+   "packPriceEur": 8.99,
+   "packGrams": 400.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "beef",
+    "pork_loin"
+   ]
+  },
+  {
+   "id": "dill",
+   "emoji": "🌿",
+   "category": "HERBS",
+   "kcal": 40.0,
+   "protein": 3.4,
+   "fat": 1.1,
+   "carbs": 5.0,
+   "packPriceEur": 0.89,
+   "packGrams": 25.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "parsley"
+   ]
+  },
+  {
+   "id": "starch",
+   "emoji": "🥄",
+   "category": "PANTRY",
+   "kcal": 345.0,
+   "protein": 0.3,
+   "fat": 0.1,
+   "carbs": 86.0,
+   "packPriceEur": 0.99,
+   "packGrams": 200.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "flour"
+   ]
+  },
+  {
+   "id": "vinegar",
+   "emoji": "🍶",
+   "category": "PANTRY",
+   "kcal": 20.0,
+   "protein": 0.0,
+   "fat": 0.0,
+   "carbs": 0.5,
+   "packPriceEur": 0.89,
+   "packGrams": 500.0,
+   "gramsPerPiece": 0.0,
+   "allergens": [],
+   "substitutes": [
+    "lemon"
+   ]
   }
  ],
  "recipes": [
@@ -6447,6 +6861,4796 @@
     {
      "action": "REST",
      "timerSeconds": 1200
+    }
+   ]
+  },
+  {
+   "id": "olivier",
+   "cuisine": "OTHER",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "FESTIVE"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 25,
+   "cookMinutes": 30,
+   "servings": 6,
+   "equipment": [
+    "POT"
+   ],
+   "ingredients": [
+    {
+     "id": "potatoes",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "carrot",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "eggs",
+     "amount": 4.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "peas",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "ham",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "pickles",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "dill",
+     "amount": 10.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "mayonnaise",
+     "amount": 150.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 1500,
+     "ingredients": [
+      "potatoes",
+      "carrot"
+     ]
+    },
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 600,
+     "ingredients": [
+      "eggs",
+      "peas"
+     ]
+    },
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "ham",
+      "pickles",
+      "dill"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "mayonnaise"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 3600
+    }
+   ]
+  },
+  {
+   "id": "shuba",
+   "cuisine": "OTHER",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "FESTIVE"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 40,
+   "cookMinutes": 60,
+   "servings": 8,
+   "equipment": [
+    "POT",
+    "GRATER"
+   ],
+   "ingredients": [
+    {
+     "id": "beetroot",
+     "amount": 600.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "potatoes",
+     "amount": 400.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "carrot",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "eggs",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "herring",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "mayonnaise",
+     "amount": 180.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "dill",
+     "amount": 5.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 3600,
+     "ingredients": [
+      "beetroot",
+      "potatoes",
+      "carrot"
+     ]
+    },
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 600,
+     "ingredients": [
+      "eggs"
+     ]
+    },
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "herring",
+      "onion"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "potatoes",
+      "carrot",
+      "beetroot",
+      "mayonnaise"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 14400
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "eggs",
+      "dill"
+     ]
+    }
+   ],
+   "model": "shuba"
+  },
+  {
+   "id": "kholodets",
+   "cuisine": "UKRAINIAN",
+   "categories": [
+    "FESTIVE",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 30,
+   "cookMinutes": 360,
+   "servings": 10,
+   "equipment": [
+    "POT"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_knuckle",
+     "amount": 1200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "beef",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "carrot",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "garlic",
+     "amount": 5.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "bay_leaf",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "mustard",
+     "amount": 3.0,
+     "unit": "TBSP"
+    }
+   ],
+   "steps": [
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 600,
+     "ingredients": [
+      "pork_knuckle",
+      "beef"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 90,
+     "timerSeconds": 18000
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 90,
+     "timerSeconds": 3600,
+     "ingredients": [
+      "onion",
+      "carrot",
+      "bay_leaf"
+     ]
+    },
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "garlic"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 28800
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "mustard"
+     ]
+    }
+   ],
+   "model": "kholodets"
+  },
+  {
+   "id": "vinegret",
+   "cuisine": "UKRAINIAN",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "FESTIVE",
+    "BUDGET",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 25,
+   "cookMinutes": 60,
+   "servings": 6,
+   "equipment": [
+    "POT"
+   ],
+   "ingredients": [
+    {
+     "id": "beetroot",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "potatoes",
+     "amount": 400.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "carrot",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "pickles",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sauerkraut",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "kidney_beans",
+     "amount": 240.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "sunflower_oil",
+     "amount": 5.0,
+     "unit": "TBSP"
+    }
+   ],
+   "steps": [
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 3600,
+     "ingredients": [
+      "beetroot",
+      "potatoes",
+      "carrot"
+     ]
+    },
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "beetroot",
+      "sunflower_oil"
+     ]
+    },
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "potatoes",
+      "carrot",
+      "pickles",
+      "onion"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "sauerkraut",
+      "kidney_beans"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 1800
+    }
+   ],
+   "model": "vinegret"
+  },
+  {
+   "id": "herring_potatoes",
+   "cuisine": "UKRAINIAN",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "FESTIVE"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "servings": 4,
+   "equipment": [
+    "POT"
+   ],
+   "ingredients": [
+    {
+     "id": "potatoes",
+     "amount": 900.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "herring",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "vinegar",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "sunflower_oil",
+     "amount": 3.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "dill",
+     "amount": 10.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 1500,
+     "ingredients": [
+      "potatoes"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 900,
+     "ingredients": [
+      "onion",
+      "vinegar"
+     ]
+    },
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "herring",
+      "dill"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "sunflower_oil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caviar_blini",
+   "cuisine": "OTHER",
+   "categories": [
+    "BREAKFAST",
+    "LUNCH",
+    "FESTIVE"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 70,
+   "cookMinutes": 30,
+   "servings": 6,
+   "equipment": [
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "flour",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "yeast",
+     "amount": 5.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "milk",
+     "amount": 500.0,
+     "unit": "ML"
+    },
+    {
+     "id": "eggs",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "sugar",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "butter",
+     "amount": 60.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sour_cream",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "salmon_roe",
+     "amount": 100.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "flour",
+      "yeast",
+      "milk",
+      "eggs",
+      "sugar"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 3600
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 180,
+     "timerSeconds": 90,
+     "ingredients": [
+      "butter"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 180,
+     "timerSeconds": 60
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "sour_cream",
+      "salmon_roe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pelmeni",
+   "cuisine": "OTHER",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "FESTIVE",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "HARD",
+   "prepMinutes": 70,
+   "cookMinutes": 15,
+   "servings": 5,
+   "equipment": [
+    "POT"
+   ],
+   "ingredients": [
+    {
+     "id": "flour",
+     "amount": 450.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "eggs",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "ground_beef",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "garlic",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "bay_leaf",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "butter",
+     "amount": 30.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sour_cream",
+     "amount": 150.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "flour",
+      "eggs"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "ground_beef",
+      "onion",
+      "garlic"
+     ]
+    },
+    {
+     "action": "MIX"
+    },
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 420,
+     "ingredients": [
+      "bay_leaf"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "butter",
+      "sour_cream"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "solyanka",
+   "cuisine": "UKRAINIAN",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 20,
+   "cookMinutes": 50,
+   "servings": 5,
+   "equipment": [
+    "POT",
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "amount": 400.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "smoked_sausage",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "ham",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "pickles",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "tomato_paste",
+     "amount": 3.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "sunflower_oil",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "olives",
+     "amount": 80.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "lemon",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "bay_leaf",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "sour_cream",
+     "amount": 100.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 2100,
+     "ingredients": [
+      "beef",
+      "bay_leaf"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 150,
+     "timerSeconds": 480,
+     "ingredients": [
+      "sunflower_oil",
+      "onion",
+      "pickles",
+      "tomato_paste"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 180,
+     "timerSeconds": 240,
+     "ingredients": [
+      "smoked_sausage",
+      "ham"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 600,
+     "ingredients": [
+      "olives"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "lemon",
+      "sour_cream"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kapustnica",
+   "cuisine": "SLOVAK",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "FESTIVE",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "servings": 5,
+   "equipment": [
+    "POT"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_shoulder",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "smoked_sausage",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sauerkraut",
+     "amount": 600.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "mushrooms",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "garlic",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "paprika",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "bay_leaf",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "sour_cream",
+     "amount": 150.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "pork_shoulder",
+      "smoked_sausage",
+      "onion",
+      "garlic",
+      "mushrooms"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 170,
+     "timerSeconds": 600
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 3000,
+     "ingredients": [
+      "sauerkraut",
+      "paprika",
+      "bay_leaf"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 1200
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "sour_cream"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plov",
+   "cuisine": "OTHER",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "FESTIVE",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "servings": 6,
+   "equipment": [
+    "POT"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "amount": 800.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "rice",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "carrot",
+     "amount": 5.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "onion",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "garlic",
+     "amount": 10.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "cumin",
+     "amount": 2.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "sunflower_oil",
+     "amount": 6.0,
+     "unit": "TBSP"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "beef",
+      "carrot",
+      "onion",
+      "rice"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 190,
+     "timerSeconds": 900,
+     "ingredients": [
+      "sunflower_oil"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 2400,
+     "ingredients": [
+      "cumin"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 100,
+     "timerSeconds": 900,
+     "ingredients": [
+      "garlic"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 1200
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "beef_stroganoff",
+   "cuisine": "OTHER",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "servings": 4,
+   "equipment": [
+    "POT",
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "amount": 600.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "mushrooms",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "butter",
+     "amount": 30.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "flour",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "broth",
+     "amount": 200.0,
+     "unit": "ML"
+    },
+    {
+     "id": "sour_cream",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "mustard",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "pasta",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "parsley",
+     "amount": 10.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "beef_steak",
+      "mushrooms",
+      "onion",
+      "parsley"
+     ]
+    },
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 600,
+     "ingredients": [
+      "pasta"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 210,
+     "timerSeconds": 180,
+     "ingredients": [
+      "butter"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 170,
+     "timerSeconds": 480
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 85,
+     "timerSeconds": 300,
+     "ingredients": [
+      "flour",
+      "broth",
+      "sour_cream",
+      "mustard"
+     ]
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "medovik",
+   "cuisine": "OTHER",
+   "categories": [
+    "DESSERT",
+    "FESTIVE",
+    "VEGETARIAN"
+   ],
+   "difficulty": "HARD",
+   "prepMinutes": 80,
+   "cookMinutes": 40,
+   "servings": 12,
+   "equipment": [
+    "POT",
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "honey",
+     "amount": 4.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "butter",
+     "amount": 100.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sugar",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "eggs",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "baking_powder",
+     "amount": 2.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "flour",
+     "amount": 420.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sour_cream",
+     "amount": 700.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "vanilla_sugar",
+     "amount": 2.0,
+     "unit": "TSP"
+    }
+   ],
+   "steps": [
+    {
+     "action": "SIMMER",
+     "temperatureC": 80,
+     "timerSeconds": 300,
+     "ingredients": [
+      "honey",
+      "butter",
+      "sugar"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "eggs",
+      "baking_powder",
+      "flour"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 1800
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 180,
+     "timerSeconds": 300
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "sour_cream",
+      "vanilla_sugar"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 28800
+    }
+   ]
+  },
+  {
+   "id": "gingerbread",
+   "cuisine": "SLOVAK",
+   "categories": [
+    "DESSERT",
+    "FESTIVE",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 85,
+   "cookMinutes": 15,
+   "servings": 12,
+   "equipment": [
+    "POT",
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "honey",
+     "amount": 6.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "butter",
+     "amount": 100.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sugar",
+     "amount": 100.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "flour",
+     "amount": 380.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "ginger",
+     "amount": 15.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cinnamon",
+     "amount": 2.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "baking_powder",
+     "amount": 1.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "eggs",
+     "amount": 1.0,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "SIMMER",
+     "temperatureC": 70,
+     "timerSeconds": 180,
+     "ingredients": [
+      "honey",
+      "butter",
+      "sugar"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "flour",
+      "ginger",
+      "cinnamon",
+      "baking_powder",
+      "eggs"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 3600
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 180,
+     "timerSeconds": 540
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 1200
+    }
+   ]
+  },
+  {
+   "id": "stuffed_eggs",
+   "cuisine": "OTHER",
+   "categories": [
+    "BREAKFAST",
+    "LUNCH",
+    "QUICK",
+    "BUDGET",
+    "FESTIVE",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 15,
+   "cookMinutes": 10,
+   "servings": 4,
+   "equipment": [
+    "POT"
+   ],
+   "ingredients": [
+    {
+     "id": "eggs",
+     "amount": 8.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "mayonnaise",
+     "amount": 60.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "mustard",
+     "amount": 2.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "paprika",
+     "amount": 1.0,
+     "unit": "TSP"
+    }
+   ],
+   "steps": [
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 600,
+     "ingredients": [
+      "eggs"
+     ]
+    },
+    {
+     "action": "CHOP"
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "mayonnaise",
+      "mustard"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "paprika"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roast_pork",
+   "cuisine": "OTHER",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "FESTIVE",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 20,
+   "cookMinutes": 150,
+   "servings": 8,
+   "equipment": [
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_shoulder",
+     "amount": 1600.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "garlic",
+     "amount": 8.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "mustard",
+     "amount": 3.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "honey",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "paprika",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "carrot",
+     "amount": 4.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "potatoes",
+     "amount": 1000.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sunflower_oil",
+     "amount": 2.0,
+     "unit": "TBSP"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "pork_shoulder",
+      "garlic"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "mustard",
+      "honey",
+      "paprika"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 170,
+     "timerSeconds": 5400
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 190,
+     "timerSeconds": 3000,
+     "ingredients": [
+      "carrot",
+      "potatoes",
+      "sunflower_oil"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 900
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "onion_soup",
+   "cuisine": "FRENCH",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 15,
+   "cookMinutes": 65,
+   "servings": 4,
+   "equipment": [
+    "POT",
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "onion",
+     "amount": 7.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "butter",
+     "amount": 50.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sugar",
+     "amount": 1.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "flour",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "broth",
+     "amount": 1200.0,
+     "unit": "ML"
+    },
+    {
+     "id": "bay_leaf",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "bread",
+     "amount": 4.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "cheddar",
+     "amount": 120.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "onion"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 130,
+     "timerSeconds": 2100,
+     "ingredients": [
+      "butter",
+      "sugar"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 1200,
+     "ingredients": [
+      "flour",
+      "broth",
+      "bay_leaf"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 220,
+     "timerSeconds": 480,
+     "ingredients": [
+      "bread",
+      "cheddar"
+     ]
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "potato_gratin",
+   "cuisine": "FRENCH",
+   "categories": [
+    "DINNER",
+    "FESTIVE",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 20,
+   "cookMinutes": 70,
+   "servings": 6,
+   "equipment": [
+    "POT",
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "potatoes",
+     "amount": 1200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cream",
+     "amount": 400.0,
+     "unit": "ML"
+    },
+    {
+     "id": "milk",
+     "amount": 200.0,
+     "unit": "ML"
+    },
+    {
+     "id": "garlic",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "butter",
+     "amount": 20.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cheddar",
+     "amount": 100.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "potatoes"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 90,
+     "timerSeconds": 480,
+     "ingredients": [
+      "cream",
+      "milk",
+      "garlic"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "butter",
+      "cheddar"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 180,
+     "timerSeconds": 3300
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 600
+    }
+   ]
+  },
+  {
+   "id": "shepherds_pie",
+   "cuisine": "OTHER",
+   "categories": [
+    "DINNER",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 25,
+   "cookMinutes": 65,
+   "servings": 5,
+   "equipment": [
+    "POT",
+    "PAN",
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "potatoes",
+     "amount": 1000.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "ground_beef",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "carrot",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "peas",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "tomato_paste",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "broth",
+     "amount": 300.0,
+     "unit": "ML"
+    },
+    {
+     "id": "butter",
+     "amount": 40.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "milk",
+     "amount": 100.0,
+     "unit": "ML"
+    },
+    {
+     "id": "cheddar",
+     "amount": 60.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 1200,
+     "ingredients": [
+      "potatoes"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 180,
+     "timerSeconds": 600,
+     "ingredients": [
+      "ground_beef",
+      "onion",
+      "carrot"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 900,
+     "ingredients": [
+      "tomato_paste",
+      "broth",
+      "peas"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "butter",
+      "milk"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 200,
+     "timerSeconds": 1500,
+     "ingredients": [
+      "cheddar"
+     ]
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "beef_stew",
+   "cuisine": "FRENCH",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 20,
+   "cookMinutes": 130,
+   "servings": 5,
+   "equipment": [
+    "POT"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "amount": 900.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "flour",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "sunflower_oil",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "onion",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "carrot",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "garlic",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "tomato_paste",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "broth",
+     "amount": 800.0,
+     "unit": "ML"
+    },
+    {
+     "id": "bay_leaf",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "potatoes",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "parsley",
+     "amount": 10.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "beef",
+      "flour",
+      "onion",
+      "carrot",
+      "garlic",
+      "potatoes"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 200,
+     "timerSeconds": 600,
+     "ingredients": [
+      "sunflower_oil"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 160,
+     "timerSeconds": 420,
+     "ingredients": [
+      "tomato_paste"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 4500,
+     "ingredients": [
+      "broth",
+      "bay_leaf"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 1800
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "parsley"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hot_chocolate",
+   "cuisine": "FRENCH",
+   "categories": [
+    "BREAKFAST",
+    "DESSERT",
+    "QUICK",
+    "FESTIVE",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 5,
+   "cookMinutes": 10,
+   "servings": 2,
+   "equipment": [
+    "POT"
+   ],
+   "ingredients": [
+    {
+     "id": "milk",
+     "amount": 400.0,
+     "unit": "ML"
+    },
+    {
+     "id": "dark_chocolate",
+     "amount": 80.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cocoa",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "sugar",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "cinnamon",
+     "amount": 0.5,
+     "unit": "TSP"
+    },
+    {
+     "id": "cream",
+     "amount": 60.0,
+     "unit": "ML"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "dark_chocolate"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 80,
+     "timerSeconds": 300,
+     "ingredients": [
+      "milk",
+      "cocoa",
+      "sugar",
+      "cinnamon"
+     ]
+    },
+    {
+     "action": "MIX"
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "cream"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "winter_punch",
+   "cuisine": "SLOVAK",
+   "categories": [
+    "DESSERT",
+    "QUICK",
+    "FESTIVE",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "servings": 4,
+   "equipment": [
+    "POT"
+   ],
+   "ingredients": [
+    {
+     "id": "berries",
+     "amount": 400.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "orange",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "apple",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "honey",
+     "amount": 8.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "cinnamon",
+     "amount": 1.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "ginger",
+     "amount": 10.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "orange",
+      "apple",
+      "ginger"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 90,
+     "timerSeconds": 600,
+     "ingredients": [
+      "berries",
+      "cinnamon"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 300
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "honey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "baked_apples",
+   "cuisine": "OTHER",
+   "categories": [
+    "DESSERT",
+    "FESTIVE",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 10,
+   "cookMinutes": 35,
+   "servings": 4,
+   "equipment": [
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "apple",
+     "amount": 4.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "walnuts",
+     "amount": 60.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "honey",
+     "amount": 4.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "cinnamon",
+     "amount": 1.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "butter",
+     "amount": 30.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "apple",
+      "walnuts"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "honey",
+      "cinnamon",
+      "butter"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 180,
+     "timerSeconds": 2100
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "butter_cookies",
+   "cuisine": "SLOVAK",
+   "categories": [
+    "DESSERT",
+    "FESTIVE",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 60,
+   "cookMinutes": 12,
+   "servings": 12,
+   "equipment": [
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "flour",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "butter",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sugar",
+     "amount": 100.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "vanilla_sugar",
+     "amount": 2.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "eggs",
+     "amount": 1.0,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "flour",
+      "butter",
+      "sugar",
+      "vanilla_sugar",
+      "eggs"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 1800
+    },
+    {
+     "action": "CHOP"
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 175,
+     "timerSeconds": 600
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 900
+    }
+   ]
+  },
+  {
+   "id": "cinnamon_rolls",
+   "cuisine": "AMERICAN",
+   "categories": [
+    "BREAKFAST",
+    "DESSERT",
+    "FESTIVE",
+    "VEGETARIAN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 100,
+   "cookMinutes": 25,
+   "servings": 12,
+   "equipment": [
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "flour",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "yeast",
+     "amount": 7.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "milk",
+     "amount": 250.0,
+     "unit": "ML"
+    },
+    {
+     "id": "eggs",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "sugar",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "butter",
+     "amount": 130.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cinnamon",
+     "amount": 4.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "cream_cheese",
+     "amount": 100.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "flour",
+      "yeast",
+      "milk",
+      "eggs",
+      "sugar",
+      "butter"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 3600
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "cinnamon"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 1200
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 180,
+     "timerSeconds": 1500
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "cream_cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pavlova",
+   "cuisine": "OTHER",
+   "categories": [
+    "DESSERT",
+    "FESTIVE",
+    "VEGETARIAN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 25,
+   "cookMinutes": 80,
+   "servings": 8,
+   "equipment": [
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "eggs",
+     "amount": 4.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "sugar",
+     "amount": 220.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "starch",
+     "amount": 2.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "vinegar",
+     "amount": 1.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "cream",
+     "amount": 300.0,
+     "unit": "ML"
+    },
+    {
+     "id": "berries",
+     "amount": 300.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "eggs",
+      "sugar"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "starch",
+      "vinegar"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 120,
+     "timerSeconds": 4800
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 3600
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "cream",
+      "berries"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creamy_meatballs",
+   "cuisine": "OTHER",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 25,
+   "cookMinutes": 45,
+   "servings": 5,
+   "equipment": [
+    "POT",
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "ground_beef",
+     "amount": 600.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "breadcrumbs",
+     "amount": 50.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "eggs",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "milk",
+     "amount": 250.0,
+     "unit": "ML"
+    },
+    {
+     "id": "potatoes",
+     "amount": 1000.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "butter",
+     "amount": 50.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "flour",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "broth",
+     "amount": 400.0,
+     "unit": "ML"
+    },
+    {
+     "id": "cream",
+     "amount": 100.0,
+     "unit": "ML"
+    },
+    {
+     "id": "soy_sauce",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "pickles",
+     "amount": 100.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "berries",
+     "amount": 80.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "ground_beef",
+      "onion",
+      "breadcrumbs",
+      "eggs",
+      "milk"
+     ]
+    },
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 1200,
+     "ingredients": [
+      "potatoes"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 180,
+     "timerSeconds": 720,
+     "ingredients": [
+      "butter"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 90,
+     "timerSeconds": 480,
+     "ingredients": [
+      "flour",
+      "broth",
+      "cream",
+      "soy_sauce"
+     ]
+    },
+    {
+     "action": "MIX"
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "pickles",
+      "berries"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "baked_fish",
+   "cuisine": "OTHER",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "FESTIVE",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "servings": 4,
+   "equipment": [
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "white_fish",
+     "amount": 800.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "lemon",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "garlic",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "olive_oil",
+     "amount": 3.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "paprika",
+     "amount": 1.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "dill",
+     "amount": 15.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "tomatoes",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "bread",
+     "amount": 4.0,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "lemon",
+      "garlic",
+      "dill",
+      "tomatoes",
+      "onion"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "white_fish",
+      "olive_oil",
+      "paprika"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 200,
+     "timerSeconds": 1200
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "bread"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buckwheat_meatballs",
+   "cuisine": "UKRAINIAN",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 15,
+   "cookMinutes": 35,
+   "servings": 4,
+   "equipment": [
+    "POT",
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "buckwheat",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "ground_beef",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "eggs",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "breadcrumbs",
+     "amount": 40.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sunflower_oil",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "canned_tomatoes",
+     "amount": 400.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "garlic",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "parsley",
+     "amount": 10.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 900,
+     "ingredients": [
+      "buckwheat"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "ground_beef",
+      "onion",
+      "eggs",
+      "breadcrumbs"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 180,
+     "timerSeconds": 480,
+     "ingredients": [
+      "sunflower_oil"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 900,
+     "ingredients": [
+      "canned_tomatoes",
+      "garlic"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "parsley"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pea_soup",
+   "cuisine": "OTHER",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "BUDGET",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 10,
+   "cookMinutes": 60,
+   "servings": 5,
+   "equipment": [
+    "POT",
+    "BLENDER"
+   ],
+   "ingredients": [
+    {
+     "id": "split_peas",
+     "amount": 350.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "carrot",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "garlic",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "butter",
+     "amount": 30.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "broth",
+     "amount": 1500.0,
+     "unit": "ML"
+    },
+    {
+     "id": "bay_leaf",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "parsley",
+     "amount": 10.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "olive_oil",
+     "amount": 1.0,
+     "unit": "TBSP"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "split_peas",
+      "onion",
+      "carrot",
+      "garlic"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 150,
+     "timerSeconds": 420,
+     "ingredients": [
+      "butter"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 2700,
+     "ingredients": [
+      "broth",
+      "bay_leaf"
+     ]
+    },
+    {
+     "action": "MIX"
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "parsley",
+      "olive_oil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "khachapuri",
+   "cuisine": "OTHER",
+   "categories": [
+    "BREAKFAST",
+    "DINNER",
+    "HIGH_PROTEIN",
+    "VEGETARIAN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 80,
+   "cookMinutes": 20,
+   "servings": 3,
+   "equipment": [
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "flour",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "yeast",
+     "amount": 5.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "milk",
+     "amount": 180.0,
+     "unit": "ML"
+    },
+    {
+     "id": "sugar",
+     "amount": 1.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "mozzarella",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "feta",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "eggs",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "butter",
+     "amount": 30.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "flour",
+      "yeast",
+      "milk",
+      "sugar"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 3600
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "mozzarella",
+      "feta"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 230,
+     "timerSeconds": 840
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 230,
+     "timerSeconds": 240,
+     "ingredients": [
+      "eggs"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "butter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kharcho",
+   "cuisine": "OTHER",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 15,
+   "cookMinutes": 95,
+   "servings": 5,
+   "equipment": [
+    "POT",
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "amount": 700.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "rice",
+     "amount": 100.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "tomato_paste",
+     "amount": 3.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "garlic",
+     "amount": 4.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "chili",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "walnuts",
+     "amount": 60.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sunflower_oil",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "bay_leaf",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "parsley",
+     "amount": 20.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 4200,
+     "ingredients": [
+      "beef",
+      "bay_leaf"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 150,
+     "timerSeconds": 480,
+     "ingredients": [
+      "sunflower_oil",
+      "onion",
+      "tomato_paste"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 900,
+     "ingredients": [
+      "rice",
+      "walnuts",
+      "chili"
+     ]
+    },
+    {
+     "action": "MIX",
+     "timerSeconds": 300,
+     "ingredients": [
+      "garlic",
+      "parsley"
+     ]
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "butter_chicken",
+   "cuisine": "ASIAN",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 40,
+   "cookMinutes": 35,
+   "servings": 4,
+   "equipment": [
+    "POT",
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "amount": 700.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "yogurt",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "curry_powder",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "garlic",
+     "amount": 4.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "ginger",
+     "amount": 20.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "butter",
+     "amount": 50.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "canned_tomatoes",
+     "amount": 400.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cream",
+     "amount": 150.0,
+     "unit": "ML"
+    },
+    {
+     "id": "rice",
+     "amount": 250.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "REST",
+     "timerSeconds": 1800,
+     "ingredients": [
+      "chicken_breast",
+      "yogurt",
+      "curry_powder",
+      "garlic",
+      "ginger"
+     ]
+    },
+    {
+     "action": "BOIL",
+     "temperatureC": 95,
+     "timerSeconds": 720,
+     "ingredients": [
+      "rice"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 200,
+     "timerSeconds": 360,
+     "ingredients": [
+      "butter"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 900,
+     "ingredients": [
+      "onion",
+      "canned_tomatoes"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 90,
+     "timerSeconds": 480,
+     "ingredients": [
+      "cream"
+     ]
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "pad_thai",
+   "cuisine": "ASIAN",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "servings": 2,
+   "equipment": [
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_noodles",
+     "amount": 160.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "shrimp",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "eggs",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "garlic",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "spring_onion",
+     "amount": 4.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "soy_sauce",
+     "amount": 3.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "sugar",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "lemon",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "peanuts",
+     "amount": 40.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sunflower_oil",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "chili",
+     "amount": 0.5,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "REST",
+     "timerSeconds": 900,
+     "ingredients": [
+      "rice_noodles"
+     ]
+    },
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "garlic",
+      "spring_onion",
+      "peanuts",
+      "chili",
+      "soy_sauce",
+      "sugar",
+      "lemon"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 210,
+     "timerSeconds": 180,
+     "ingredients": [
+      "sunflower_oil",
+      "shrimp"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 200,
+     "timerSeconds": 90,
+     "ingredients": [
+      "eggs"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 210,
+     "timerSeconds": 180
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "tomato_gnocchi",
+   "cuisine": "ITALIAN",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "VEGETARIAN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 35,
+   "cookMinutes": 45,
+   "servings": 4,
+   "equipment": [
+    "POT",
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "potatoes",
+     "amount": 1000.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "flour",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "eggs",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "olive_oil",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "garlic",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "canned_tomatoes",
+     "amount": 800.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "mozzarella",
+     "amount": 125.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "basil",
+     "amount": 10.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 1500,
+     "ingredients": [
+      "potatoes"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "flour",
+      "eggs"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 900,
+     "ingredients": [
+      "olive_oil",
+      "garlic",
+      "canned_tomatoes"
+     ]
+    },
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 180
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "mozzarella",
+      "basil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mac_and_cheese",
+   "cuisine": "AMERICAN",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "QUICK",
+    "BUDGET",
+    "HIGH_PROTEIN",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 5,
+   "cookMinutes": 20,
+   "servings": 4,
+   "equipment": [
+    "POT"
+   ],
+   "ingredients": [
+    {
+     "id": "pasta",
+     "amount": 350.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "butter",
+     "amount": 30.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "flour",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "milk",
+     "amount": 600.0,
+     "unit": "ML"
+    },
+    {
+     "id": "cheddar",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "mustard",
+     "amount": 1.0,
+     "unit": "TSP"
+    }
+   ],
+   "steps": [
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 540,
+     "ingredients": [
+      "pasta"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 140,
+     "timerSeconds": 120,
+     "ingredients": [
+      "butter",
+      "flour"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 90,
+     "timerSeconds": 300,
+     "ingredients": [
+      "milk"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "cheddar",
+      "mustard"
+     ]
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "waffles",
+   "cuisine": "AMERICAN",
+   "categories": [
+    "BREAKFAST",
+    "DESSERT",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "servings": 4,
+   "equipment": [],
+   "ingredients": [
+    {
+     "id": "flour",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "baking_powder",
+     "amount": 2.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "sugar",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "eggs",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "milk",
+     "amount": 350.0,
+     "unit": "ML"
+    },
+    {
+     "id": "butter",
+     "amount": 80.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "berries",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "honey",
+     "amount": 2.0,
+     "unit": "TBSP"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "flour",
+      "baking_powder",
+      "sugar"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "eggs",
+      "milk",
+      "butter"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 190,
+     "timerSeconds": 300
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "berries",
+      "honey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "falafel",
+   "cuisine": "OTHER",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "BUDGET",
+    "VEGETARIAN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 35,
+   "cookMinutes": 15,
+   "servings": 4,
+   "equipment": [
+    "BLENDER",
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "chickpeas",
+     "amount": 480.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "garlic",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "parsley",
+     "amount": 30.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cumin",
+     "amount": 2.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "flour",
+     "amount": 4.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "sunflower_oil",
+     "amount": 6.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "yogurt",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "tahini",
+     "amount": 40.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "lemon",
+     "amount": 0.5,
+     "unit": "PIECE"
+    },
+    {
+     "id": "cucumber",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "tomatoes",
+     "amount": 2.0,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "chickpeas",
+      "onion",
+      "garlic",
+      "parsley",
+      "cumin",
+      "flour"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 1200
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 175,
+     "timerSeconds": 300,
+     "ingredients": [
+      "sunflower_oil"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "yogurt",
+      "tahini",
+      "lemon"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "cucumber",
+      "tomatoes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shrimp_pasta",
+   "cuisine": "ITALIAN",
+   "categories": [
+    "DINNER",
+    "QUICK",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "servings": 3,
+   "equipment": [
+    "POT",
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "pasta",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "shrimp",
+     "amount": 350.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "butter",
+     "amount": 30.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "garlic",
+     "amount": 4.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "cream",
+     "amount": 200.0,
+     "unit": "ML"
+    },
+    {
+     "id": "parmesan",
+     "amount": 30.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "lemon",
+     "amount": 0.5,
+     "unit": "PIECE"
+    },
+    {
+     "id": "parsley",
+     "amount": 10.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 600,
+     "ingredients": [
+      "pasta"
+     ]
+    },
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "shrimp",
+      "garlic",
+      "parsley"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 190,
+     "timerSeconds": 180,
+     "ingredients": [
+      "butter"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 90,
+     "timerSeconds": 180,
+     "ingredients": [
+      "cream",
+      "parmesan"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "lemon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bruschetta",
+   "cuisine": "ITALIAN",
+   "categories": [
+    "BREAKFAST",
+    "LUNCH",
+    "QUICK",
+    "FESTIVE",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 15,
+   "cookMinutes": 5,
+   "servings": 4,
+   "equipment": [
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "bread",
+     "amount": 8.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "tomatoes",
+     "amount": 4.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "garlic",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "basil",
+     "amount": 15.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "olive_oil",
+     "amount": 3.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "cream_cheese",
+     "amount": 150.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "tomatoes",
+      "basil",
+      "olive_oil"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 200,
+     "timerSeconds": 180,
+     "ingredients": [
+      "bread"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "garlic",
+      "cream_cheese"
+     ]
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "caprese",
+   "cuisine": "ITALIAN",
+   "categories": [
+    "LUNCH",
+    "QUICK",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 10,
+   "cookMinutes": 0,
+   "servings": 2,
+   "equipment": [],
+   "ingredients": [
+    {
+     "id": "tomatoes",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "mozzarella",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "basil",
+     "amount": 15.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "olive_oil",
+     "amount": 2.0,
+     "unit": "TBSP"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "tomatoes",
+      "mozzarella"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "basil"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 300
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "olive_oil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quesadilla",
+   "cuisine": "AMERICAN",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "QUICK",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "servings": 3,
+   "equipment": [
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "tortillas",
+     "amount": 6.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "chicken_breast",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "bell_pepper",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "cumin",
+     "amount": 1.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "paprika",
+     "amount": 1.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "sunflower_oil",
+     "amount": 1.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "cheddar",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "yogurt",
+     "amount": 100.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "chicken_breast",
+      "bell_pepper",
+      "onion"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 200,
+     "timerSeconds": 480,
+     "ingredients": [
+      "sunflower_oil",
+      "cumin",
+      "paprika"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "tortillas",
+      "cheddar"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 180,
+     "timerSeconds": 240
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "yogurt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steak_peppers",
+   "cuisine": "FRENCH",
+   "categories": [
+    "DINNER",
+    "QUICK",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "servings": 2,
+   "equipment": [
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "bell_pepper",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "onion",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "olive_oil",
+     "amount": 2.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "butter",
+     "amount": 30.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "garlic",
+     "amount": 3.0,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "bell_pepper",
+      "onion",
+      "beef_steak"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 200,
+     "timerSeconds": 360,
+     "ingredients": [
+      "olive_oil"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 230,
+     "timerSeconds": 240
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 180,
+     "timerSeconds": 60,
+     "ingredients": [
+      "butter",
+      "garlic"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 300
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "beef_pho",
+   "cuisine": "ASIAN",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "servings": 4,
+   "equipment": [
+    "POT",
+    "PAN"
+   ],
+   "ingredients": [
+    {
+     "id": "onion",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "ginger",
+     "amount": 40.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "broth",
+     "amount": 2000.0,
+     "unit": "ML"
+    },
+    {
+     "id": "cinnamon",
+     "amount": 1.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "soy_sauce",
+     "amount": 4.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "rice_noodles",
+     "amount": 300.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "beef_steak",
+     "amount": 500.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "spring_onion",
+     "amount": 4.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "chili",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "lemon",
+     "amount": 1.0,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "FRY",
+     "temperatureC": 220,
+     "timerSeconds": 480,
+     "ingredients": [
+      "onion",
+      "ginger"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 2700,
+     "ingredients": [
+      "broth",
+      "cinnamon",
+      "soy_sauce"
+     ]
+    },
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "beef_steak",
+      "spring_onion",
+      "chili",
+      "lemon"
+     ]
+    },
+    {
+     "action": "BOIL",
+     "temperatureC": 100,
+     "timerSeconds": 240,
+     "ingredients": [
+      "rice_noodles"
+     ]
+    },
+    {
+     "action": "SERVE"
+    }
+   ]
+  },
+  {
+   "id": "fish_and_chips",
+   "cuisine": "OTHER",
+   "categories": [
+    "LUNCH",
+    "DINNER",
+    "HIGH_PROTEIN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 20,
+   "cookMinutes": 45,
+   "servings": 3,
+   "equipment": [
+    "PAN",
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "potatoes",
+     "amount": 800.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sunflower_oil",
+     "amount": 7.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "flour",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "baking_powder",
+     "amount": 1.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "white_fish",
+     "amount": 600.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "peas",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "lemon",
+     "amount": 1.0,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "potatoes"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 220,
+     "timerSeconds": 2400,
+     "ingredients": [
+      "sunflower_oil"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "flour",
+      "baking_powder"
+     ]
+    },
+    {
+     "action": "FRY",
+     "temperatureC": 180,
+     "timerSeconds": 480,
+     "ingredients": [
+      "white_fish"
+     ]
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "peas",
+      "lemon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lava_cake",
+   "cuisine": "FRENCH",
+   "categories": [
+    "DESSERT",
+    "FESTIVE",
+    "QUICK",
+    "VEGETARIAN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 12,
+   "cookMinutes": 12,
+   "servings": 4,
+   "equipment": [
+    "POT",
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "dark_chocolate",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "butter",
+     "amount": 100.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "eggs",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "sugar",
+     "amount": 70.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "flour",
+     "amount": 50.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cocoa",
+     "amount": 10.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "SIMMER",
+     "temperatureC": 60,
+     "timerSeconds": 300,
+     "ingredients": [
+      "dark_chocolate",
+      "butter"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "eggs",
+      "sugar"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "flour"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 220,
+     "timerSeconds": 660
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "cocoa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carrot_cake",
+   "cuisine": "AMERICAN",
+   "categories": [
+    "DESSERT",
+    "FESTIVE",
+    "VEGETARIAN"
+   ],
+   "difficulty": "MEDIUM",
+   "prepMinutes": 25,
+   "cookMinutes": 40,
+   "servings": 10,
+   "equipment": [
+    "OVEN",
+    "GRATER"
+   ],
+   "ingredients": [
+    {
+     "id": "carrot",
+     "amount": 4.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "eggs",
+     "amount": 3.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "sugar",
+     "amount": 180.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sunflower_oil",
+     "amount": 10.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "flour",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "baking_powder",
+     "amount": 2.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "cinnamon",
+     "amount": 2.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "walnuts",
+     "amount": 80.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cream_cheese",
+     "amount": 250.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "butter",
+     "amount": 60.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "honey",
+     "amount": 2.0,
+     "unit": "TBSP"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "carrot",
+      "walnuts"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "eggs",
+      "sugar",
+      "sunflower_oil",
+      "flour",
+      "baking_powder",
+      "cinnamon"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 175,
+     "timerSeconds": 2400
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 3600
+    },
+    {
+     "action": "SERVE",
+     "ingredients": [
+      "cream_cheese",
+      "butter",
+      "honey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "choc_chip_cookies",
+   "cuisine": "AMERICAN",
+   "categories": [
+    "DESSERT",
+    "BUDGET",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 15,
+   "cookMinutes": 12,
+   "servings": 10,
+   "equipment": [
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "butter",
+     "amount": 120.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sugar",
+     "amount": 150.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "eggs",
+     "amount": 1.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "vanilla_sugar",
+     "amount": 1.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "flour",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "baking_powder",
+     "amount": 1.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "dark_chocolate",
+     "amount": 150.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "butter",
+      "sugar",
+      "eggs",
+      "vanilla_sugar"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "flour",
+      "baking_powder",
+      "dark_chocolate"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 180,
+     "timerSeconds": 660
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 600
+    }
+   ]
+  },
+  {
+   "id": "blueberry_muffins",
+   "cuisine": "AMERICAN",
+   "categories": [
+    "BREAKFAST",
+    "DESSERT",
+    "BUDGET",
+    "VEGETARIAN"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "servings": 12,
+   "equipment": [
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "flour",
+     "amount": 280.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "baking_powder",
+     "amount": 3.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "sugar",
+     "amount": 140.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "eggs",
+     "amount": 2.0,
+     "unit": "PIECE"
+    },
+    {
+     "id": "yogurt",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "butter",
+     "amount": 90.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "berries",
+     "amount": 200.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "MIX",
+     "ingredients": [
+      "flour",
+      "baking_powder",
+      "sugar"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "eggs",
+      "yogurt",
+      "butter"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "berries"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 190,
+     "timerSeconds": 1320
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 600
+    }
+   ]
+  },
+  {
+   "id": "baklava",
+   "cuisine": "TURKISH",
+   "categories": [
+    "DESSERT",
+    "FESTIVE",
+    "VEGETARIAN"
+   ],
+   "difficulty": "HARD",
+   "prepMinutes": 40,
+   "cookMinutes": 45,
+   "servings": 16,
+   "equipment": [
+    "POT",
+    "OVEN"
+   ],
+   "ingredients": [
+    {
+     "id": "walnuts",
+     "amount": 350.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cinnamon",
+     "amount": 2.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "phyllo",
+     "amount": 400.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "butter",
+     "amount": 180.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "sugar",
+     "amount": 200.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "honey",
+     "amount": 5.0,
+     "unit": "TBSP"
+    },
+    {
+     "id": "lemon",
+     "amount": 0.5,
+     "unit": "PIECE"
+    }
+   ],
+   "steps": [
+    {
+     "action": "CHOP",
+     "ingredients": [
+      "walnuts",
+      "cinnamon"
+     ]
+    },
+    {
+     "action": "MIX",
+     "ingredients": [
+      "phyllo",
+      "butter"
+     ]
+    },
+    {
+     "action": "BAKE",
+     "temperatureC": 170,
+     "timerSeconds": 2400
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 95,
+     "timerSeconds": 480,
+     "ingredients": [
+      "sugar",
+      "honey",
+      "lemon"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 14400
+    }
+   ]
+  },
+  {
+   "id": "panna_cotta",
+   "cuisine": "ITALIAN",
+   "categories": [
+    "DESSERT",
+    "FESTIVE"
+   ],
+   "difficulty": "EASY",
+   "prepMinutes": 20,
+   "cookMinutes": 10,
+   "servings": 5,
+   "equipment": [
+    "POT"
+   ],
+   "ingredients": [
+    {
+     "id": "gelatin",
+     "amount": 8.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "cream",
+     "amount": 400.0,
+     "unit": "ML"
+    },
+    {
+     "id": "milk",
+     "amount": 200.0,
+     "unit": "ML"
+    },
+    {
+     "id": "sugar",
+     "amount": 60.0,
+     "unit": "GRAM"
+    },
+    {
+     "id": "vanilla_sugar",
+     "amount": 2.0,
+     "unit": "TSP"
+    },
+    {
+     "id": "berries",
+     "amount": 250.0,
+     "unit": "GRAM"
+    }
+   ],
+   "steps": [
+    {
+     "action": "REST",
+     "timerSeconds": 300,
+     "ingredients": [
+      "gelatin"
+     ]
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 75,
+     "timerSeconds": 240,
+     "ingredients": [
+      "cream",
+      "milk",
+      "sugar",
+      "vanilla_sugar"
+     ]
+    },
+    {
+     "action": "REST",
+     "timerSeconds": 14400
+    },
+    {
+     "action": "SIMMER",
+     "temperatureC": 90,
+     "timerSeconds": 300,
+     "ingredients": [
+      "berries"
+     ]
+    },
+    {
+     "action": "SERVE"
     }
    ]
   }

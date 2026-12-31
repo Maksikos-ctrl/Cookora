@@ -479,6 +479,9 @@ fun dishDrawable(model: String?): Int? = when (model) {
     "soup_red" -> R.drawable.dish_soup_red
     "soup_orange" -> R.drawable.dish_soup_orange
     "salad" -> R.drawable.dish_salad
+    "shuba" -> R.drawable.dish_shuba
+    "kholodets" -> R.drawable.dish_kholodets
+    "vinegret" -> R.drawable.dish_vinegret
     else -> null
 }
 

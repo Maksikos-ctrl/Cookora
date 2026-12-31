@@ -89,7 +89,32 @@
   "yeast": "Levadura seca de panadería",
   "coffee": "Café molido",
   "ladyfingers": "Bizcochos de soletilla",
-  "walnuts": "Nueces"
+  "walnuts": "Nueces",
+  "pickles": "Pepinillos",
+  "mayonnaise": "Mayonesa",
+  "herring": "Filetes de arenque salado",
+  "salmon_roe": "Huevas de salmón",
+  "smoked_sausage": "Salchicha ahumada",
+  "ham": "Jamón cocido",
+  "sauerkraut": "Chucrut",
+  "pork_shoulder": "Paleta de cerdo",
+  "pork_knuckle": "Codillo de cerdo",
+  "bay_leaf": "Laurel",
+  "orange": "Naranja",
+  "buckwheat": "Trigo sarraceno",
+  "white_fish": "Filetes de pescado blanco",
+  "shrimp": "Gambas peladas",
+  "rice_noodles": "Fideos de arroz",
+  "peanuts": "Cacahuetes tostados",
+  "phyllo": "Masa filo",
+  "gelatin": "Gelatina en polvo",
+  "vanilla_sugar": "Azúcar avainillado",
+  "mustard": "Mostaza",
+  "split_peas": "Guisantes secos partidos",
+  "beef_steak": "Bistec de ternera",
+  "dill": "Eneldo fresco",
+  "starch": "Almidón",
+  "vinegar": "Vinagre"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -1272,6 +1297,1197 @@
     },
     {
      "text": "Deja enfriar en el molde y corta."
+    }
+   ]
+  },
+  "olivier": {
+   "title": "Ensalada Olivier",
+   "description": "Sin ella no hay mesa de Año Nuevo.",
+   "steps": [
+    {
+     "text": "Cuece las patatas y las zanahorias con piel, déjalas enfriar y pélalas.",
+     "done": "El cuchillo entra fácilmente, pero nada se deshace."
+    },
+    {
+     "text": "Cuece los huevos y añade los guisantes los últimos 3 minutos. Enfría y pela los huevos."
+    },
+    {
+     "text": "Corta las patatas, las zanahorias, los huevos, el jamón y los pepinillos en dados del tamaño de un guisante y pica el eneldo.",
+     "tip": "Escurre bien los pepinillos o la ensalada soltará agua."
+    },
+    {
+     "text": "Mezcla todo con la mayonesa, sala y añade pimienta."
+    },
+    {
+     "text": "Deja una hora en la nevera antes de servir.",
+     "tip": "Aliña solo lo que vayas a comer hoy: sin mayonesa la ensalada dura más."
+    }
+   ]
+  },
+  "shuba": {
+   "title": "Arenque bajo abrigo",
+   "description": "Capas de arenque, verduras y remolacha brillante.",
+   "steps": [
+    {
+     "text": "Cuece la remolacha, las patatas y las zanahorias con piel, déjalas enfriar y pélalas.",
+     "tip": "Saca las patatas y las zanahorias a los 25 minutos, la remolacha necesita una hora entera."
+    },
+    {
+     "text": "Cuece los huevos hasta que estén duros, enfríalos y pélalos."
+    },
+    {
+     "text": "Quita las espinas del arenque y córtalo en dados pequeños. Pica fina la cebolla."
+    },
+    {
+     "text": "Ralla las verduras. Pon capas de patata, arenque con cebolla, zanahoria y remolacha, con mayonesa entre capa y capa."
+    },
+    {
+     "text": "Deja en la nevera al menos 4 horas para que las capas se impregnen.",
+     "tip": "Al día siguiente está aún mejor."
+    },
+    {
+     "text": "Cubre con los huevos rallados y el eneldo y sirve."
+    }
+   ]
+  },
+  "kholodets": {
+   "title": "Jolodéts",
+   "description": "Carne en gelatina clara con ajo y mostaza fuerte.",
+   "steps": [
+    {
+     "text": "Cubre el codillo y la ternera con agua fría, hierve 10 minutos, tira el agua y enjuaga la carne.",
+     "tip": "Este es el secreto de una gelatina clara."
+    },
+    {
+     "text": "Cubre con 3 litros de agua limpia y cuece muy suave 5 horas.",
+     "tip": "El agua apenas debe moverse y no hay que añadir más."
+    },
+    {
+     "text": "Añade la cebolla sin pelar, la zanahoria y el laurel, sala y cuece una hora más.",
+     "done": "La carne se separa del hueso y el caldo se pega a los dedos."
+    },
+    {
+     "text": "Deshuesa la carne, desmenúzala y mézclala con el ajo machacado. Repártela en cuencos y vierte encima el caldo colado."
+    },
+    {
+     "text": "Deja enfriar y guarda toda la noche en la nevera.",
+     "done": "La gelatina no se mueve al inclinar el cuenco."
+    },
+    {
+     "text": "Retira la grasa y sirve con la mostaza."
+    }
+   ]
+  },
+  "vinegret": {
+   "title": "Vinegret",
+   "description": "Ensalada de remolacha con chucrut y alubias.",
+   "steps": [
+    {
+     "text": "Cuece la remolacha, las patatas y las zanahorias con piel, déjalas enfriar y pélalas.",
+     "tip": "Saca las patatas y las zanahorias a los 25 minutos, la remolacha necesita una hora entera."
+    },
+    {
+     "text": "Corta la remolacha en dados y mézclala con el aceite.",
+     "tip": "El aceite retiene el jugo y las demás verduras conservan su color."
+    },
+    {
+     "text": "Corta en dados las patatas, las zanahorias, los pepinillos y la cebolla."
+    },
+    {
+     "text": "Mezcla todo con el chucrut escurrido y las alubias escurridas y sala."
+    },
+    {
+     "text": "Deja media hora en la nevera antes de servir."
+    }
+   ]
+  },
+  "herring_potatoes": {
+   "title": "Arenque con patatas y cebolla",
+   "description": "Un entrante sencillo que desaparece el primero.",
+   "steps": [
+    {
+     "text": "Pela las patatas y cuécelas en agua con sal.",
+     "done": "El cuchillo entra fácilmente."
+    },
+    {
+     "text": "Corta la cebolla en aros finos, rocíala con el vinagre, añade una pizca de azúcar y deja marinar."
+    },
+    {
+     "text": "Quita las espinas del arenque y córtalo en lonchas. Pica el eneldo."
+    },
+    {
+     "text": "Coloca las patatas calientes, el arenque y la cebolla, riega con el aceite y espolvorea el eneldo."
+    }
+   ]
+  },
+  "caviar_blini": {
+   "title": "Blinis con huevas de salmón",
+   "description": "Tortitas esponjosas de levadura con nata agria.",
+   "steps": [
+    {
+     "text": "Bate la harina, la levadura, la leche templada, los huevos, el azúcar y una pizca de sal hasta tener una masa lisa."
+    },
+    {
+     "text": "Tapa y deja una hora en un lugar cálido.",
+     "done": "La masa ha subido y está llena de burbujas."
+    },
+    {
+     "text": "Unta una sartén caliente con mantequilla y vierte una capa fina de masa. No remuevas la masa del cuenco.",
+     "done": "La superficie está seca y llena de agujeros."
+    },
+    {
+     "text": "Dales la vuelta y dóralas un momento. Repite con el resto de la masa."
+    },
+    {
+     "text": "Sirve templado con la nata agria y las huevas.",
+     "tip": "Saca las huevas de la nevera justo antes de servir."
+    }
+   ]
+  },
+  "pelmeni": {
+   "title": "Pelmeni caseros",
+   "description": "Empanadillas jugosas que es más divertido hacer en familia.",
+   "steps": [
+    {
+     "text": "Amasa la harina, el huevo, una cucharadita de sal y unos 200 ml de agua hasta tener una masa firme. Tapa y deja reposar 30 minutos."
+    },
+    {
+     "text": "Mezcla la carne picada con la cebolla rallada, el ajo machacado, sal, pimienta y 80 ml de agua helada.",
+     "tip": "El agua helada hace que el relleno quede jugoso."
+    },
+    {
+     "text": "Estira la masa, corta círculos de 5 cm, pon un poco de relleno, dobla por la mitad y une las puntas.",
+     "tip": "Congela los que sobren en una tabla enharinada y cuécelos sin descongelar."
+    },
+    {
+     "text": "Cuece por tandas en agua con sal y el laurel.",
+     "done": "Llevan flotando de 4 a 5 minutos y la carne ya no está rosada."
+    },
+    {
+     "text": "Mezcla con la mantequilla y sirve con la nata agria."
+    }
+   ]
+  },
+  "solyanka": {
+   "title": "Solianka",
+   "description": "Sopa intensa y ácida con embutido y limón.",
+   "steps": [
+    {
+     "text": "Cubre la ternera con 2 litros de agua, añade el laurel y cuece a fuego suave."
+    },
+    {
+     "text": "Sofríe en el aceite las cebollas y los pepinillos en dados e incorpora el tomate concentrado."
+    },
+    {
+     "text": "Corta la salchicha y el jamón y dóralos en la sartén."
+    },
+    {
+     "text": "Saca la ternera, córtala y devuélvela a la olla con todo lo de la sartén y las aceitunas. Cuece a fuego suave.",
+     "tip": "Prueba antes de salar: los pepinillos y la salchicha ya llevan sal.",
+     "done": "La ternera está tierna."
+    },
+    {
+     "text": "Sirve con una rodaja de limón y una cucharada de nata agria."
+    }
+   ]
+  },
+  "kapustnica": {
+   "title": "Kapustnica navideña",
+   "description": "Sopa eslovaca de Navidad con chucrut, salchicha y setas.",
+   "steps": [
+    {
+     "text": "Corta el cerdo en dados, la salchicha y los champiñones en láminas y pica la cebolla y el ajo."
+    },
+    {
+     "text": "Sofríe la salchicha con la cebolla en una olla, añade el cerdo y dóralo.",
+     "tip": "La salchicha suelta bastante grasa, no hace falta aceite."
+    },
+    {
+     "text": "Añade el ajo, el pimentón, el chucrut, el laurel y 1,5 litros de agua y cuece a fuego suave."
+    },
+    {
+     "text": "Añade los champiñones y sigue cociendo.",
+     "done": "El cerdo se deshace con la cuchara."
+    },
+    {
+     "text": "Sirve con la nata agria.",
+     "tip": "Recalentada al día siguiente está aún mejor."
+    }
+   ]
+  },
+  "plov": {
+   "title": "Plov",
+   "description": "Arroz dorado con ternera, zanahoria y ajo entero.",
+   "steps": [
+    {
+     "text": "Corta la ternera en dados grandes, las zanahorias en bastones gruesos y las cebollas en aros. Lava el arroz hasta que el agua salga clara."
+    },
+    {
+     "text": "Calienta el aceite en una olla pesada, dora la ternera y añade las cebollas y las zanahorias."
+    },
+    {
+     "text": "Añade el comino, sal y agua hasta cubrir la carne y guisa con tapa.",
+     "done": "La ternera está tierna."
+    },
+    {
+     "text": "Extiende el arroz por encima sin remover, vierte agua caliente 1,5 cm por encima y hunde el ajo sin pelar. Cuece sin tapa.",
+     "done": "El agua se ha absorbido."
+    },
+    {
+     "text": "Retira del fuego, cubre con un paño y la tapa y deja reposar.",
+     "tip": "No remuevas el arroz hasta servir."
+    },
+    {
+     "text": "Mezcla con cuidado de abajo arriba y sirve."
+    }
+   ]
+  },
+  "beef_stroganoff": {
+   "title": "Ternera Stroganoff",
+   "description": "Tiras tiernas de ternera en salsa cremosa de champiñones.",
+   "steps": [
+    {
+     "text": "Corta la ternera en tiras finas contra la fibra. Lamina los champiñones y la cebolla y pica el perejil."
+    },
+    {
+     "text": "Cuece la pasta en agua con sal y escúrrela."
+    },
+    {
+     "text": "Dora la ternera por tandas en la mitad de la mantequilla y resérvala.",
+     "tip": "Si llenas demasiado la sartén, la carne se cuece en vez de dorarse."
+    },
+    {
+     "text": "Sofríe la cebolla y los champiñones en el resto de la mantequilla.",
+     "done": "El líquido se ha evaporado y los champiñones están dorados."
+    },
+    {
+     "text": "Incorpora la harina, el caldo, la mostaza y la nata agria, devuelve la ternera y calienta.",
+     "tip": "No dejes que hierva o la nata se cortará."
+    },
+    {
+     "text": "Sirve con la pasta y el perejil."
+    }
+   ]
+  },
+  "medovik": {
+   "title": "Medovik, tarta de miel",
+   "description": "Capas finas de miel con crema de nata agria.",
+   "steps": [
+    {
+     "text": "Derrite la miel, la mantequilla y la mitad del azúcar al baño maría."
+    },
+    {
+     "text": "Retira del fuego y deja templar unos minutos. Incorpora rápido los huevos y después la levadura química y la harina.",
+     "done": "La masa es blanda y algo pegajosa."
+    },
+    {
+     "text": "Envuelve y enfría media hora."
+    },
+    {
+     "text": "Divide la masa en 8 partes, estira círculos finos y hornéalos de uno en uno.",
+     "done": "Bien dorados en unos 5 minutos. Recórtalos calientes y guarda las migas."
+    },
+    {
+     "text": "Bate la nata agria fría con el resto del azúcar y el azúcar avainillado. Unta las capas y apílalas."
+    },
+    {
+     "text": "Cubre con las migas y deja toda la noche en la nevera.",
+     "tip": "Las capas no se ablandan hasta pasadas 8 horas."
+    }
+   ]
+  },
+  "gingerbread": {
+   "title": "Galletas de jengibre navideñas",
+   "description": "Galletas especiadas que perfuman toda la casa.",
+   "steps": [
+    {
+     "text": "Calienta la miel, la mantequilla y el azúcar hasta que se fundan y deja templar 10 minutos."
+    },
+    {
+     "text": "Incorpora la harina, el jengibre rallado, la canela, la levadura química y el huevo.",
+     "done": "La masa es lisa y blanda."
+    },
+    {
+     "text": "Envuelve y enfría una hora."
+    },
+    {
+     "text": "Estira a 5 mm, corta figuras y hornea.",
+     "done": "Los bordes apenas se doran. El centro se endurece al enfriarse."
+    },
+    {
+     "text": "Deja enfriar y decora.",
+     "tip": "En una lata duran hasta 3 semanas y con el tiempo se ablandan."
+    }
+   ]
+  },
+  "stuffed_eggs": {
+   "title": "Huevos rellenos",
+   "description": "Un entrante rápido con lo que siempre hay en la nevera.",
+   "steps": [
+    {
+     "text": "Cuece los huevos hasta que estén duros y enfríalos en agua fría.",
+     "tip": "Los huevos de una semana se pelan mejor que los muy frescos."
+    },
+    {
+     "text": "Pélalos, córtalos a lo largo y saca las yemas."
+    },
+    {
+     "text": "Machaca las yemas con la mayonesa, la mostaza y una pizca de sal.",
+     "done": "El relleno es liso y mantiene la forma."
+    },
+    {
+     "text": "Rellena las claras y espolvorea pimentón."
+    }
+   ]
+  },
+  "roast_pork": {
+   "title": "Asado de cerdo con ajo",
+   "description": "Un asado de fiesta que también está rico frío.",
+   "steps": [
+    {
+     "text": "Seca el cerdo, hazle cortes profundos por todos lados y mete láminas de ajo. Frótalo con sal y pimienta."
+    },
+    {
+     "text": "Mezcla la mostaza, la miel y el pimentón y unta la carne.",
+     "tip": "Si tienes tiempo, déjala toda la noche en la nevera."
+    },
+    {
+     "text": "Ponla en una fuente con un vaso de agua, tapa y hornea."
+    },
+    {
+     "text": "Destapa, añade trozos de zanahoria y patata, el aceite y sal y sigue horneando.",
+     "done": "75 °C en el centro, corteza dorada."
+    },
+    {
+     "text": "Saca la carne, cúbrela y deja que repose.",
+     "tip": "Así el jugo se queda dentro."
+    },
+    {
+     "text": "Corta y sirve con las verduras y el jugo de la fuente."
+    }
+   ]
+  },
+  "onion_soup": {
+   "title": "Sopa de cebolla gratinada",
+   "description": "Cebolla dulce y caramelizada bajo una costra de queso.",
+   "steps": [
+    {
+     "text": "Corta las cebollas en juliana fina."
+    },
+    {
+     "text": "Cocínalas despacio en la mantequilla con el azúcar y una pizca de sal, removiendo a menudo.",
+     "tip": "La paciencia es la clave: a fuego fuerte la cebolla se quema en vez de endulzarse.",
+     "done": "La cebolla está blanda y muy dorada."
+    },
+    {
+     "text": "Incorpora la harina, vierte el caldo, añade el laurel y cuece a fuego suave."
+    },
+    {
+     "text": "Reparte en cuencos aptos para horno, cubre con el pan y el cheddar rallado y gratina.",
+     "done": "El queso burbujea y está dorado."
+    },
+    {
+     "text": "Añade pimienta y sirve con cuidado, los cuencos queman."
+    }
+   ]
+  },
+  "potato_gratin": {
+   "title": "Gratén de patatas",
+   "description": "Láminas finas de patata en crema de ajo.",
+   "steps": [
+    {
+     "text": "Pela las patatas y córtalas en láminas de 3 mm.",
+     "tip": "No las laves: el almidón espesa la salsa."
+    },
+    {
+     "text": "Calienta la nata, la leche, el ajo machacado y sal, añade las patatas y cuece a fuego suave."
+    },
+    {
+     "text": "Unta una fuente con mantequilla, pon las patatas con la nata y espolvorea cheddar rallado."
+    },
+    {
+     "text": "Hornea.",
+     "done": "La superficie está dorada y el cuchillo entra fácilmente."
+    },
+    {
+     "text": "Deja reposar 10 minutos para que la salsa espese."
+    }
+   ]
+  },
+  "shepherds_pie": {
+   "title": "Pastel de carne con puré",
+   "description": "Carne picada jugosa bajo una capa de puré dorado.",
+   "steps": [
+    {
+     "text": "Pela las patatas, cuécelas en agua con sal y escúrrelas."
+    },
+    {
+     "text": "Dora la carne en una sartén seca y añade la cebolla y las zanahorias en dados.",
+     "done": "La carne ya no está rosada."
+    },
+    {
+     "text": "Incorpora el tomate concentrado, el caldo y los guisantes y deja que espese."
+    },
+    {
+     "text": "Machaca las patatas con la mantequilla y la leche caliente."
+    },
+    {
+     "text": "Pon el relleno en una fuente, cubre con el puré, espolvorea el cheddar y hornea.",
+     "tip": "Haz surcos con un tenedor: quedarán crujientes.",
+     "done": "La superficie está dorada y los bordes burbujean."
+    },
+    {
+     "text": "Deja reposar unos minutos y sirve."
+    }
+   ]
+  },
+  "beef_stew": {
+   "title": "Guiso de ternera de invierno",
+   "description": "Un guiso lento para una noche fría.",
+   "steps": [
+    {
+     "text": "Corta la ternera en dados grandes y pásalos por harina con sal. Corta las verduras."
+    },
+    {
+     "text": "Dora la ternera en el aceite por tandas y resérvala.",
+     "tip": "Lo tostado del fondo da sabor al guiso."
+    },
+    {
+     "text": "En la misma olla, ablanda las cebollas y las zanahorias y añade el ajo y el tomate concentrado."
+    },
+    {
+     "text": "Devuelve la ternera, añade el caldo y el laurel y guisa con tapa."
+    },
+    {
+     "text": "Añade las patatas y sigue guisando.",
+     "done": "La ternera se deshace con el tenedor."
+    },
+    {
+     "text": "Sala y sirve con el perejil."
+    }
+   ]
+  },
+  "hot_chocolate": {
+   "title": "Chocolate caliente espeso",
+   "description": "Chocolate de verdad fundido en leche caliente.",
+   "steps": [
+    {
+     "text": "Pica fino el chocolate."
+    },
+    {
+     "text": "Calienta la leche con el cacao, el azúcar y la canela, batiendo con varillas.",
+     "tip": "La leche no debe hervir."
+    },
+    {
+     "text": "Retira del fuego e incorpora el chocolate.",
+     "done": "La bebida es lisa y brillante."
+    },
+    {
+     "text": "Monta la nata, ponla encima y sirve."
+    }
+   ]
+  },
+  "winter_punch": {
+   "title": "Ponche especiado de frutos rojos",
+   "description": "Bebida caliente sin alcohol con naranja y canela.",
+   "steps": [
+    {
+     "text": "Lava bien las naranjas y la manzana y córtalas en rodajas. Corta el jengibre en láminas."
+    },
+    {
+     "text": "Cubre los frutos rojos, la mitad de las naranjas, la manzana, el jengibre y la canela con 1 litro de agua y cuece a fuego suave.",
+     "done": "Los frutos se han abierto y la bebida es roja oscura."
+    },
+    {
+     "text": "Retira del fuego y deja infusionar con tapa."
+    },
+    {
+     "text": "Cuela, incorpora la miel y sirve caliente con el resto de la naranja.",
+     "tip": "Añade la miel al final y a tu gusto, porque los frutos rojos pueden ser ácidos."
+    }
+   ]
+  },
+  "baked_apples": {
+   "title": "Manzanas asadas con nueces",
+   "description": "Manzanas tiernas con miel y relleno crujiente.",
+   "steps": [
+    {
+     "text": "Quita el corazón de las manzanas sin romper la base. Pica las nueces.",
+     "tip": "Las manzanas firmes y ácidas son las que mejor mantienen la forma."
+    },
+    {
+     "text": "Mezcla las nueces con la miel, la canela y la mantequilla blanda y rellena las manzanas."
+    },
+    {
+     "text": "Ponlas en una fuente con un poco de agua y hornea.",
+     "done": "La piel se ha abierto y las manzanas están blandas."
+    },
+    {
+     "text": "Sirve templado con el jugo de la fuente."
+    }
+   ]
+  },
+  "butter_cookies": {
+   "title": "Galletas de mantequilla navideñas",
+   "description": "Estrellas quebradizas que se deshacen en la boca.",
+   "steps": [
+    {
+     "text": "Deshaz la mantequilla en la harina, añade el azúcar, el azúcar avainillado y el huevo y une rápido la masa."
+    },
+    {
+     "text": "Envuelve y enfría media hora."
+    },
+    {
+     "text": "Estira a 4 mm y corta estrellas y círculos.",
+     "tip": "Moja el cortador en harina y no se pegará nada."
+    },
+    {
+     "text": "Hornea.",
+     "done": "Los bordes están dorados claros."
+    },
+    {
+     "text": "Deja enfriar en la bandeja.",
+     "tip": "Las galletas calientes son frágiles, no las muevas enseguida."
+    }
+   ]
+  },
+  "cinnamon_rolls": {
+   "title": "Rollos de canela",
+   "description": "Bollos tiernos con relleno meloso de canela.",
+   "steps": [
+    {
+     "text": "Amasa 10 minutos la harina, la levadura, la leche templada, el huevo, un tercio del azúcar, una pizca de sal y 60 g de mantequilla.",
+     "done": "La masa es lisa y no se pega a las manos."
+    },
+    {
+     "text": "Tapa y deja una hora en un lugar cálido.",
+     "done": "La masa ha doblado su volumen."
+    },
+    {
+     "text": "Estira un rectángulo, unta el resto de la mantequilla blanda, espolvorea el resto del azúcar y la canela. Enrolla y corta en 12 trozos.",
+     "tip": "Corta con un hilo fuerte y mantendrán la forma."
+    },
+    {
+     "text": "Colócalos en un molde con espacio entre ellos y deja que suban."
+    },
+    {
+     "text": "Hornea.",
+     "done": "La superficie está bien dorada."
+    },
+    {
+     "text": "Unta los rollos templados con el queso crema."
+    }
+   ]
+  },
+  "pavlova": {
+   "title": "Pavlova con frutos rojos",
+   "description": "Merengue crujiente, centro tierno y una nube de nata.",
+   "steps": [
+    {
+     "text": "Monta las claras con una pizca de sal añadiendo el azúcar a cucharadas.",
+     "tip": "Ni una gota de yema o las claras no montarán.",
+     "done": "El merengue brilla y forma picos firmes."
+    },
+    {
+     "text": "Incorpora con cuidado el almidón y el vinagre."
+    },
+    {
+     "text": "Extiende un círculo de 20 cm sobre papel de horno y hornea.",
+     "done": "Por fuera está seco y claro."
+    },
+    {
+     "text": "Apaga el horno y deja enfriar el merengue dentro una hora.",
+     "tip": "Si se enfría demasiado rápido, se agrieta."
+    },
+    {
+     "text": "Justo antes de servir, cubre con la nata montada y los frutos rojos."
+    }
+   ]
+  },
+  "creamy_meatballs": {
+   "title": "Albóndigas con puré y salsa de nata",
+   "description": "Un plato casero al estilo sueco con frutos rojos.",
+   "steps": [
+    {
+     "text": "Mezcla la carne picada, la cebolla rallada, el pan rallado, el huevo, 50 ml de leche y sal. Forma bolitas con las manos mojadas."
+    },
+    {
+     "text": "Pela las patatas, cuécelas en agua con sal y escúrrelas."
+    },
+    {
+     "text": "Dora las albóndigas en la mitad de la mantequilla, girándolas, y resérvalas.",
+     "done": "71 °C en el centro."
+    },
+    {
+     "text": "En la misma sartén, deslíe la harina, vierte el caldo, la nata y la salsa de soja y cuece a fuego suave. Devuelve las albóndigas.",
+     "done": "La salsa cubre la cuchara."
+    },
+    {
+     "text": "Machaca las patatas con el resto de la mantequilla y la leche caliente."
+    },
+    {
+     "text": "Sirve con rodajas de pepinillo y frutos rojos."
+    }
+   ]
+  },
+  "baked_fish": {
+   "title": "Pescado al horno con limón y eneldo",
+   "description": "Un plato ligero en 40 minutos.",
+   "steps": [
+    {
+     "text": "Corta los limones, los tomates y la cebolla en rodajas y pica el ajo y el eneldo."
+    },
+    {
+     "text": "Seca el pescado y frótalo con el aceite, el ajo, el eneldo, el pimentón y sal.",
+     "tip": "Pasa los dedos por los filetes para encontrar espinas."
+    },
+    {
+     "text": "Pon el pescado sobre las rodajas de limón y hornea.",
+     "done": "63 °C por dentro, se separa fácilmente en láminas."
+    },
+    {
+     "text": "Sirve con los tomates, la cebolla y el pan."
+    }
+   ]
+  },
+  "buckwheat_meatballs": {
+   "title": "Trigo sarraceno con albóndigas",
+   "description": "Un plato casero con salsa de tomate.",
+   "steps": [
+    {
+     "text": "Enjuaga el trigo sarraceno, cúbrelo con el doble de agua, sala y cuece con tapa a fuego suave.",
+     "done": "El agua se ha absorbido y el grano queda suelto."
+    },
+    {
+     "text": "Mezcla la carne picada, la cebolla rallada, el huevo, el pan rallado y sal y forma bolitas."
+    },
+    {
+     "text": "Dora las albóndigas en el aceite por todos lados."
+    },
+    {
+     "text": "Añade los tomates y el ajo machacado y guisa.",
+     "done": "71 °C en el centro, la salsa está espesa."
+    },
+    {
+     "text": "Sirve con el trigo sarraceno y el perejil."
+    }
+   ]
+  },
+  "pea_soup": {
+   "title": "Crema de guisantes secos",
+   "description": "Espesa, reconfortante y muy barata.",
+   "steps": [
+    {
+     "text": "Enjuaga los guisantes. Corta la cebolla y las zanahorias en dados y pica el ajo.",
+     "tip": "Si los remojas unas horas, se cuecen antes."
+    },
+    {
+     "text": "Ablanda las verduras en la mantequilla."
+    },
+    {
+     "text": "Añade los guisantes, el caldo y el laurel, cuece a fuego suave y retira la espuma.",
+     "done": "Los guisantes se deshacen."
+    },
+    {
+     "text": "Saca el laurel, tritura hasta que quede fina y sala.",
+     "tip": "Sala al final: en agua salada los guisantes tardan más en ablandarse."
+    },
+    {
+     "text": "Sirve con el perejil y unas gotas de aceite."
+    }
+   ]
+  },
+  "khachapuri": {
+   "title": "Jachapuri de Ayaria",
+   "description": "Una barca de pan con queso fundido y yema.",
+   "steps": [
+    {
+     "text": "Amasa 10 minutos la harina, la levadura, la leche templada, el azúcar y una pizca de sal.",
+     "done": "La masa es blanda y elástica."
+    },
+    {
+     "text": "Tapa y deja una hora en un lugar cálido.",
+     "done": "La masa ha doblado su volumen."
+    },
+    {
+     "text": "Mezcla la mozzarella rallada y el feta desmenuzado. Forma 3 barcas y rellénalas de queso."
+    },
+    {
+     "text": "Hornea sobre una bandeja caliente.",
+     "done": "Los bordes están dorados y el queso se ha fundido."
+    },
+    {
+     "text": "Haz un hueco en cada barca, casca dentro un huevo y vuelve a hornear.",
+     "done": "La clara ha cuajado. Déjalo más si prefieres la yema firme."
+    },
+    {
+     "text": "Añade la mantequilla y sirve caliente.",
+     "tip": "Arranca los bordes y mójalos en el queso."
+    }
+   ]
+  },
+  "kharcho": {
+   "title": "Jarchó",
+   "description": "Sopa georgiana de ternera con arroz y nueces.",
+   "steps": [
+    {
+     "text": "Cubre la ternera con 2 litros de agua, añade el laurel y cuece a fuego suave.",
+     "tip": "Retira la espuma y el caldo quedará claro."
+    },
+    {
+     "text": "Ablanda las cebollas en dados en el aceite e incorpora el tomate concentrado."
+    },
+    {
+     "text": "Corta la ternera y devuélvela a la olla con las cebollas, el arroz, las nueces molidas y el chile picado. Cuece a fuego suave.",
+     "done": "El arroz y la ternera están tiernos."
+    },
+    {
+     "text": "Retira del fuego, añade el ajo machacado y el perejil picado y deja reposar con tapa."
+    },
+    {
+     "text": "Sala, añade pimienta y sirve."
+    }
+   ]
+  },
+  "butter_chicken": {
+   "title": "Pollo a la mantequilla",
+   "description": "Pollo tierno en salsa cremosa de tomate.",
+   "steps": [
+    {
+     "text": "Corta el pollo en dados y mézclalo con el yogur, el curri, la mitad del ajo y el jengibre rallado. Enfría 30 minutos.",
+     "tip": "Después de tocar pollo crudo, lávate las manos y lava el cuchillo y la tabla."
+    },
+    {
+     "text": "Enjuaga el arroz, cúbrelo con el doble de agua y cuece con tapa a fuego suave."
+    },
+    {
+     "text": "Dora el pollo en la mitad de la mantequilla y resérvalo."
+    },
+    {
+     "text": "En la misma sartén, ablanda la cebolla en dados y el resto del ajo, añade los tomates y cuece a fuego suave."
+    },
+    {
+     "text": "Añade la nata, el resto de la mantequilla y el pollo y cuece a fuego suave.",
+     "done": "74 °C dentro del pollo, salsa sedosa."
+    },
+    {
+     "text": "Sala y sirve con el arroz."
+    }
+   ]
+  },
+  "pad_thai": {
+   "title": "Pad thai con gambas",
+   "description": "Fideos dulces, ácidos y salados con cacahuetes.",
+   "steps": [
+    {
+     "text": "Remoja los fideos en agua caliente y escúrrelos.",
+     "done": "Se doblan, pero siguen firmes en el centro."
+    },
+    {
+     "text": "Pica el ajo, las cebolletas, los cacahuetes y el chile. Mezcla la salsa de soja con el azúcar y el zumo de medio limón."
+    },
+    {
+     "text": "Saltea las gambas con el ajo en el aceite a fuego fuerte.",
+     "done": "Las gambas están rosadas y curvadas."
+    },
+    {
+     "text": "Apártalas a un lado, casca los huevos y revuélvelos."
+    },
+    {
+     "text": "Añade los fideos, la salsa y las cebolletas y saltea rápido.",
+     "tip": "¿Muy seco? Añade una cucharada de agua."
+    },
+    {
+     "text": "Sirve con los cacahuetes, el chile y el limón."
+    }
+   ]
+  },
+  "tomato_gnocchi": {
+   "title": "Ñoquis con salsa de tomate",
+   "description": "Bocaditos caseros de patata, ligeros como nubes.",
+   "steps": [
+    {
+     "text": "Cuece las patatas con piel, pélalas calientes y machácalas.",
+     "tip": "Las patatas harinosas necesitan menos harina y los ñoquis quedan ligeros."
+    },
+    {
+     "text": "Mezcla rápido con la harina, el huevo y sal, haz rollos y corta trozos de 2 cm."
+    },
+    {
+     "text": "Calienta el ajo picado en el aceite, añade los tomates y cuece a fuego suave.",
+     "done": "La salsa está espesa."
+    },
+    {
+     "text": "Cuece los ñoquis por tandas en agua con sal.",
+     "done": "Flotan en la superficie."
+    },
+    {
+     "text": "Mezcla con la salsa y añade la mozzarella en trozos y la albahaca."
+    }
+   ]
+  },
+  "mac_and_cheese": {
+   "title": "Macarrones con queso",
+   "description": "Pasta cremosa lista en 25 minutos.",
+   "steps": [
+    {
+     "text": "Cuece la pasta en agua con sal y escúrrela."
+    },
+    {
+     "text": "Derrite la mantequilla, incorpora la harina y cocina 2 minutos."
+    },
+    {
+     "text": "Vierte la leche poco a poco, batiendo, y cuece a fuego suave.",
+     "done": "La salsa cubre la cuchara."
+    },
+    {
+     "text": "Retira del fuego e incorpora el cheddar rallado y la mostaza.",
+     "tip": "Si la salsa hierve, el queso queda granuloso."
+    },
+    {
+     "text": "Mezcla con la pasta y sirve enseguida."
+    }
+   ]
+  },
+  "waffles": {
+   "title": "Gofres crujientes",
+   "description": "Dorados por fuera, esponjosos por dentro. Necesitas una gofrera.",
+   "steps": [
+    {
+     "text": "Mezcla la harina, la levadura química, el azúcar y una pizca de sal."
+    },
+    {
+     "text": "Añade los huevos, la leche y la mantequilla derretida y mezcla un momento.",
+     "tip": "Unos grumos no importan: si bates demasiado, los gofres quedan duros."
+    },
+    {
+     "text": "Calienta la gofrera y cocina por tandas, unos 5 minutos cada una.",
+     "done": "Los gofres están dorados y ya no sueltan vapor."
+    },
+    {
+     "text": "Sirve enseguida con los frutos rojos y la miel."
+    }
+   ]
+  },
+  "falafel": {
+   "title": "Falafel con salsa de tahini",
+   "description": "Bolitas crujientes de garbanzos con verduras frescas.",
+   "steps": [
+    {
+     "text": "Seca bien los garbanzos y tritúralos sin afinar con la cebolla, el ajo, el perejil, el comino, la harina y sal.",
+     "tip": "Con garbanzos húmedos el falafel se deshace, así que sécalos con un paño."
+    },
+    {
+     "text": "Enfría 20 minutos y forma bolitas."
+    },
+    {
+     "text": "Fríe por tandas en aceite caliente, girándolas.",
+     "done": "Muy dorados y crujientes por todos lados."
+    },
+    {
+     "text": "Mezcla el yogur con el tahini, el zumo de limón y sal."
+    },
+    {
+     "text": "Sirve con la salsa y rodajas de pepino y tomate."
+    }
+   ]
+  },
+  "shrimp_pasta": {
+   "title": "Pasta cremosa con gambas",
+   "description": "Una cena de restaurante en 25 minutos.",
+   "steps": [
+    {
+     "text": "Cuece la pasta en agua con sal y guarda una taza del agua."
+    },
+    {
+     "text": "Seca las gambas y pica el ajo y el perejil."
+    },
+    {
+     "text": "Saltea las gambas en la mantequilla y añade el ajo el último minuto.",
+     "tip": "Si se pasan, quedan gomosas.",
+     "done": "Las gambas están rosadas y curvadas."
+    },
+    {
+     "text": "Vierte la nata, añade el parmesano y calienta."
+    },
+    {
+     "text": "Mezcla con la pasta y un poco del agua, y sirve con el perejil y el zumo de limón."
+    }
+   ]
+  },
+  "bruschetta": {
+   "title": "Bruschetta de tomate",
+   "description": "Pan crujiente con tomates jugosos y albahaca.",
+   "steps": [
+    {
+     "text": "Corta los tomates en dados, trocea la albahaca y mezcla con dos tercios del aceite y sal.",
+     "tip": "Escurre el jugo sobrante y el pan seguirá crujiente."
+    },
+    {
+     "text": "Unta el pan con el resto del aceite y tuéstalo en la sartén por ambos lados."
+    },
+    {
+     "text": "Frota el pan caliente con el ajo y úntalo con el queso crema."
+    },
+    {
+     "text": "Pon encima los tomates y sirve enseguida."
+    }
+   ]
+  },
+  "caprese": {
+   "title": "Ensalada Caprese",
+   "description": "Tres ingredientes con los colores de Italia.",
+   "steps": [
+    {
+     "text": "Corta los tomates y la mozzarella en rodajas del mismo grosor."
+    },
+    {
+     "text": "Colócalos alternados en un plato, con hojas de albahaca entre ellos."
+    },
+    {
+     "text": "Deja reposar 5 minutos a temperatura ambiente.",
+     "tip": "Los tomates fríos casi no saben a nada."
+    },
+    {
+     "text": "Riega con el aceite, sala y añade pimienta."
+    }
+   ]
+  },
+  "quesadilla": {
+   "title": "Quesadillas de pollo",
+   "description": "Tortillas crujientes con pollo y queso fundido.",
+   "steps": [
+    {
+     "text": "Corta el pollo, el pimiento y la cebolla en tiras finas.",
+     "tip": "Usa una tabla aparte para el pollo crudo."
+    },
+    {
+     "text": "Saltea en el aceite con el comino, el pimentón y sal.",
+     "done": "El pollo está blanco por dentro, sin nada rosado."
+    },
+    {
+     "text": "Reparte el relleno y el cheddar rallado sobre la mitad de cada tortilla y dobla."
+    },
+    {
+     "text": "Tuesta en una sartén seca por ambos lados.",
+     "done": "La tortilla está crujiente y el queso se ha fundido."
+    },
+    {
+     "text": "Corta en triángulos y sirve con el yogur."
+    }
+   ]
+  },
+  "steak_peppers": {
+   "title": "Bistec con pimientos",
+   "description": "Costra por fuera, jugo por dentro y verduras dulces.",
+   "steps": [
+    {
+     "text": "Corta los pimientos y la cebolla. Seca el bistec y sálalo.",
+     "tip": "Saca el bistec de la nevera 30 minutos antes de cocinarlo."
+    },
+    {
+     "text": "Saltea las verduras en la mitad del aceite y resérvalas.",
+     "done": "Blandas y con los bordes dorados."
+    },
+    {
+     "text": "Dora el bistec en el resto del aceite a fuego muy fuerte, 2 minutos por lado."
+    },
+    {
+     "text": "Baja el fuego, añade la mantequilla y el ajo machacado y baña la carne.",
+     "done": "57 °C en el centro es poco hecho, 71 °C es muy hecho."
+    },
+    {
+     "text": "Deja reposar el bistec."
+    },
+    {
+     "text": "Corta contra la fibra y sirve con las verduras."
+    }
+   ]
+  },
+  "beef_pho": {
+   "title": "Pho de ternera",
+   "description": "Caldo vietnamita aromático con fideos de arroz.",
+   "steps": [
+    {
+     "text": "Parte la cebolla y el jengibre por la mitad y tuéstalos en una sartén seca.",
+     "done": "Las caras cortadas están casi negras."
+    },
+    {
+     "text": "Ponlos en el caldo con la canela y la salsa de soja y cuece a fuego suave."
+    },
+    {
+     "text": "Corta la ternera lo más fina posible, y las cebolletas, el chile y el limón en rodajas.",
+     "tip": "Mete la ternera 20 minutos en el congelador y se cortará fina como el papel."
+    },
+    {
+     "text": "Cuece los fideos, escúrrelos y repártelos en cuencos."
+    },
+    {
+     "text": "Pon encima la ternera y vierte el caldo hirviendo colado. Sirve con las cebolletas, el chile y el limón.",
+     "done": "La ternera ha pasado de roja a gris."
+    }
+   ]
+  },
+  "fish_and_chips": {
+   "title": "Pescado con patatas a la inglesa",
+   "description": "Rebozado crujiente y patatas gruesas al horno.",
+   "steps": [
+    {
+     "text": "Corta las patatas en bastones gruesos, enjuágalas y sécalas."
+    },
+    {
+     "text": "Mezcla con 2 cucharadas de aceite y sal y hornea, dándoles la vuelta una vez.",
+     "done": "Doradas y crujientes."
+    },
+    {
+     "text": "Bate la harina, la levadura química y sal con 200 ml de agua con gas muy fría.",
+     "tip": "Cuanto más fría la masa, más crujiente el rebozado."
+    },
+    {
+     "text": "Pasa el pescado por la masa y fríelo en el resto del aceite caliente, dándole la vuelta.",
+     "done": "La corteza está dorada y el pescado se separa fácilmente."
+    },
+    {
+     "text": "Cuece los guisantes 3 minutos y sirve con el pescado, las patatas y el limón."
+    }
+   ]
+  },
+  "lava_cake": {
+   "title": "Coulant de chocolate",
+   "description": "Bizcochito caliente con el centro líquido.",
+   "steps": [
+    {
+     "text": "Derrite el chocolate y la mantequilla al baño maría."
+    },
+    {
+     "text": "Bate los huevos con el azúcar hasta que blanqueen e incorpora el chocolate."
+    },
+    {
+     "text": "Incorpora la harina y reparte en 4 moldes engrasados.",
+     "tip": "Los moldes llenos pueden esperar en la nevera hasta que los invitados estén listos."
+    },
+    {
+     "text": "Hornea.",
+     "done": "Los bordes están firmes y el centro aún tiembla."
+    },
+    {
+     "text": "Espera un minuto, desmolda en platos y espolvorea cacao.",
+     "tip": "El centro queda líquido, así que usa huevos muy frescos o pasteurizados."
+    }
+   ]
+  },
+  "carrot_cake": {
+   "title": "Tarta de zanahoria",
+   "description": "Jugosa, especiada y con crema de queso.",
+   "steps": [
+    {
+     "text": "Ralla fina la zanahoria y pica las nueces."
+    },
+    {
+     "text": "Bate los huevos, el azúcar y el aceite, incorpora la harina, la levadura química y la canela, y después la zanahoria y las nueces."
+    },
+    {
+     "text": "Vierte en un molde de 22 cm con papel y hornea.",
+     "done": "Un palillo sale limpio."
+    },
+    {
+     "text": "Deja enfriar del todo.",
+     "tip": "La crema se derrite sobre una tarta caliente."
+    },
+    {
+     "text": "Bate el queso crema con la mantequilla blanda y la miel y extiéndelo sobre la tarta."
+    }
+   ]
+  },
+  "choc_chip_cookies": {
+   "title": "Galletas con trozos de chocolate",
+   "description": "Bordes crujientes, centro tierno y mucho chocolate.",
+   "steps": [
+    {
+     "text": "Bate la mantequilla blanda con el azúcar y el azúcar avainillado y añade el huevo."
+    },
+    {
+     "text": "Incorpora la harina, la levadura química, una pizca de sal y el chocolate picado."
+    },
+    {
+     "text": "Pon bolitas bien separadas sobre papel de horno y hornea.",
+     "done": "Los bordes están dorados y el centro aún blando."
+    },
+    {
+     "text": "Deja enfriar en la bandeja.",
+     "tip": "Se endurecen al enfriarse, así que no las hornees más."
+    }
+   ]
+  },
+  "blueberry_muffins": {
+   "title": "Muffins de frutos rojos",
+   "description": "Muffins esponjosos llenos de fruta jugosa.",
+   "steps": [
+    {
+     "text": "Mezcla la harina, la levadura química y el azúcar."
+    },
+    {
+     "text": "Añade los huevos, el yogur y la mantequilla derretida y mezcla un momento.",
+     "tip": "Para en cuanto desaparezca la harina y subirán mucho."
+    },
+    {
+     "text": "Incorpora los frutos rojos y llena 12 cápsulas de papel.",
+     "tip": "No descongeles la fruta o teñirá la masa."
+    },
+    {
+     "text": "Hornea.",
+     "done": "Un palillo sale limpio."
+    },
+    {
+     "text": "Deja templar 10 minutos y sirve."
+    }
+   ]
+  },
+  "baklava": {
+   "title": "Baklava de nueces",
+   "description": "Capas crujientes bañadas en almíbar de miel.",
+   "steps": [
+    {
+     "text": "Pica finas las nueces y mézclalas con la canela."
+    },
+    {
+     "text": "Pon las hojas de masa en capas en una fuente, unta cada una con mantequilla derretida y espolvorea nueces cada tres. Corta en rombos.",
+     "tip": "Ten la masa bajo un paño húmedo, se seca en pocos minutos."
+    },
+    {
+     "text": "Hornea.",
+     "done": "Muy dorado y crujiente."
+    },
+    {
+     "text": "Hierve el azúcar, la miel y el zumo de limón con 150 ml de agua hasta hacer un almíbar."
+    },
+    {
+     "text": "Vierte el almíbar caliente sobre el baklava y deja 4 horas.",
+     "done": "El almíbar se ha absorbido."
+    }
+   ]
+  },
+  "panna_cotta": {
+   "title": "Panna cotta con frutos rojos",
+   "description": "Postre sedoso de nata que puedes hacer el día antes.",
+   "steps": [
+    {
+     "text": "Espolvorea la gelatina sobre 3 cucharadas de agua fría y deja que se hidrate."
+    },
+    {
+     "text": "Calienta la nata, la leche, el azúcar y el azúcar avainillado, retira del fuego e incorpora la gelatina.",
+     "tip": "No la hiervas: la gelatina pierde fuerza.",
+     "done": "No queda ningún grano."
+    },
+    {
+     "text": "Vierte en vasos y enfría al menos 4 horas.",
+     "done": "La crema tiembla, pero no se derrama."
+    },
+    {
+     "text": "Cuece los frutos rojos 5 minutos y deja enfriar."
+    },
+    {
+     "text": "Pon la fruta sobre la crema y sirve."
     }
    ]
   }

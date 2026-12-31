@@ -89,7 +89,32 @@
   "yeast": "Trockenhefe",
   "coffee": "Gemahlener Kaffee",
   "ladyfingers": "Löffelbiskuits",
-  "walnuts": "Walnüsse"
+  "walnuts": "Walnüsse",
+  "pickles": "Salzgurken",
+  "mayonnaise": "Mayonnaise",
+  "herring": "Salzheringsfilets",
+  "salmon_roe": "Lachskaviar",
+  "smoked_sausage": "Räucherwurst",
+  "ham": "Kochschinken",
+  "sauerkraut": "Sauerkraut",
+  "pork_shoulder": "Schweineschulter",
+  "pork_knuckle": "Schweinshaxe",
+  "bay_leaf": "Lorbeerblatt",
+  "orange": "Orange",
+  "buckwheat": "Buchweizen",
+  "white_fish": "Weißfischfilets",
+  "shrimp": "Geschälte Garnelen",
+  "rice_noodles": "Reisnudeln",
+  "peanuts": "Geröstete Erdnüsse",
+  "phyllo": "Filoteig",
+  "gelatin": "Gelatine",
+  "vanilla_sugar": "Vanillezucker",
+  "mustard": "Senf",
+  "split_peas": "Schälerbsen",
+  "beef_steak": "Rindersteak",
+  "dill": "Frischer Dill",
+  "starch": "Speisestärke",
+  "vinegar": "Essig"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -1272,6 +1297,1197 @@
     },
     {
      "text": "In der Form abkühlen lassen und aufschneiden."
+    }
+   ]
+  },
+  "olivier": {
+   "title": "Olivier-Salat",
+   "description": "Ohne ihn beginnt kein neues Jahr.",
+   "steps": [
+    {
+     "text": "Kartoffeln und Möhren mit Schale kochen, abkühlen lassen und schälen.",
+     "done": "Ein Messer gleitet leicht hinein, das Gemüse zerfällt aber nicht."
+    },
+    {
+     "text": "Eier kochen, in den letzten 3 Minuten die Erbsen dazugeben. Eier abkühlen und schälen."
+    },
+    {
+     "text": "Kartoffeln, Möhren, Eier, Schinken und Gurken erbsengroß würfeln, Dill hacken.",
+     "tip": "Die Gurken gut ausdrücken, sonst wird der Salat wässrig."
+    },
+    {
+     "text": "Alles mit der Mayonnaise mischen, salzen und pfeffern."
+    },
+    {
+     "text": "Vor dem Servieren eine Stunde kalt stellen.",
+     "tip": "Mayonnaise nur an die Portion geben, die heute gegessen wird: ohne sie hält der Salat länger."
+    }
+   ]
+  },
+  "shuba": {
+   "title": "Hering im Pelzmantel",
+   "description": "Schichten aus Hering, Gemüse und leuchtender Roter Bete.",
+   "steps": [
+    {
+     "text": "Rote Bete, Kartoffeln und Möhren mit Schale kochen, abkühlen lassen und schälen.",
+     "tip": "Kartoffeln und Möhren nach 25 Minuten herausnehmen, die Rote Bete braucht eine ganze Stunde."
+    },
+    {
+     "text": "Eier hart kochen, abkühlen und schälen."
+    },
+    {
+     "text": "Hering entgräten und klein würfeln. Zwiebel fein hacken."
+    },
+    {
+     "text": "Das Gemüse reiben. Kartoffeln, Hering mit Zwiebel, Möhren und Rote Bete schichten, dabei jede Schicht mit Mayonnaise bestreichen."
+    },
+    {
+     "text": "Mindestens 4 Stunden kalt stellen, damit alles durchzieht.",
+     "tip": "Am nächsten Tag schmeckt er am besten."
+    },
+    {
+     "text": "Mit geriebenen Eiern und Dill bestreuen und servieren."
+    }
+   ]
+  },
+  "kholodets": {
+   "title": "Cholodez",
+   "description": "Fleischsülze in klarem Gelee mit Knoblauch und scharfem Senf.",
+   "steps": [
+    {
+     "text": "Haxe und Rindfleisch mit kaltem Wasser bedecken, 10 Minuten kochen, das Wasser abgießen und das Fleisch abspülen.",
+     "tip": "Das ist das Geheimnis einer klaren Sülze."
+    },
+    {
+     "text": "Mit 3 Litern frischem Wasser bedecken und 5 Stunden ganz sanft köcheln.",
+     "tip": "Das Wasser soll sich kaum bewegen und darf nicht nachgefüllt werden."
+    },
+    {
+     "text": "Ungeschälte Zwiebel, Möhre und Lorbeerblatt zugeben, salzen und noch eine Stunde köcheln.",
+     "done": "Das Fleisch fällt vom Knochen, die Brühe klebt an den Fingern."
+    },
+    {
+     "text": "Fleisch vom Knochen lösen, zerzupfen und mit zerdrücktem Knoblauch mischen. Auf Schüsseln verteilen und mit der gesiebten Brühe übergießen."
+    },
+    {
+     "text": "Abkühlen lassen und über Nacht kalt stellen.",
+     "done": "Die Sülze hält die Form, wenn man die Schüssel neigt."
+    },
+    {
+     "text": "Das Fett abschaben und mit Senf servieren."
+    }
+   ]
+  },
+  "vinegret": {
+   "title": "Winegret",
+   "description": "Rote-Bete-Salat mit Sauerkraut und Bohnen.",
+   "steps": [
+    {
+     "text": "Rote Bete, Kartoffeln und Möhren mit Schale kochen, abkühlen lassen und schälen.",
+     "tip": "Kartoffeln und Möhren nach 25 Minuten herausnehmen, die Rote Bete braucht eine ganze Stunde."
+    },
+    {
+     "text": "Rote Bete würfeln und mit dem Öl mischen.",
+     "tip": "Das Öl hält den Saft zurück, so behält das übrige Gemüse seine Farbe."
+    },
+    {
+     "text": "Kartoffeln, Möhren, Gurken und Zwiebel würfeln."
+    },
+    {
+     "text": "Alles mit ausgedrücktem Sauerkraut und abgetropften Bohnen mischen und salzen."
+    },
+    {
+     "text": "Vor dem Servieren eine halbe Stunde kalt stellen."
+    }
+   ]
+  },
+  "herring_potatoes": {
+   "title": "Hering mit Kartoffeln und Zwiebeln",
+   "description": "Eine einfache Vorspeise, die zuerst weg ist.",
+   "steps": [
+    {
+     "text": "Kartoffeln schälen und in Salzwasser kochen.",
+     "done": "Ein Messer gleitet leicht hinein."
+    },
+    {
+     "text": "Zwiebel in dünne Ringe schneiden, mit Essig beträufeln, eine Prise Zucker zugeben und ziehen lassen."
+    },
+    {
+     "text": "Hering entgräten und in Scheiben schneiden. Dill hacken."
+    },
+    {
+     "text": "Heiße Kartoffeln, Hering und Zwiebel anrichten, mit Öl beträufeln und mit Dill bestreuen."
+    }
+   ]
+  },
+  "caviar_blini": {
+   "title": "Blini mit Lachskaviar",
+   "description": "Luftige Hefepfannkuchen mit saurer Sahne und Kaviar.",
+   "steps": [
+    {
+     "text": "Mehl, Hefe, warme Milch, Eier, Zucker und eine Prise Salz zu einem glatten Teig verrühren."
+    },
+    {
+     "text": "Abdecken und eine Stunde an einem warmen Ort gehen lassen.",
+     "done": "Der Teig ist aufgegangen und voller Bläschen."
+    },
+    {
+     "text": "Eine heiße Pfanne mit Butter bestreichen und eine dünne Schicht Teig hineingeben. Den Teig in der Schüssel nicht umrühren.",
+     "done": "Die Oberfläche ist trocken und voller Löcher."
+    },
+    {
+     "text": "Wenden und kurz bräunen. Mit dem restlichen Teig wiederholen."
+    },
+    {
+     "text": "Warm mit saurer Sahne und Kaviar servieren.",
+     "tip": "Den Kaviar erst kurz vor dem Servieren aus dem Kühlschrank nehmen."
+    }
+   ]
+  },
+  "pelmeni": {
+   "title": "Hausgemachte Pelmeni",
+   "description": "Saftige Teigtaschen, die mit der ganzen Familie am meisten Spaß machen.",
+   "steps": [
+    {
+     "text": "Mehl, Ei, einen Teelöffel Salz und etwa 200 ml Wasser zu einem festen Teig kneten. Abdecken und 30 Minuten ruhen lassen."
+    },
+    {
+     "text": "Hackfleisch mit geriebener Zwiebel, zerdrücktem Knoblauch, Salz, Pfeffer und 80 ml Eiswasser mischen.",
+     "tip": "Das Eiswasser macht die Füllung saftig."
+    },
+    {
+     "text": "Teig ausrollen, 5 cm große Kreise ausstechen, etwas Füllung daraufgeben, zusammenklappen und die Ecken verbinden.",
+     "tip": "Übrige Pelmeni auf einem bemehlten Brett einfrieren und direkt gefroren kochen."
+    },
+    {
+     "text": "Portionsweise in Salzwasser mit Lorbeerblatt kochen.",
+     "done": "Sie schwimmen seit 4 bis 5 Minuten oben, das Fleisch ist innen nicht mehr rosa."
+    },
+    {
+     "text": "In Butter schwenken und mit saurer Sahne servieren."
+    }
+   ]
+  },
+  "solyanka": {
+   "title": "Soljanka",
+   "description": "Kräftige, säuerliche Suppe mit Wurst und Zitrone.",
+   "steps": [
+    {
+     "text": "Rindfleisch mit 2 Litern Wasser bedecken, Lorbeerblatt zugeben und sanft köcheln."
+    },
+    {
+     "text": "Gewürfelte Zwiebeln und Gurken im Öl anbraten und das Tomatenmark einrühren."
+    },
+    {
+     "text": "Wurst und Schinken schneiden und in der Pfanne bräunen."
+    },
+    {
+     "text": "Rindfleisch herausnehmen, schneiden und mit dem Pfanneninhalt und den Oliven zurück in den Topf geben. Köcheln.",
+     "tip": "Vor dem Salzen probieren: Gurken und Wurst sind schon salzig.",
+     "done": "Das Rindfleisch ist zart."
+    },
+    {
+     "text": "Mit einer Zitronenscheibe und einem Löffel saurer Sahne servieren."
+    }
+   ]
+  },
+  "kapustnica": {
+   "title": "Slowakische Weihnachtssuppe",
+   "description": "Kapustnica mit Sauerkraut, Wurst und Pilzen.",
+   "steps": [
+    {
+     "text": "Schweinefleisch würfeln, Wurst und Champignons in Scheiben schneiden, Zwiebel und Knoblauch hacken."
+    },
+    {
+     "text": "Wurst mit der Zwiebel im Topf anbraten, dann das Schweinefleisch zugeben und bräunen.",
+     "tip": "Die Wurst gibt genug Fett ab, Öl ist nicht nötig."
+    },
+    {
+     "text": "Knoblauch, Paprikapulver, Sauerkraut, Lorbeerblatt und 1,5 Liter Wasser zugeben und sanft köcheln."
+    },
+    {
+     "text": "Champignons zugeben und weiterköcheln.",
+     "done": "Das Schweinefleisch zerfällt unter dem Löffel."
+    },
+    {
+     "text": "Mit saurer Sahne servieren.",
+     "tip": "Am nächsten Tag aufgewärmt schmeckt sie noch besser."
+    }
+   ]
+  },
+  "plov": {
+   "title": "Plow",
+   "description": "Goldener Reis mit Rindfleisch, Möhren und ganzem Knoblauch.",
+   "steps": [
+    {
+     "text": "Rindfleisch in große Würfel, Möhren in dicke Stifte und Zwiebeln in Ringe schneiden. Reis waschen, bis das Wasser klar ist."
+    },
+    {
+     "text": "Öl in einem schweren Topf erhitzen, Rindfleisch anbraten, dann Zwiebeln und Möhren zugeben."
+    },
+    {
+     "text": "Kreuzkümmel, Salz und so viel Wasser zugeben, dass das Fleisch bedeckt ist, und zugedeckt schmoren.",
+     "done": "Das Rindfleisch ist zart."
+    },
+    {
+     "text": "Reis ohne Rühren darauf verteilen, 1,5 cm hoch mit heißem Wasser bedecken und den ungeschälten Knoblauch hineindrücken. Offen garen.",
+     "done": "Das Wasser ist aufgesogen."
+    },
+    {
+     "text": "Vom Herd nehmen, mit Tuch und Deckel abdecken und ziehen lassen.",
+     "tip": "Den Reis bis zum Servieren nicht umrühren."
+    },
+    {
+     "text": "Vorsichtig von unten nach oben mischen und servieren."
+    }
+   ]
+  },
+  "beef_stroganoff": {
+   "title": "Bœuf Stroganoff",
+   "description": "Zarte Rindfleischstreifen in Pilzrahmsauce.",
+   "steps": [
+    {
+     "text": "Rindfleisch quer zur Faser in dünne Streifen schneiden. Champignons und Zwiebel in Scheiben schneiden, Petersilie hacken."
+    },
+    {
+     "text": "Nudeln in Salzwasser kochen und abgießen."
+    },
+    {
+     "text": "Rindfleisch portionsweise in der Hälfte der Butter scharf anbraten und beiseitestellen.",
+     "tip": "In einer zu vollen Pfanne schmort das Fleisch, statt zu braten."
+    },
+    {
+     "text": "Zwiebel und Champignons in der restlichen Butter braten.",
+     "done": "Die Flüssigkeit ist verdampft, die Pilze sind gebräunt."
+    },
+    {
+     "text": "Mehl, Brühe, Senf und saure Sahne einrühren, Rindfleisch zurückgeben und erwärmen.",
+     "tip": "Nicht kochen, sonst flockt die Sahne aus."
+    },
+    {
+     "text": "Mit Nudeln und Petersilie servieren."
+    }
+   ]
+  },
+  "medovik": {
+   "title": "Medowik-Honigtorte",
+   "description": "Dünne Honigböden mit einer Creme aus saurer Sahne.",
+   "steps": [
+    {
+     "text": "Honig, Butter und die Hälfte des Zuckers über dem Wasserbad schmelzen."
+    },
+    {
+     "text": "Vom Herd nehmen und ein paar Minuten abkühlen lassen. Eier zügig unterschlagen, dann Backpulver und Mehl einrühren.",
+     "done": "Der Teig ist weich und leicht klebrig."
+    },
+    {
+     "text": "Einwickeln und eine halbe Stunde kalt stellen."
+    },
+    {
+     "text": "Teig in 8 Teile teilen, dünne Kreise ausrollen und einzeln backen.",
+     "done": "Nach etwa 5 Minuten goldbraun. Noch heiß zurechtschneiden, die Krümel aufheben."
+    },
+    {
+     "text": "Kalte saure Sahne mit dem restlichen Zucker und dem Vanillezucker aufschlagen. Böden bestreichen und stapeln."
+    },
+    {
+     "text": "Mit den Krümeln bestreuen und über Nacht kalt stellen.",
+     "tip": "Die Böden werden erst nach 8 Stunden weich."
+    }
+   ]
+  },
+  "gingerbread": {
+   "title": "Weihnachtliche Lebkuchen",
+   "description": "Würzige Plätzchen, die das ganze Haus nach Weihnachten duften lassen.",
+   "steps": [
+    {
+     "text": "Honig, Butter und Zucker erwärmen, bis alles geschmolzen ist, und 10 Minuten abkühlen lassen."
+    },
+    {
+     "text": "Mehl, geriebenen Ingwer, Zimt, Backpulver und Ei einrühren.",
+     "done": "Der Teig ist glatt und weich."
+    },
+    {
+     "text": "Einwickeln und eine Stunde kalt stellen."
+    },
+    {
+     "text": "5 mm dick ausrollen, Formen ausstechen und backen.",
+     "done": "Die Ränder bräunen gerade. Die Mitte wird beim Abkühlen fest."
+    },
+    {
+     "text": "Abkühlen lassen und verzieren.",
+     "tip": "In einer Blechdose halten sie bis zu 3 Wochen und werden mit der Zeit weicher."
+    }
+   ]
+  },
+  "stuffed_eggs": {
+   "title": "Gefüllte Eier",
+   "description": "Schnelle Vorspeise aus dem, was immer im Kühlschrank ist.",
+   "steps": [
+    {
+     "text": "Eier hart kochen und in kaltem Wasser abkühlen.",
+     "tip": "Eine Woche alte Eier lassen sich leichter schälen als frische."
+    },
+    {
+     "text": "Schälen, längs halbieren und das Eigelb herausnehmen."
+    },
+    {
+     "text": "Eigelb mit Mayonnaise, Senf und einer Prise Salz zerdrücken.",
+     "done": "Die Füllung ist glatt und hält ihre Form."
+    },
+    {
+     "text": "Das Eiweiß füllen und mit Paprikapulver bestäuben."
+    }
+   ]
+  },
+  "roast_pork": {
+   "title": "Schweinebraten mit Knoblauch",
+   "description": "Ein Festtagsbraten, der auch kalt schmeckt.",
+   "steps": [
+    {
+     "text": "Schweinefleisch trocken tupfen, rundum tief einschneiden und Knoblauchscheiben hineinstecken. Mit Salz und Pfeffer einreiben."
+    },
+    {
+     "text": "Senf, Honig und Paprikapulver mischen und das Fleisch damit bestreichen.",
+     "tip": "Wenn Zeit ist, über Nacht im Kühlschrank ziehen lassen."
+    },
+    {
+     "text": "Mit einem Glas Wasser in einen Bräter geben, abdecken und braten."
+    },
+    {
+     "text": "Aufdecken, Möhren- und Kartoffelstücke, Öl und Salz zugeben und weiterbraten.",
+     "done": "75 °C im Kern, goldene Kruste."
+    },
+    {
+     "text": "Fleisch herausnehmen, abdecken und ruhen lassen.",
+     "tip": "So bleibt der Saft im Fleisch."
+    },
+    {
+     "text": "Aufschneiden und mit Gemüse und Bratensaft servieren."
+    }
+   ]
+  },
+  "onion_soup": {
+   "title": "Französische Zwiebelsuppe",
+   "description": "Süße karamellisierte Zwiebeln unter einer Käsekruste.",
+   "steps": [
+    {
+     "text": "Zwiebeln in dünne Halbringe schneiden."
+    },
+    {
+     "text": "In Butter mit Zucker und einer Prise Salz langsam garen, dabei oft rühren.",
+     "tip": "Geduld zahlt sich aus: bei starker Hitze verbrennen die Zwiebeln, statt süß zu werden.",
+     "done": "Die Zwiebeln sind weich und tief goldbraun."
+    },
+    {
+     "text": "Mehl einrühren, Brühe angießen, Lorbeerblatt zugeben und sanft köcheln."
+    },
+    {
+     "text": "In ofenfeste Schalen füllen, mit Brot und geriebenem Cheddar belegen und überbacken.",
+     "done": "Der Käse blubbert und ist goldbraun."
+    },
+    {
+     "text": "Pfeffern und vorsichtig servieren, die Schalen sind heiß."
+    }
+   ]
+  },
+  "potato_gratin": {
+   "title": "Kartoffelgratin",
+   "description": "Dünne Kartoffelscheiben in Knoblauchsahne gebacken.",
+   "steps": [
+    {
+     "text": "Kartoffeln schälen und in 3 mm dünne Scheiben schneiden.",
+     "tip": "Die Scheiben nicht abspülen: ihre Stärke bindet die Sauce."
+    },
+    {
+     "text": "Sahne, Milch, zerdrückten Knoblauch und Salz erhitzen, Kartoffeln zugeben und sanft köcheln."
+    },
+    {
+     "text": "Form mit Butter einfetten, Kartoffeln mit der Sahne hineingeben und mit geriebenem Cheddar bestreuen."
+    },
+    {
+     "text": "Backen.",
+     "done": "Die Oberfläche ist goldbraun, ein Messer gleitet leicht hinein."
+    },
+    {
+     "text": "10 Minuten stehen lassen, damit die Sauce bindet."
+    }
+   ]
+  },
+  "shepherds_pie": {
+   "title": "Shepherd's Pie",
+   "description": "Saftiges Hackfleisch unter Kartoffelpüree.",
+   "steps": [
+    {
+     "text": "Kartoffeln schälen, in Salzwasser kochen und abgießen."
+    },
+    {
+     "text": "Hackfleisch in einer trockenen Pfanne anbraten, gewürfelte Zwiebel und Möhren zugeben.",
+     "done": "Das Fleisch ist nicht mehr rosa."
+    },
+    {
+     "text": "Tomatenmark, Brühe und Erbsen einrühren und einkochen lassen."
+    },
+    {
+     "text": "Kartoffeln mit Butter und heißer Milch zerstampfen."
+    },
+    {
+     "text": "Füllung in eine Form geben, mit Püree bedecken, mit Cheddar bestreuen und backen.",
+     "tip": "Mit einer Gabel Rillen ziehen: sie werden knusprig.",
+     "done": "Die Oberfläche ist goldbraun, der Rand blubbert."
+    },
+    {
+     "text": "Ein paar Minuten stehen lassen und servieren."
+    }
+   ]
+  },
+  "beef_stew": {
+   "title": "Winterlicher Rindereintopf",
+   "description": "Langsam geschmort für einen kalten Abend.",
+   "steps": [
+    {
+     "text": "Rindfleisch in große Würfel schneiden und in Mehl mit Salz wenden. Gemüse schneiden."
+    },
+    {
+     "text": "Rindfleisch portionsweise im Öl anbraten und beiseitestellen.",
+     "tip": "Der dunkle Bratensatz am Boden gibt dem Eintopf Geschmack."
+    },
+    {
+     "text": "Zwiebeln und Möhren im selben Topf weich dünsten, Knoblauch und Tomatenmark zugeben."
+    },
+    {
+     "text": "Rindfleisch zurückgeben, Brühe und Lorbeerblatt zugeben und zugedeckt schmoren."
+    },
+    {
+     "text": "Kartoffeln zugeben und weiterschmoren.",
+     "done": "Das Rindfleisch zerfällt unter der Gabel."
+    },
+    {
+     "text": "Salzen und mit Petersilie servieren."
+    }
+   ]
+  },
+  "hot_chocolate": {
+   "title": "Dicke heiße Schokolade",
+   "description": "Echte Schokolade, in warmer Milch geschmolzen.",
+   "steps": [
+    {
+     "text": "Schokolade fein hacken."
+    },
+    {
+     "text": "Milch mit Kakao, Zucker und Zimt unter Rühren erhitzen.",
+     "tip": "Die Milch darf nicht kochen."
+    },
+    {
+     "text": "Vom Herd nehmen und die Schokolade einrühren.",
+     "done": "Das Getränk ist glatt und glänzend."
+    },
+    {
+     "text": "Sahne steif schlagen, daraufgeben und servieren."
+    }
+   ]
+  },
+  "winter_punch": {
+   "title": "Würziger Beerenpunsch",
+   "description": "Heißes Getränk ohne Alkohol mit Orange und Zimt.",
+   "steps": [
+    {
+     "text": "Orangen und Apfel gründlich waschen und in Scheiben schneiden. Ingwer in Scheiben schneiden."
+    },
+    {
+     "text": "Beeren, die Hälfte der Orangen, Apfel, Ingwer und Zimt mit 1 Liter Wasser bedecken und sanft köcheln.",
+     "done": "Die Beeren sind geplatzt, der Punsch ist tiefrot."
+    },
+    {
+     "text": "Vom Herd nehmen und zugedeckt ziehen lassen."
+    },
+    {
+     "text": "Abseihen, Honig einrühren und heiß mit der restlichen Orange servieren.",
+     "tip": "Honig zuletzt nach Geschmack zugeben, Beeren sind oft sauer."
+    }
+   ]
+  },
+  "baked_apples": {
+   "title": "Bratäpfel mit Nüssen",
+   "description": "Weiche Äpfel mit Honig und knuspriger Füllung.",
+   "steps": [
+    {
+     "text": "Äpfel entkernen, den Boden dabei ganz lassen. Nüsse hacken.",
+     "tip": "Feste, säuerliche Äpfel behalten am besten die Form."
+    },
+    {
+     "text": "Nüsse mit Honig, Zimt und weicher Butter mischen und die Äpfel füllen."
+    },
+    {
+     "text": "Mit etwas Wasser in eine Form stellen und backen.",
+     "done": "Die Schale ist geplatzt, die Äpfel sind weich."
+    },
+    {
+     "text": "Warm mit dem Saft aus der Form servieren."
+    }
+   ]
+  },
+  "butter_cookies": {
+   "title": "Butterplätzchen zu Weihnachten",
+   "description": "Mürbe Sterne, die auf der Zunge zergehen.",
+   "steps": [
+    {
+     "text": "Butter mit dem Mehl verreiben, Zucker, Vanillezucker und Ei zugeben und schnell zu einem Teig verkneten."
+    },
+    {
+     "text": "Einwickeln und eine halbe Stunde kalt stellen."
+    },
+    {
+     "text": "4 mm dick ausrollen und Sterne und Kreise ausstechen.",
+     "tip": "Den Ausstecher in Mehl tauchen, dann klebt nichts."
+    },
+    {
+     "text": "Backen.",
+     "done": "Die Ränder sind hellgolden."
+    },
+    {
+     "text": "Auf dem Blech abkühlen lassen.",
+     "tip": "Heiße Plätzchen sind zerbrechlich, also nicht sofort umsetzen."
+    }
+   ]
+  },
+  "cinnamon_rolls": {
+   "title": "Zimtschnecken",
+   "description": "Weiche Schnecken mit klebriger Zimtfüllung.",
+   "steps": [
+    {
+     "text": "Mehl, Hefe, warme Milch, Ei, ein Drittel des Zuckers, eine Prise Salz und 60 g Butter 10 Minuten kneten.",
+     "done": "Der Teig ist glatt und klebt nicht mehr an den Händen."
+    },
+    {
+     "text": "Abdecken und eine Stunde an einem warmen Ort gehen lassen.",
+     "done": "Der Teig hat sich verdoppelt."
+    },
+    {
+     "text": "Zu einem Rechteck ausrollen, mit der restlichen weichen Butter bestreichen, mit restlichem Zucker und Zimt bestreuen. Aufrollen und in 12 Stücke schneiden.",
+     "tip": "Mit einem festen Faden schneiden, so behalten sie die Form."
+    },
+    {
+     "text": "Mit Abstand in eine Form setzen und gehen lassen."
+    },
+    {
+     "text": "Backen.",
+     "done": "Die Oberfläche ist goldbraun."
+    },
+    {
+     "text": "Noch warm mit Frischkäse bestreichen."
+    }
+   ]
+  },
+  "pavlova": {
+   "title": "Pavlova mit Beeren",
+   "description": "Knuspriges Baiser, weiche Mitte und eine Wolke aus Sahne.",
+   "steps": [
+    {
+     "text": "Eiweiß mit einer Prise Salz aufschlagen und den Zucker löffelweise zugeben.",
+     "tip": "Kein Tropfen Eigelb, sonst wird es nicht steif.",
+     "done": "Der Eischnee glänzt und bildet feste Spitzen."
+    },
+    {
+     "text": "Speisestärke und Essig vorsichtig unterheben."
+    },
+    {
+     "text": "Auf Backpapier einen Kreis von 20 cm streichen und backen.",
+     "done": "Außen trocken und hell."
+    },
+    {
+     "text": "Ofen ausschalten und das Baiser eine Stunde darin abkühlen lassen.",
+     "tip": "Kühlt es zu schnell ab, reißt es."
+    },
+    {
+     "text": "Kurz vor dem Servieren mit geschlagener Sahne und Beeren belegen."
+    }
+   ]
+  },
+  "creamy_meatballs": {
+   "title": "Fleischbällchen in Rahmsauce mit Püree",
+   "description": "Wohlfühlessen auf schwedische Art mit Beeren.",
+   "steps": [
+    {
+     "text": "Hackfleisch, geriebene Zwiebel, Semmelbrösel, Ei, 50 ml Milch und Salz mischen. Mit nassen Händen kleine Bällchen formen."
+    },
+    {
+     "text": "Kartoffeln schälen, in Salzwasser kochen und abgießen."
+    },
+    {
+     "text": "Bällchen in der Hälfte der Butter rundum braten und beiseitestellen.",
+     "done": "71 °C im Kern."
+    },
+    {
+     "text": "Mehl in derselben Pfanne verrühren, Brühe, Sahne und Sojasauce angießen und köcheln. Bällchen zurückgeben.",
+     "done": "Die Sauce überzieht den Löffel."
+    },
+    {
+     "text": "Kartoffeln mit restlicher Butter und heißer Milch zerstampfen."
+    },
+    {
+     "text": "Mit Gurkenscheiben und Beeren servieren."
+    }
+   ]
+  },
+  "baked_fish": {
+   "title": "Ofenfisch mit Zitrone und Dill",
+   "description": "Ein leichtes Hauptgericht in 40 Minuten.",
+   "steps": [
+    {
+     "text": "Zitronen, Tomaten und Zwiebel in Scheiben schneiden, Knoblauch und Dill hacken."
+    },
+    {
+     "text": "Fisch trocken tupfen und mit Öl, Knoblauch, Dill, Paprikapulver und Salz einreiben.",
+     "tip": "Mit den Fingern über die Filets streichen, um Gräten zu finden."
+    },
+    {
+     "text": "Fisch auf die Zitronenscheiben legen und backen.",
+     "done": "63 °C innen, der Fisch zerfällt leicht in Stücke."
+    },
+    {
+     "text": "Mit Tomaten, Zwiebel und Brot servieren."
+    }
+   ]
+  },
+  "buckwheat_meatballs": {
+   "title": "Buchweizen mit Fleischbällchen",
+   "description": "Hausmannskost mit Tomatensauce.",
+   "steps": [
+    {
+     "text": "Buchweizen abspülen, mit der doppelten Menge Wasser bedecken, salzen und zugedeckt sanft garen.",
+     "done": "Das Wasser ist aufgesogen, die Körner sind locker."
+    },
+    {
+     "text": "Hackfleisch, geriebene Zwiebel, Ei, Semmelbrösel und Salz mischen und kleine Bällchen formen."
+    },
+    {
+     "text": "Bällchen im Öl rundum anbraten."
+    },
+    {
+     "text": "Tomaten und zerdrückten Knoblauch zugeben und schmoren.",
+     "done": "71 °C im Kern, die Sauce ist sämig."
+    },
+    {
+     "text": "Mit Buchweizen und Petersilie servieren."
+    }
+   ]
+  },
+  "pea_soup": {
+   "title": "Cremige Erbsensuppe",
+   "description": "Dick, wärmend und sehr günstig.",
+   "steps": [
+    {
+     "text": "Schälerbsen abspülen. Zwiebel und Möhren würfeln, Knoblauch hacken.",
+     "tip": "Ein paar Stunden eingeweicht garen die Erbsen schneller."
+    },
+    {
+     "text": "Gemüse in der Butter weich dünsten."
+    },
+    {
+     "text": "Erbsen, Brühe und Lorbeerblatt zugeben, sanft köcheln und den Schaum abschöpfen.",
+     "done": "Die Erbsen zerfallen."
+    },
+    {
+     "text": "Lorbeerblatt entfernen, glatt pürieren und salzen.",
+     "tip": "Erst am Ende salzen: in Salzwasser werden Erbsen langsamer weich."
+    },
+    {
+     "text": "Mit Petersilie und einem Tropfen Öl servieren."
+    }
+   ]
+  },
+  "khachapuri": {
+   "title": "Adscharisches Chatschapuri",
+   "description": "Ein Teigschiffchen mit geschmolzenem Käse und Eigelb.",
+   "steps": [
+    {
+     "text": "Mehl, Hefe, warme Milch, Zucker und eine Prise Salz 10 Minuten kneten.",
+     "done": "Der Teig ist weich und elastisch."
+    },
+    {
+     "text": "Abdecken und eine Stunde an einem warmen Ort gehen lassen.",
+     "done": "Der Teig hat sich verdoppelt."
+    },
+    {
+     "text": "Geriebenen Mozzarella und zerbröselten Feta mischen. 3 Schiffchen formen und mit dem Käse füllen."
+    },
+    {
+     "text": "Auf einem heißen Blech backen.",
+     "done": "Die Ränder sind goldbraun, der Käse ist geschmolzen."
+    },
+    {
+     "text": "In jedes Schiffchen eine Mulde drücken, ein Ei hineinschlagen und zurück in den Ofen geben.",
+     "done": "Das Eiweiß ist gestockt. Für festes Eigelb länger backen."
+    },
+    {
+     "text": "Butter zugeben und heiß servieren.",
+     "tip": "Den Rand abreißen und in den Käse tunken."
+    }
+   ]
+  },
+  "kharcho": {
+   "title": "Chartscho",
+   "description": "Georgische Rindfleischsuppe mit Reis und Walnüssen.",
+   "steps": [
+    {
+     "text": "Rindfleisch mit 2 Litern Wasser bedecken, Lorbeerblatt zugeben und sanft köcheln.",
+     "tip": "Den Schaum abschöpfen, dann bleibt die Brühe klar."
+    },
+    {
+     "text": "Gewürfelte Zwiebeln im Öl weich dünsten und das Tomatenmark einrühren."
+    },
+    {
+     "text": "Rindfleisch schneiden und mit Zwiebeln, Reis, gemahlenen Walnüssen und gehackter Chili zurück in den Topf geben. Köcheln.",
+     "done": "Reis und Rindfleisch sind zart."
+    },
+    {
+     "text": "Vom Herd nehmen, zerdrückten Knoblauch und gehackte Petersilie zugeben und zugedeckt ziehen lassen."
+    },
+    {
+     "text": "Salzen, pfeffern und servieren."
+    }
+   ]
+  },
+  "butter_chicken": {
+   "title": "Butter Chicken",
+   "description": "Zartes Hähnchen in cremiger Tomatensauce.",
+   "steps": [
+    {
+     "text": "Hähnchen würfeln und mit Joghurt, Currypulver, der Hälfte des Knoblauchs und geriebenem Ingwer mischen. 30 Minuten kalt stellen.",
+     "tip": "Nach rohem Hähnchen Hände, Messer und Brett waschen."
+    },
+    {
+     "text": "Reis waschen, mit der doppelten Menge Wasser bedecken und zugedeckt sanft garen."
+    },
+    {
+     "text": "Hähnchen in der Hälfte der Butter anbraten und beiseitestellen."
+    },
+    {
+     "text": "Gewürfelte Zwiebel und restlichen Knoblauch in derselben Pfanne weich dünsten, Tomaten zugeben und köcheln."
+    },
+    {
+     "text": "Sahne, restliche Butter und Hähnchen zugeben und köcheln.",
+     "done": "74 °C im Fleisch, die Sauce ist seidig."
+    },
+    {
+     "text": "Salzen und mit Reis servieren."
+    }
+   ]
+  },
+  "pad_thai": {
+   "title": "Pad Thai mit Garnelen",
+   "description": "Süß-sauer-salzige Nudeln mit Erdnüssen.",
+   "steps": [
+    {
+     "text": "Reisnudeln in heißem Wasser einweichen und abgießen.",
+     "done": "Sie sind biegsam, in der Mitte aber noch fest."
+    },
+    {
+     "text": "Knoblauch, Frühlingszwiebeln, Erdnüsse und Chili hacken. Sojasauce mit Zucker und dem Saft einer halben Zitrone verrühren."
+    },
+    {
+     "text": "Garnelen mit dem Knoblauch im Öl scharf anbraten.",
+     "done": "Die Garnelen sind rosa und eingerollt."
+    },
+    {
+     "text": "Zur Seite schieben, Eier hineinschlagen und stocken lassen."
+    },
+    {
+     "text": "Nudeln, Sauce und Frühlingszwiebeln zugeben und kurz braten.",
+     "tip": "Zu trocken? Einen Löffel Wasser zugeben."
+    },
+    {
+     "text": "Mit Erdnüssen, Chili und Zitrone servieren."
+    }
+   ]
+  },
+  "tomato_gnocchi": {
+   "title": "Gnocchi in Tomatensauce",
+   "description": "Selbst gemachte Kartoffelklößchen, leicht wie Wolken.",
+   "steps": [
+    {
+     "text": "Kartoffeln mit Schale kochen, heiß schälen und zerstampfen.",
+     "tip": "Mehligkochende Kartoffeln brauchen weniger Mehl, so bleiben die Gnocchi leicht."
+    },
+    {
+     "text": "Zügig mit Mehl, Ei und Salz mischen, Rollen formen und in 2 cm große Stücke schneiden."
+    },
+    {
+     "text": "Gehackten Knoblauch im Öl erwärmen, Tomaten zugeben und köcheln.",
+     "done": "Die Sauce ist sämig."
+    },
+    {
+     "text": "Gnocchi portionsweise in Salzwasser kochen.",
+     "done": "Sie schwimmen an der Oberfläche."
+    },
+    {
+     "text": "Mit der Sauce mischen, zerzupften Mozzarella und Basilikum zugeben."
+    }
+   ]
+  },
+  "mac_and_cheese": {
+   "title": "Mac and Cheese",
+   "description": "Cremige Käsenudeln in 25 Minuten.",
+   "steps": [
+    {
+     "text": "Nudeln in Salzwasser kochen und abgießen."
+    },
+    {
+     "text": "Butter schmelzen, Mehl einrühren und 2 Minuten anschwitzen."
+    },
+    {
+     "text": "Milch nach und nach unter Rühren zugießen und köcheln.",
+     "done": "Die Sauce überzieht den Löffel."
+    },
+    {
+     "text": "Vom Herd nehmen, geriebenen Cheddar und Senf einrühren.",
+     "tip": "Kocht die Sauce, wird der Käse körnig."
+    },
+    {
+     "text": "Mit den Nudeln mischen und sofort servieren."
+    }
+   ]
+  },
+  "waffles": {
+   "title": "Knusprige Waffeln",
+   "description": "Außen goldbraun, innen luftig. Ein Waffeleisen ist nötig.",
+   "steps": [
+    {
+     "text": "Mehl, Backpulver, Zucker und eine Prise Salz mischen."
+    },
+    {
+     "text": "Eier, Milch und geschmolzene Butter zugeben und kurz verrühren.",
+     "tip": "Ein paar Klümpchen schaden nicht: zu lange gerührt werden Waffeln zäh."
+    },
+    {
+     "text": "Waffeleisen vorheizen und portionsweise backen, je etwa 5 Minuten.",
+     "done": "Die Waffeln sind goldbraun und dampfen nicht mehr."
+    },
+    {
+     "text": "Sofort mit Beeren und Honig servieren."
+    }
+   ]
+  },
+  "falafel": {
+   "title": "Falafel mit Tahini-Sauce",
+   "description": "Knusprige Kichererbsenbällchen mit frischem Gemüse.",
+   "steps": [
+    {
+     "text": "Kichererbsen gut trocknen und mit Zwiebel, Knoblauch, Petersilie, Kreuzkümmel, Mehl und Salz grob pürieren.",
+     "tip": "Aus nassen Kichererbsen zerfällt die Falafel, also mit einem Tuch trocken tupfen."
+    },
+    {
+     "text": "20 Minuten kalt stellen und kleine Bällchen formen."
+    },
+    {
+     "text": "Portionsweise in heißem Öl unter Wenden braten.",
+     "done": "Tief goldbraun und rundum knusprig."
+    },
+    {
+     "text": "Joghurt mit Tahini, Zitronensaft und Salz verrühren."
+    },
+    {
+     "text": "Mit der Sauce, Gurken- und Tomatenscheiben servieren."
+    }
+   ]
+  },
+  "shrimp_pasta": {
+   "title": "Cremige Garnelen-Pasta",
+   "description": "Ein Essen wie im Restaurant in 25 Minuten.",
+   "steps": [
+    {
+     "text": "Nudeln in Salzwasser kochen und eine Tasse Kochwasser aufheben."
+    },
+    {
+     "text": "Garnelen trocken tupfen, Knoblauch und Petersilie hacken."
+    },
+    {
+     "text": "Garnelen in der Butter braten, in der letzten Minute den Knoblauch zugeben.",
+     "tip": "Nicht zu lange braten, sonst werden sie gummiartig.",
+     "done": "Die Garnelen sind rosa und eingerollt."
+    },
+    {
+     "text": "Sahne angießen, Parmesan zugeben und erwärmen."
+    },
+    {
+     "text": "Mit den Nudeln und etwas Kochwasser mischen, mit Petersilie und Zitronensaft servieren."
+    }
+   ]
+  },
+  "bruschetta": {
+   "title": "Bruschetta mit Tomaten",
+   "description": "Knuspriges Brot mit saftigen Tomaten und Basilikum.",
+   "steps": [
+    {
+     "text": "Tomaten würfeln, Basilikum zerzupfen und mit zwei Dritteln des Öls und Salz mischen.",
+     "tip": "Überschüssigen Saft abgießen, dann bleibt das Brot knusprig."
+    },
+    {
+     "text": "Brot mit dem restlichen Öl bestreichen und in der Pfanne von beiden Seiten rösten."
+    },
+    {
+     "text": "Heißes Brot mit Knoblauch einreiben und mit Frischkäse bestreichen."
+    },
+    {
+     "text": "Tomaten daraufgeben und sofort servieren."
+    }
+   ]
+  },
+  "caprese": {
+   "title": "Caprese-Salat",
+   "description": "Drei Zutaten in den Farben Italiens.",
+   "steps": [
+    {
+     "text": "Tomaten und Mozzarella in gleich dicke Scheiben schneiden."
+    },
+    {
+     "text": "Abwechselnd auf einem Teller anrichten und Basilikumblätter dazwischenstecken."
+    },
+    {
+     "text": "5 Minuten bei Zimmertemperatur stehen lassen.",
+     "tip": "Kalte Tomaten schmecken fast nach nichts."
+    },
+    {
+     "text": "Mit Öl beträufeln, salzen und pfeffern."
+    }
+   ]
+  },
+  "quesadilla": {
+   "title": "Hähnchen-Quesadilla",
+   "description": "Knusprige Tortillas mit Hähnchen und zartem Schmelzkäse.",
+   "steps": [
+    {
+     "text": "Hähnchen, Paprika und Zwiebel in dünne Streifen schneiden.",
+     "tip": "Für rohes Hähnchen ein eigenes Brett verwenden."
+    },
+    {
+     "text": "Im Öl mit Kreuzkümmel, Paprikapulver und Salz braten.",
+     "done": "Das Hähnchen ist innen weiß, nirgends rosa."
+    },
+    {
+     "text": "Füllung und geriebenen Cheddar auf je eine Hälfte der Tortillas geben und zusammenklappen."
+    },
+    {
+     "text": "In einer trockenen Pfanne von beiden Seiten rösten.",
+     "done": "Die Tortilla ist knusprig, der Käse geschmolzen."
+    },
+    {
+     "text": "In Dreiecke schneiden und mit Joghurt servieren."
+    }
+   ]
+  },
+  "steak_peppers": {
+   "title": "Steak mit Paprika",
+   "description": "Außen Kruste, innen saftig, dazu süßes Gemüse.",
+   "steps": [
+    {
+     "text": "Paprika und Zwiebel schneiden. Steak trocken tupfen und salzen.",
+     "tip": "Das Steak 30 Minuten vor dem Braten aus dem Kühlschrank nehmen."
+    },
+    {
+     "text": "Gemüse in der Hälfte des Öls braten und beiseitestellen.",
+     "done": "Weich mit gebräunten Rändern."
+    },
+    {
+     "text": "Steak im restlichen Öl bei sehr starker Hitze braten, 2 Minuten pro Seite."
+    },
+    {
+     "text": "Hitze reduzieren, Butter und zerdrückten Knoblauch zugeben und das Fleisch damit übergießen.",
+     "done": "57 °C im Kern ist medium rare, 71 °C ist durchgebraten."
+    },
+    {
+     "text": "Steak ruhen lassen."
+    },
+    {
+     "text": "Quer zur Faser aufschneiden und mit dem Gemüse servieren."
+    }
+   ]
+  },
+  "beef_pho": {
+   "title": "Pho mit Rindfleisch",
+   "description": "Duftende vietnamesische Brühe mit Reisnudeln.",
+   "steps": [
+    {
+     "text": "Zwiebel und Ingwer halbieren und in einer trockenen Pfanne anrösten.",
+     "done": "Die Schnittflächen sind fast schwarz."
+    },
+    {
+     "text": "Mit Zimt und Sojasauce in die Brühe geben und sanft köcheln."
+    },
+    {
+     "text": "Rindfleisch so dünn wie möglich, Frühlingszwiebeln, Chili und Zitrone in Scheiben schneiden.",
+     "tip": "Das Rindfleisch 20 Minuten ins Gefrierfach legen, dann lässt es sich hauchdünn schneiden."
+    },
+    {
+     "text": "Reisnudeln kochen, abgießen und auf Schalen verteilen."
+    },
+    {
+     "text": "Rindfleisch darauflegen und mit der gesiebten kochenden Brühe übergießen. Mit Frühlingszwiebeln, Chili und Zitrone servieren.",
+     "done": "Das Rindfleisch ist nicht mehr rot, sondern grau."
+    }
+   ]
+  },
+  "fish_and_chips": {
+   "title": "Fish and Chips",
+   "description": "Knuspriger Backteig und dicke Ofenpommes.",
+   "steps": [
+    {
+     "text": "Kartoffeln in dicke Stifte schneiden, abspülen und trocknen."
+    },
+    {
+     "text": "Mit 2 Esslöffeln Öl und Salz mischen und backen, einmal wenden.",
+     "done": "Goldbraun und knusprig."
+    },
+    {
+     "text": "Mehl, Backpulver und Salz mit 200 ml sehr kaltem Sprudelwasser verrühren.",
+     "tip": "Je kälter der Teig, desto knuspriger die Hülle."
+    },
+    {
+     "text": "Fisch in den Teig tauchen und im restlichen heißen Öl unter Wenden braten.",
+     "done": "Die Hülle ist goldbraun, der Fisch zerfällt leicht in Stücke."
+    },
+    {
+     "text": "Erbsen 3 Minuten kochen und mit Fisch, Pommes und Zitrone servieren."
+    }
+   ]
+  },
+  "lava_cake": {
+   "title": "Schokoküchlein mit flüssigem Kern",
+   "description": "Warmes Küchlein, aus dem die Schokolade fließt.",
+   "steps": [
+    {
+     "text": "Schokolade und Butter über dem Wasserbad schmelzen."
+    },
+    {
+     "text": "Eier mit Zucker hell und schaumig schlagen und die Schokolade unterrühren."
+    },
+    {
+     "text": "Mehl unterheben und auf 4 gefettete Förmchen verteilen.",
+     "tip": "Die gefüllten Förmchen können im Kühlschrank warten, bis die Gäste so weit sind."
+    },
+    {
+     "text": "Backen.",
+     "done": "Der Rand ist fest, die Mitte wackelt noch."
+    },
+    {
+     "text": "Eine Minute warten, auf Teller stürzen und mit Kakao bestäuben.",
+     "tip": "Der Kern bleibt flüssig, also sehr frische oder pasteurisierte Eier verwenden."
+    }
+   ]
+  },
+  "carrot_cake": {
+   "title": "Karottenkuchen",
+   "description": "Saftig, würzig, mit Frischkäsecreme.",
+   "steps": [
+    {
+     "text": "Möhren fein reiben und die Nüsse hacken."
+    },
+    {
+     "text": "Eier, Zucker und Öl aufschlagen, Mehl, Backpulver und Zimt unterheben, dann Möhren und Nüsse."
+    },
+    {
+     "text": "In eine mit Backpapier ausgelegte 22 cm Form füllen und backen.",
+     "done": "Ein Holzstäbchen kommt sauber heraus."
+    },
+    {
+     "text": "Vollständig abkühlen lassen.",
+     "tip": "Auf einem warmen Kuchen schmilzt die Creme."
+    },
+    {
+     "text": "Frischkäse mit weicher Butter und Honig aufschlagen und auf dem Kuchen verteilen."
+    }
+   ]
+  },
+  "choc_chip_cookies": {
+   "title": "Cookies mit Schokostücken",
+   "description": "Knuspriger Rand, weiche Mitte und viel Schokolade.",
+   "steps": [
+    {
+     "text": "Weiche Butter mit Zucker und Vanillezucker schlagen und das Ei zugeben."
+    },
+    {
+     "text": "Mehl, Backpulver, eine Prise Salz und gehackte Schokolade unterrühren."
+    },
+    {
+     "text": "Kleine Kugeln mit viel Abstand auf Backpapier setzen und backen.",
+     "done": "Die Ränder sind goldbraun, die Mitte ist noch weich."
+    },
+    {
+     "text": "Auf dem Blech abkühlen lassen.",
+     "tip": "Sie werden beim Abkühlen fest, also nicht länger backen."
+    }
+   ]
+  },
+  "blueberry_muffins": {
+   "title": "Beerenmuffins",
+   "description": "Luftige Muffins voller saftiger Beeren.",
+   "steps": [
+    {
+     "text": "Mehl, Backpulver und Zucker mischen."
+    },
+    {
+     "text": "Eier, Joghurt und geschmolzene Butter zugeben und kurz verrühren.",
+     "tip": "Aufhören, sobald kein Mehl mehr zu sehen ist, dann gehen die Muffins schön auf."
+    },
+    {
+     "text": "Beeren unterheben und 12 Papierförmchen füllen.",
+     "tip": "Gefrorene Beeren nicht auftauen, sonst färben sie den Teig."
+    },
+    {
+     "text": "Backen.",
+     "done": "Ein Holzstäbchen kommt sauber heraus."
+    },
+    {
+     "text": "10 Minuten abkühlen lassen und servieren."
+    }
+   ]
+  },
+  "baklava": {
+   "title": "Baklava mit Nüssen",
+   "description": "Knusprige Schichten, mit Honigsirup getränkt.",
+   "steps": [
+    {
+     "text": "Nüsse fein hacken und mit Zimt mischen."
+    },
+    {
+     "text": "Teigblätter in eine Form schichten, jedes mit geschmolzener Butter bestreichen und jedes dritte mit Nüssen bestreuen. In Rauten schneiden.",
+     "tip": "Den Teig unter einem feuchten Tuch lassen, er trocknet in wenigen Minuten aus."
+    },
+    {
+     "text": "Backen.",
+     "done": "Tief goldbraun und knusprig."
+    },
+    {
+     "text": "Zucker, Honig und Zitronensaft mit 150 ml Wasser zu Sirup kochen."
+    },
+    {
+     "text": "Heißen Sirup über die Baklava gießen und 4 Stunden stehen lassen.",
+     "done": "Der Sirup ist eingezogen."
+    }
+   ]
+  },
+  "panna_cotta": {
+   "title": "Panna cotta mit Beeren",
+   "description": "Seidiges Sahnedessert, das sich am Vortag zubereiten lässt.",
+   "steps": [
+    {
+     "text": "Gelatine in 3 Esslöffel kaltes Wasser streuen und quellen lassen."
+    },
+    {
+     "text": "Sahne, Milch, Zucker und Vanillezucker erhitzen, vom Herd nehmen und die Gelatine einrühren.",
+     "tip": "Nicht kochen: sonst verliert die Gelatine ihre Kraft.",
+     "done": "Es sind keine Körnchen mehr da."
+    },
+    {
+     "text": "In Gläser füllen und mindestens 4 Stunden kalt stellen.",
+     "done": "Die Creme wackelt, fließt aber nicht."
+    },
+    {
+     "text": "Beeren 5 Minuten köcheln und abkühlen lassen."
+    },
+    {
+     "text": "Beeren auf die Creme geben und servieren."
     }
    ]
   }

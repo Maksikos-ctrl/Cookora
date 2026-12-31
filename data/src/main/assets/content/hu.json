@@ -89,7 +89,32 @@
   "yeast": "Szárított élesztő",
   "coffee": "Őrölt kávé",
   "ladyfingers": "Babapiskóta",
-  "walnuts": "Dió"
+  "walnuts": "Dió",
+  "pickles": "Csemegeuborka",
+  "mayonnaise": "Majonéz",
+  "herring": "Sózott heringfilé",
+  "salmon_roe": "Lazackaviár",
+  "smoked_sausage": "Füstölt kolbász",
+  "ham": "Főtt sonka",
+  "sauerkraut": "Savanyú káposzta",
+  "pork_shoulder": "Sertéslapocka",
+  "pork_knuckle": "Sertéscsülök",
+  "bay_leaf": "Babérlevél",
+  "orange": "Narancs",
+  "buckwheat": "Hajdina",
+  "white_fish": "Fehér húsú halfilé",
+  "shrimp": "Tisztított garnéla",
+  "rice_noodles": "Rizstészta",
+  "peanuts": "Pörkölt földimogyoró",
+  "phyllo": "Réteslap",
+  "gelatin": "Zselatinpor",
+  "vanilla_sugar": "Vaníliás cukor",
+  "mustard": "Mustár",
+  "split_peas": "Sárgaborsó",
+  "beef_steak": "Marhasteak",
+  "dill": "Friss kapor",
+  "starch": "Keményítő",
+  "vinegar": "Ecet"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -1272,6 +1297,1197 @@
     },
     {
      "text": "Hagyd kihűlni a formában, majd szeleteld fel."
+    }
+   ]
+  },
+  "olivier": {
+   "title": "Olivier-saláta",
+   "description": "Nélküle nincs szilveszteri asztal.",
+   "steps": [
+    {
+     "text": "Főzd meg a burgonyát és a sárgarépát héjában, hűtsd ki és hámozd meg.",
+     "done": "A kés könnyen belemegy, de a zöldség nem esik szét."
+    },
+    {
+     "text": "Főzd meg a tojást, az utolsó 3 percre add hozzá a borsót. A tojást hűtsd le és pucold meg."
+    },
+    {
+     "text": "Vágd borsónyi kockákra a burgonyát, a sárgarépát, a tojást, a sonkát és az uborkát, a kaprot aprítsd fel.",
+     "tip": "Az uborkát jól nyomkodd ki, különben vizes lesz a saláta."
+    },
+    {
+     "text": "Keverd össze az egészet a majonézzel, sózd és borsozd."
+    },
+    {
+     "text": "Tálalás előtt tedd egy órára a hűtőbe.",
+     "tip": "Csak a mai adaghoz adj majonézt: nélküle tovább eláll a saláta."
+    }
+   ]
+  },
+  "shuba": {
+   "title": "Hering bundában",
+   "description": "Hering, zöldségek és élénk cékla rétegei.",
+   "steps": [
+    {
+     "text": "Főzd meg a céklát, a burgonyát és a sárgarépát héjában, hűtsd ki és hámozd meg.",
+     "tip": "A burgonyát és a sárgarépát 25 perc után vedd ki, a céklának egy teljes óra kell."
+    },
+    {
+     "text": "Főzd keményre a tojást, hűtsd le és pucold meg."
+    },
+    {
+     "text": "Szedd ki a hering szálkáit, és vágd apró kockákra. A hagymát vágd finomra."
+    },
+    {
+     "text": "Reszeld le a zöldségeket. Rétegezd a burgonyát, a heringet a hagymával, a sárgarépát és a céklát, közéjük kenj majonézt."
+    },
+    {
+     "text": "Tedd legalább 4 órára a hűtőbe, hogy a rétegek összeérjenek.",
+     "tip": "Másnap a legfinomabb."
+    },
+    {
+     "text": "Szórd meg reszelt tojással és kaporral, és tálald."
+    }
+   ]
+  },
+  "kholodets": {
+   "title": "Orosz kocsonya",
+   "description": "Hús áttetsző kocsonyában, fokhagymával és erős mustárral.",
+   "steps": [
+    {
+     "text": "Öntsd fel a csülköt és a marhahúst hideg vízzel, forrald 10 percig, a vizet öntsd le, a húst öblítsd le.",
+     "tip": "Ez az áttetsző kocsonya titka."
+    },
+    {
+     "text": "Öntsd fel 3 liter friss vízzel, és nagyon gyengén főzd 5 órán át.",
+     "tip": "A víz épp csak mozogjon, és nem szabad pótolni."
+    },
+    {
+     "text": "Add hozzá a hámozatlan hagymát, a sárgarépát és a babérlevelet, sózd meg, és főzd még egy órát.",
+     "done": "A hús leválik a csontról, a lé ragad az ujjadhoz."
+    },
+    {
+     "text": "Szedd le a húst a csontról, tépkedd szét, és keverd össze a zúzott fokhagymával. Oszd tálakba, és öntsd rá a leszűrt levet."
+    },
+    {
+     "text": "Hűtsd ki, majd tedd egy éjszakára a hűtőbe.",
+     "done": "A kocsonya megtartja az alakját, ha megdöntöd a tálat."
+    },
+    {
+     "text": "Szedd le a zsírt, és mustárral tálald."
+    }
+   ]
+  },
+  "vinegret": {
+   "title": "Vinegret",
+   "description": "Céklasaláta savanyú káposztával és babbal.",
+   "steps": [
+    {
+     "text": "Főzd meg a céklát, a burgonyát és a sárgarépát héjában, hűtsd ki és hámozd meg.",
+     "tip": "A burgonyát és a sárgarépát 25 perc után vedd ki, a céklának egy teljes óra kell."
+    },
+    {
+     "text": "Kockázd fel a céklát, és keverd össze az olajjal.",
+     "tip": "Az olaj bezárja a levét, így a többi zöldség megőrzi a színét."
+    },
+    {
+     "text": "Kockázd fel a burgonyát, a sárgarépát, az uborkát és a hagymát."
+    },
+    {
+     "text": "Keverd össze az egészet a kinyomkodott káposztával és a lecsepegtetett babbal, és sózd meg."
+    },
+    {
+     "text": "Tálalás előtt hagyd fél órát a hűtőben."
+    }
+   ]
+  },
+  "herring_potatoes": {
+   "title": "Hering burgonyával és hagymával",
+   "description": "Egyszerű előétel, ami elsőként fogy el.",
+   "steps": [
+    {
+     "text": "Hámozd meg a burgonyát, és főzd meg sós vízben.",
+     "done": "A kés könnyen belemegy."
+    },
+    {
+     "text": "Vágd a hagymát vékony karikákra, locsold meg az ecettel, adj hozzá egy csipet cukrot, és hagyd pácolódni."
+    },
+    {
+     "text": "Szedd ki a hering szálkáit, és vágd szeletekre. A kaprot aprítsd fel."
+    },
+    {
+     "text": "Rendezd tányérra a forró burgonyát, a heringet és a hagymát, locsold meg olajjal, és szórd meg kaporral."
+    }
+   ]
+  },
+  "caviar_blini": {
+   "title": "Blini lazackaviárral",
+   "description": "Pihe-puha élesztős palacsinta tejföllel és kaviárral.",
+   "steps": [
+    {
+     "text": "Keverd simára a lisztet, az élesztőt, a langyos tejet, a tojást, a cukrot és egy csipet sót."
+    },
+    {
+     "text": "Takard le, és hagyd meleg helyen egy órát.",
+     "done": "A tészta megkelt, és tele van buborékkal."
+    },
+    {
+     "text": "Kend ki a forró serpenyőt vajjal, és önts bele egy vékony réteg tésztát. A tálban lévő tésztát ne keverd fel.",
+     "done": "A felülete száraz és lyukacsos."
+    },
+    {
+     "text": "Fordítsd meg, és röviden pirítsd meg. Ismételd a többi tésztával."
+    },
+    {
+     "text": "Melegen, tejföllel és kaviárral tálald.",
+     "tip": "A kaviárt csak közvetlenül tálalás előtt vedd ki a hűtőből."
+    }
+   ]
+  },
+  "pelmeni": {
+   "title": "Házi pelmenyi",
+   "description": "Szaftos húsos táska, amit családdal a legjobb hajtogatni.",
+   "steps": [
+    {
+     "text": "Gyúrj kemény tésztát a lisztből, a tojásból, egy teáskanál sóból és kb. 200 ml vízből. Takard le, és pihentesd 30 percig."
+    },
+    {
+     "text": "Keverd össze a darált húst a reszelt hagymával, a zúzott fokhagymával, sóval, borssal és 80 ml jeges vízzel.",
+     "tip": "A jeges víztől lesz szaftos a töltelék."
+    },
+    {
+     "text": "Nyújtsd ki a tésztát, szúrj ki 5 cm-es köröket, tegyél rájuk kevés tölteléket, hajtsd félbe, és nyomd össze a sarkait.",
+     "tip": "A felesleget lisztezett deszkán fagyaszd le, és fagyosan főzd ki."
+    },
+    {
+     "text": "Főzd ki részletekben sós vízben a babérlevéllel.",
+     "done": "Már 4–5 perce úsznak, és a hús belül nem rózsaszín."
+    },
+    {
+     "text": "Forgasd meg a vajban, és tejföllel tálald."
+    }
+   ]
+  },
+  "solyanka": {
+   "title": "Szoljanka",
+   "description": "Tartalmas, savanykás leves kolbásszal és citrommal.",
+   "steps": [
+    {
+     "text": "Öntsd fel a marhahúst 2 liter vízzel, add hozzá a babérlevelet, és lassú tűzön főzd."
+    },
+    {
+     "text": "Pirítsd meg az olajon a kockára vágott hagymát és uborkát, és keverd bele a paradicsompürét."
+    },
+    {
+     "text": "Szeleteld fel a kolbászt és a sonkát, és pirítsd meg serpenyőben."
+    },
+    {
+     "text": "Vedd ki a marhahúst, vágd fel, és tedd vissza a fazékba a serpenyő tartalmával és az olajbogyóval. Főzd tovább.",
+     "tip": "Sózás előtt kóstold meg: az uborka és a kolbász már sós.",
+     "done": "A marhahús puha."
+    },
+    {
+     "text": "Citromkarikával és egy kanál tejföllel tálald."
+    }
+   ]
+  },
+  "kapustnica": {
+   "title": "Karácsonyi káposztaleves",
+   "description": "Szlovák kapustnica savanyú káposztával, kolbásszal és gombával.",
+   "steps": [
+    {
+     "text": "Vágd kockára a sertéshúst, szeletekre a kolbászt és a gombát, a hagymát és a fokhagymát aprítsd fel."
+    },
+    {
+     "text": "Pirítsd meg egy fazékban a kolbászt a hagymával, majd add hozzá a sertéshúst, és pirítsd meg.",
+     "tip": "A kolbászból elég zsír sül ki, olaj nem kell."
+    },
+    {
+     "text": "Add hozzá a fokhagymát, a pirospaprikát, a káposztát, a babérlevelet és 1,5 liter vizet, és lassú tűzön főzd."
+    },
+    {
+     "text": "Add hozzá a gombát, és főzd tovább.",
+     "done": "A sertéshús szétesik a kanál alatt."
+    },
+    {
+     "text": "Tejföllel tálald.",
+     "tip": "Másnap felmelegítve még finomabb."
+    }
+   ]
+  },
+  "plov": {
+   "title": "Plov",
+   "description": "Aranyló rizs marhahússal, sárgarépával és egész fokhagymával.",
+   "steps": [
+    {
+     "text": "Vágd a marhahúst nagy kockákra, a sárgarépát vastag hasábokra, a hagymát karikákra. Mosd át a rizst, amíg a víz tiszta nem lesz."
+    },
+    {
+     "text": "Forrósítsd fel az olajat egy nehéz fazékban, pirítsd meg a marhahúst, majd add hozzá a hagymát és a sárgarépát."
+    },
+    {
+     "text": "Adj hozzá római köményt, sót és annyi vizet, hogy ellepje a húst, és fedő alatt párold.",
+     "done": "A marhahús puha."
+    },
+    {
+     "text": "Keverés nélkül terítsd rá a rizst, öntsd fel forró vízzel 1,5 cm-rel a rizs fölé, és nyomd bele a hámozatlan fokhagymát. Fedő nélkül főzd.",
+     "done": "A víz felszívódott."
+    },
+    {
+     "text": "Vedd le a tűzről, takard le konyharuhával és fedővel, és pihentesd.",
+     "tip": "Tálalásig ne keverd meg a rizst."
+    },
+    {
+     "text": "Óvatosan forgasd át alulról felfelé, és tálald."
+    }
+   ]
+  },
+  "beef_stroganoff": {
+   "title": "Sztroganoff-bélszín",
+   "description": "Omlós marhacsíkok tejszínes gombaszószban.",
+   "steps": [
+    {
+     "text": "Vágd a marhahúst a rostokra merőlegesen vékony csíkokra. A gombát és a hagymát szeleteld fel, a petrezselymet aprítsd fel."
+    },
+    {
+     "text": "Főzd ki a tésztát sós vízben, és szűrd le."
+    },
+    {
+     "text": "Süsd meg a marhahúst kis adagokban, erős tűzön a vaj felén, és tedd félre.",
+     "tip": "Ha tele a serpenyő, a hús párolódik, nem pirul."
+    },
+    {
+     "text": "Pirítsd meg a hagymát és a gombát a maradék vajon.",
+     "done": "A leve elpárolgott, a gomba megpirult."
+    },
+    {
+     "text": "Keverd bele a lisztet, az alaplevet, a mustárt és a tejfölt, tedd vissza a marhahúst, és melegítsd át.",
+     "tip": "Ne forrald fel, különben a tejföl kicsapódik."
+    },
+    {
+     "text": "Tésztával és petrezselyemmel tálald."
+    }
+   ]
+  },
+  "medovik": {
+   "title": "Medovik mézes torta",
+   "description": "Vékony mézes lapok tejfölös krémmel.",
+   "steps": [
+    {
+     "text": "Olvaszd fel vízgőz fölött a mézet, a vajat és a cukor felét."
+    },
+    {
+     "text": "Vedd le a tűzről, és hűtsd pár percig. Gyorsan keverd bele a tojást, majd a sütőport és a lisztet.",
+     "done": "A tészta puha és kissé ragacsos."
+    },
+    {
+     "text": "Csomagold be, és hűtsd fél órát."
+    },
+    {
+     "text": "Oszd a tésztát 8 részre, nyújts vékony köröket, és egyesével süsd meg.",
+     "done": "Kb. 5 perc után aranybarnák. Forrón vágd körbe, a morzsát tedd félre."
+    },
+    {
+     "text": "Verd fel a hideg tejfölt a maradék cukorral és a vaníliás cukorral. Kend meg a lapokat, és rakd egymásra."
+    },
+    {
+     "text": "Szórd be a morzsával, és tedd egy éjszakára a hűtőbe.",
+     "tip": "A lapok csak 8 óra után puhulnak meg."
+    }
+   ]
+  },
+  "gingerbread": {
+   "title": "Karácsonyi mézeskalács",
+   "description": "Fűszeres keksz, amitől az egész ház karácsonyillatú.",
+   "steps": [
+    {
+     "text": "Melegítsd a mézet, a vajat és a cukrot, amíg felolvad, majd hűtsd 10 percig."
+    },
+    {
+     "text": "Keverd bele a lisztet, a reszelt gyömbért, a fahéjat, a sütőport és a tojást.",
+     "done": "A tészta sima és puha."
+    },
+    {
+     "text": "Csomagold be, és hűtsd egy órát."
+    },
+    {
+     "text": "Nyújtsd 5 mm-esre, szúrj ki formákat, és süsd meg.",
+     "done": "A széle épp csak pirul. A közepe hűlés közben keményedik meg."
+    },
+    {
+     "text": "Hűtsd ki, és díszítsd.",
+     "tip": "Fémdobozban akár 3 hétig eláll, és idővel puhul."
+    }
+   ]
+  },
+  "stuffed_eggs": {
+   "title": "Töltött tojás",
+   "description": "Gyors előétel abból, ami mindig van a hűtőben.",
+   "steps": [
+    {
+     "text": "Főzd keményre a tojást, és hűtsd le hideg vízben.",
+     "tip": "Az egyhetes tojást könnyebb pucolni, mint a frisset."
+    },
+    {
+     "text": "Pucold meg, vágd félbe hosszában, és vedd ki a sárgáját."
+    },
+    {
+     "text": "Törd össze a sárgáját a majonézzel, a mustárral és egy csipet sóval.",
+     "done": "A töltelék sima és tartja a formáját."
+    },
+    {
+     "text": "Töltsd meg a fehérjéket, és szórd meg pirospaprikával."
+    }
+   ]
+  },
+  "roast_pork": {
+   "title": "Fokhagymás sertéssült",
+   "description": "Ünnepi sült, ami hidegen is finom.",
+   "steps": [
+    {
+     "text": "Töröld szárazra a sertéshúst, vagdosd be mélyen minden oldalon, és dugj bele fokhagymaszeleteket. Dörzsöld be sóval és borssal."
+    },
+    {
+     "text": "Keverd össze a mustárt, a mézet és a pirospaprikát, és kend be vele a húst.",
+     "tip": "Ha van időd, hagyd egy éjszakára a hűtőben."
+    },
+    {
+     "text": "Tedd tepsibe egy pohár vízzel, fedd le, és süsd."
+    },
+    {
+     "text": "Vedd le a fedőt, add hozzá a sárgarépa- és burgonyadarabokat, az olajat és sót, és süsd tovább.",
+     "done": "75 °C a közepén, aranyló kéreg."
+    },
+    {
+     "text": "Vedd ki a húst, takard le, és pihentesd.",
+     "tip": "Így a szaftja benne marad."
+    },
+    {
+     "text": "Szeleteld fel, és a zöldségekkel meg a pecsenyelével tálald."
+    }
+   ]
+  },
+  "onion_soup": {
+   "title": "Francia hagymaleves",
+   "description": "Édes, karamellizált hagyma sajtos kéreg alatt.",
+   "steps": [
+    {
+     "text": "Vágd a hagymát vékony félkarikákra."
+    },
+    {
+     "text": "Lassan párold a vajon a cukorral és egy csipet sóval, gyakran kevergesd.",
+     "tip": "Türelem kell hozzá: erős tűzön a hagyma megég, nem édesedik meg.",
+     "done": "A hagyma puha és mélyen aranybarna."
+    },
+    {
+     "text": "Keverd bele a lisztet, öntsd fel az alaplével, add hozzá a babérlevelet, és lassú tűzön főzd."
+    },
+    {
+     "text": "Merd hőálló tálakba, tegyél rá kenyeret és reszelt cheddart, és pirítsd rá a sütőben.",
+     "done": "A sajt bugyog és aranybarna."
+    },
+    {
+     "text": "Borsozd meg, és óvatosan tálald, a tálak forrók."
+    }
+   ]
+  },
+  "potato_gratin": {
+   "title": "Csőben sült burgonya",
+   "description": "Vékony burgonyaszeletek fokhagymás tejszínben.",
+   "steps": [
+    {
+     "text": "Hámozd meg a burgonyát, és vágd 3 mm-es szeletekre.",
+     "tip": "A szeleteket ne öblítsd le: a keményítő sűríti a szószt."
+    },
+    {
+     "text": "Melegítsd fel a tejszínt, a tejet, a zúzott fokhagymát és sót, add hozzá a burgonyát, és lassú tűzön főzd."
+    },
+    {
+     "text": "Vajazz ki egy tálat, öntsd bele a burgonyát a tejszínnel, és szórd meg reszelt cheddarral."
+    },
+    {
+     "text": "Süsd meg.",
+     "done": "A teteje aranybarna, és a kés könnyen belemegy."
+    },
+    {
+     "text": "Pihentesd 10 percig, hogy a szósz besűrűsödjön."
+    }
+   ]
+  },
+  "shepherds_pie": {
+   "title": "Pásztorpite",
+   "description": "Szaftos darált hús burgonyapüré alatt.",
+   "steps": [
+    {
+     "text": "Hámozd meg a burgonyát, főzd meg sós vízben, és szűrd le."
+    },
+    {
+     "text": "Pirítsd meg a húst száraz serpenyőben, és add hozzá a kockára vágott hagymát és sárgarépát.",
+     "done": "A hús már nem rózsaszín."
+    },
+    {
+     "text": "Keverd bele a paradicsompürét, az alaplevet és a borsót, és főzd sűrűre."
+    },
+    {
+     "text": "Törd össze a burgonyát a vajjal és a forró tejjel."
+    },
+    {
+     "text": "Tedd a tölteléket egy tálba, fedd be a pürével, szórd meg cheddarral, és süsd meg.",
+     "tip": "Húzz bele villával barázdákat: ropogósak lesznek.",
+     "done": "A teteje aranybarna, a széle bugyog."
+    },
+    {
+     "text": "Pihentesd pár percig, és tálald."
+    }
+   ]
+  },
+  "beef_stew": {
+   "title": "Téli marharagu",
+   "description": "Lassan párolt ragu hideg estékre.",
+   "steps": [
+    {
+     "text": "Vágd a marhahúst nagy kockákra, és forgasd meg sós lisztben. Vágd fel a zöldségeket."
+    },
+    {
+     "text": "Pirítsd meg a marhahúst adagokban az olajon, és tedd félre.",
+     "tip": "Az edény aljára sült réteg adja a ragu ízét."
+    },
+    {
+     "text": "Ugyanabban a fazékban párold puhára a hagymát és a sárgarépát, add hozzá a fokhagymát és a paradicsompürét."
+    },
+    {
+     "text": "Tedd vissza a marhahúst, add hozzá az alaplevet és a babérlevelet, és fedő alatt párold."
+    },
+    {
+     "text": "Add hozzá a burgonyát, és párold tovább.",
+     "done": "A marhahús szétesik a villa alatt."
+    },
+    {
+     "text": "Sózd meg, és petrezselyemmel tálald."
+    }
+   ]
+  },
+  "hot_chocolate": {
+   "title": "Sűrű forró csokoládé",
+   "description": "Igazi csokoládé meleg tejben felolvasztva.",
+   "steps": [
+    {
+     "text": "Vágd apróra a csokoládét."
+    },
+    {
+     "text": "Melegítsd a tejet a kakaóval, a cukorral és a fahéjjal, közben habverővel kevergesd.",
+     "tip": "A tej ne forrjon fel."
+    },
+    {
+     "text": "Vedd le a tűzről, és keverd bele a csokoládét.",
+     "done": "Az ital sima és fényes."
+    },
+    {
+     "text": "Verd fel a tejszínt, tedd a tetejére, és tálald."
+    }
+   ]
+  },
+  "winter_punch": {
+   "title": "Fűszeres gyümölcspuncs",
+   "description": "Forró, alkoholmentes ital naranccsal és fahéjjal.",
+   "steps": [
+    {
+     "text": "Mosd meg alaposan a narancsot és az almát, és szeleteld fel. A gyömbért is szeleteld fel."
+    },
+    {
+     "text": "Öntsd fel a bogyós gyümölcsöt, a narancs felét, az almát, a gyömbért és a fahéjat 1 liter vízzel, és lassú tűzön főzd.",
+     "done": "A gyümölcs kipukkadt, az ital mélyvörös."
+    },
+    {
+     "text": "Vedd le a tűzről, és fedő alatt hagyd állni."
+    },
+    {
+     "text": "Szűrd le, keverd bele a mézet, és forrón tálald a maradék naranccsal.",
+     "tip": "A mézet a végén, ízlés szerint add hozzá, mert a bogyós gyümölcs savanyú lehet."
+    }
+   ]
+  },
+  "baked_apples": {
+   "title": "Diós sült alma",
+   "description": "Puha alma mézzel és ropogós töltelékkel.",
+   "steps": [
+    {
+     "text": "Vájd ki az almák magházát úgy, hogy az aljuk egész maradjon. A diót aprítsd fel.",
+     "tip": "A kemény, savanykás alma tartja legjobban a formáját."
+    },
+    {
+     "text": "Keverd össze a diót a mézzel, a fahéjjal és a puha vajjal, és töltsd meg az almákat."
+    },
+    {
+     "text": "Tedd tálba kevés vízzel, és süsd meg.",
+     "done": "A héja felrepedt, az alma puha."
+    },
+    {
+     "text": "Melegen tálald a tál levével."
+    }
+   ]
+  },
+  "butter_cookies": {
+   "title": "Karácsonyi vajas keksz",
+   "description": "Omlós csillagok, amik elolvadnak a szádban.",
+   "steps": [
+    {
+     "text": "Morzsold el a vajat a liszttel, add hozzá a cukrot, a vaníliás cukrot és a tojást, és gyorsan gyúrd össze."
+    },
+    {
+     "text": "Csomagold be, és hűtsd fél órát."
+    },
+    {
+     "text": "Nyújtsd 4 mm-esre, és szúrj ki csillagokat és köröket.",
+     "tip": "A kiszúrót mártsd lisztbe, és semmi sem ragad le."
+    },
+    {
+     "text": "Süsd meg.",
+     "done": "A széle halvány aranyszínű."
+    },
+    {
+     "text": "Hagyd kihűlni a tepsin.",
+     "tip": "A forró keksz törékeny, ne szedd le azonnal."
+    }
+   ]
+  },
+  "cinnamon_rolls": {
+   "title": "Fahéjas csiga",
+   "description": "Puha csigák ragacsos fahéjas töltelékkel.",
+   "steps": [
+    {
+     "text": "Dagaszd 10 percig a lisztet, az élesztőt, a langyos tejet, a tojást, a cukor harmadát, egy csipet sót és 60 g vajat.",
+     "done": "A tészta sima, és nem ragad a kezedhez."
+    },
+    {
+     "text": "Takard le, és hagyd meleg helyen egy órát.",
+     "done": "A tészta a duplájára nőtt."
+    },
+    {
+     "text": "Nyújtsd téglalapra, kend meg a maradék puha vajjal, szórd meg a maradék cukorral és a fahéjjal. Tekerd fel, és vágd 12 darabra.",
+     "tip": "Erős cérnával vágd, így megtartják a formájukat."
+    },
+    {
+     "text": "Rakd egymástól távolabb egy tepsibe, és hagyd megkelni."
+    },
+    {
+     "text": "Süsd meg.",
+     "done": "A teteje aranybarna."
+    },
+    {
+     "text": "Még melegen kend meg a krémsajttal."
+    }
+   ]
+  },
+  "pavlova": {
+   "title": "Pavlova bogyós gyümölcsökkel",
+   "description": "Ropogós habcsók, puha belső és tejszínfelhő.",
+   "steps": [
+    {
+     "text": "Verd fel a tojásfehérjét egy csipet sóval, és kanalanként add hozzá a cukrot.",
+     "tip": "Egy csepp sárgája se kerüljön bele, különben nem verhető fel.",
+     "done": "A hab fényes, és kemény csúcsokat tart."
+    },
+    {
+     "text": "Óvatosan forgasd bele a keményítőt és az ecetet."
+    },
+    {
+     "text": "Kenj sütőpapírra egy 20 cm-es kört, és süsd meg.",
+     "done": "Kívül száraz és világos."
+    },
+    {
+     "text": "Kapcsold ki a sütőt, és hagyd benne hűlni egy órát.",
+     "tip": "Ha túl gyorsan hűl, megreped."
+    },
+    {
+     "text": "Közvetlenül tálalás előtt díszítsd tejszínhabbal és gyümölccsel."
+    }
+   ]
+  },
+  "creamy_meatballs": {
+   "title": "Tejszínes húsgolyók pürével",
+   "description": "Svédes, otthonos fogás bogyós gyümölccsel.",
+   "steps": [
+    {
+     "text": "Keverd össze a darált húst, a reszelt hagymát, a zsemlemorzsát, a tojást, 50 ml tejet és sót. Nedves kézzel formázz kis golyókat."
+    },
+    {
+     "text": "Hámozd meg a burgonyát, főzd meg sós vízben, és szűrd le."
+    },
+    {
+     "text": "Pirítsd körbe a húsgolyókat a vaj felén, és tedd félre.",
+     "done": "71 °C a közepén."
+    },
+    {
+     "text": "Ugyanabban a serpenyőben keverd el a lisztet, öntsd hozzá az alaplevet, a tejszínt és a szójaszószt, és főzd össze. Tedd vissza a húsgolyókat.",
+     "done": "A szósz bevonja a kanalat."
+    },
+    {
+     "text": "Törd össze a burgonyát a maradék vajjal és a forró tejjel."
+    },
+    {
+     "text": "Uborkaszeletekkel és bogyós gyümölccsel tálald."
+    }
+   ]
+  },
+  "baked_fish": {
+   "title": "Sült hal citrommal és kaporral",
+   "description": "Könnyű főétel 40 perc alatt.",
+   "steps": [
+    {
+     "text": "Szeleteld fel a citromot, a paradicsomot és a hagymát, a fokhagymát és a kaprot aprítsd fel."
+    },
+    {
+     "text": "Töröld szárazra a halat, és dörzsöld be az olajjal, a fokhagymával, a kaporral, a pirospaprikával és sóval.",
+     "tip": "Húzd végig az ujjad a filéken, hogy megtaláld a szálkákat."
+    },
+    {
+     "text": "Fektesd a halat a citromszeletekre, és süsd meg.",
+     "done": "63 °C belül, a húsa könnyen lemezesen szétválik."
+    },
+    {
+     "text": "Paradicsommal, hagymával és kenyérrel tálald."
+    }
+   ]
+  },
+  "buckwheat_meatballs": {
+   "title": "Hajdina húsgombóccal",
+   "description": "Házias étel paradicsomszósszal.",
+   "steps": [
+    {
+     "text": "Öblítsd le a hajdinát, öntsd fel kétszeres mennyiségű vízzel, sózd meg, és fedő alatt, lassú tűzön főzd.",
+     "done": "A víz felszívódott, a szemek peregnek."
+    },
+    {
+     "text": "Keverd össze a darált húst, a reszelt hagymát, a tojást, a zsemlemorzsát és sót, és formázz kis golyókat."
+    },
+    {
+     "text": "Pirítsd meg a húsgombócokat az olajon minden oldalukon."
+    },
+    {
+     "text": "Add hozzá a paradicsomot és a zúzott fokhagymát, és párold.",
+     "done": "71 °C a közepén, a szósz sűrű."
+    },
+    {
+     "text": "Hajdinával és petrezselyemmel tálald."
+    }
+   ]
+  },
+  "pea_soup": {
+   "title": "Sárgaborsó-krémleves",
+   "description": "Sűrű, melengető és nagyon olcsó.",
+   "steps": [
+    {
+     "text": "Öblítsd le a sárgaborsót. A hagymát és a sárgarépát kockázd fel, a fokhagymát aprítsd fel.",
+     "tip": "Pár óra áztatás után gyorsabban megfő."
+    },
+    {
+     "text": "Párold puhára a zöldségeket a vajon."
+    },
+    {
+     "text": "Add hozzá a sárgaborsót, az alaplevet és a babérlevelet, lassú tűzön főzd, és szedd le a habját.",
+     "done": "A borsó szétesik."
+    },
+    {
+     "text": "Vedd ki a babérlevelet, turmixold simára, és sózd meg.",
+     "tip": "A végén sózd: sós vízben lassabban puhul a borsó."
+    },
+    {
+     "text": "Petrezselyemmel és egy csepp olajjal tálald."
+    }
+   ]
+  },
+  "khachapuri": {
+   "title": "Adzsar hacsapuri",
+   "description": "Tésztacsónak olvadt sajttal és tojássárgájával.",
+   "steps": [
+    {
+     "text": "Dagaszd 10 percig a lisztet, az élesztőt, a langyos tejet, a cukrot és egy csipet sót.",
+     "done": "A tészta puha és rugalmas."
+    },
+    {
+     "text": "Takard le, és hagyd meleg helyen egy órát.",
+     "done": "A tészta a duplájára nőtt."
+    },
+    {
+     "text": "Keverd össze a reszelt mozzarellát és a morzsolt fetát. Formázz 3 csónakot, és töltsd meg a sajttal."
+    },
+    {
+     "text": "Süsd forró tepsin.",
+     "done": "A széle aranybarna, a sajt elolvadt."
+    },
+    {
+     "text": "Nyomj mélyedést mindegyik csónakba, üss bele egy tojást, és tedd vissza a sütőbe.",
+     "done": "A fehérje megszilárdult. Süsd tovább, ha a kemény sárgáját szereted."
+    },
+    {
+     "text": "Adj rá vajat, és forrón tálald.",
+     "tip": "Tépd le a szélét, és mártogasd a sajtba."
+    }
+   ]
+  },
+  "kharcho": {
+   "title": "Harcso",
+   "description": "Grúz marhahúsleves rizzsel és dióval.",
+   "steps": [
+    {
+     "text": "Öntsd fel a marhahúst 2 liter vízzel, add hozzá a babérlevelet, és lassú tűzön főzd.",
+     "tip": "Szedd le a habját, és tiszta marad a leve."
+    },
+    {
+     "text": "Párold puhára az olajon a kockára vágott hagymát, és keverd bele a paradicsompürét."
+    },
+    {
+     "text": "Vágd fel a marhahúst, és tedd vissza a fazékba a hagymával, a rizzsel, a darált dióval és az aprított chilivel. Főzd tovább.",
+     "done": "A rizs és a marhahús puha."
+    },
+    {
+     "text": "Vedd le a tűzről, add hozzá a zúzott fokhagymát és az aprított petrezselymet, és fedő alatt pihentesd."
+    },
+    {
+     "text": "Sózd, borsozd, és tálald."
+    }
+   ]
+  },
+  "butter_chicken": {
+   "title": "Vajas csirke",
+   "description": "Omlós csirke krémes paradicsomszószban.",
+   "steps": [
+    {
+     "text": "Kockázd fel a csirkét, és keverd össze a joghurttal, a curryporral, a fokhagyma felével és a reszelt gyömbérrel. Hűtsd 30 percig.",
+     "tip": "Nyers csirke után mosd meg a kezed, a kést és a deszkát."
+    },
+    {
+     "text": "Öblítsd le a rizst, öntsd fel kétszeres mennyiségű vízzel, és fedő alatt, lassú tűzön főzd."
+    },
+    {
+     "text": "Pirítsd meg a csirkét a vaj felén, és tedd félre."
+    },
+    {
+     "text": "Ugyanabban a serpenyőben párold puhára a kockára vágott hagymát és a maradék fokhagymát, add hozzá a paradicsomot, és főzd össze."
+    },
+    {
+     "text": "Add hozzá a tejszínt, a maradék vajat és a csirkét, és főzd tovább.",
+     "done": "74 °C a csirke belsejében, a szósz selymes."
+    },
+    {
+     "text": "Sózd meg, és rizzsel tálald."
+    }
+   ]
+  },
+  "pad_thai": {
+   "title": "Garnélás pad thai",
+   "description": "Édes, savanyú és sós tészta földimogyoróval.",
+   "steps": [
+    {
+     "text": "Áztasd a rizstésztát forró vízbe, és szűrd le.",
+     "done": "Hajlik, de a közepe még feszes."
+    },
+    {
+     "text": "Aprítsd fel a fokhagymát, az újhagymát, a földimogyorót és a chilit. Keverd össze a szójaszószt a cukorral és fél citrom levével."
+    },
+    {
+     "text": "Pirítsd meg erős tűzön az olajon a garnélát a fokhagymával.",
+     "done": "A garnéla rózsaszín és összegöndörödött."
+    },
+    {
+     "text": "Húzd félre, üsd fel a tojást, és keverd, amíg megköt."
+    },
+    {
+     "text": "Add hozzá a tésztát, a szószt és az újhagymát, és gyorsan pirítsd át.",
+     "tip": "Száraz? Adj hozzá egy kanál vizet."
+    },
+    {
+     "text": "Földimogyoróval, chilivel és citrommal tálald."
+    }
+   ]
+  },
+  "tomato_gnocchi": {
+   "title": "Gnocchi paradicsomszószban",
+   "description": "Házi burgonyagombócok, könnyűek, mint a felhő.",
+   "steps": [
+    {
+     "text": "Főzd meg a burgonyát héjában, forrón hámozd meg, és törd össze.",
+     "tip": "A lisztes burgonyához kevesebb liszt kell, így könnyű marad a gnocchi."
+    },
+    {
+     "text": "Gyorsan keverd össze a liszttel, a tojással és sóval, sodorj rudakat, és vágd 2 cm-es darabokra."
+    },
+    {
+     "text": "Melegítsd meg az aprított fokhagymát az olajon, add hozzá a paradicsomot, és főzd össze.",
+     "done": "A szósz sűrű."
+    },
+    {
+     "text": "Főzd ki a gnocchit adagokban, sós vízben.",
+     "done": "Feljön a víz tetejére."
+    },
+    {
+     "text": "Forgasd össze a szósszal, és adj hozzá tépett mozzarellát és bazsalikomot."
+    }
+   ]
+  },
+  "mac_and_cheese": {
+   "title": "Amerikai sajtos makaróni",
+   "description": "Krémes, nyúlós, és 25 perc alatt kész.",
+   "steps": [
+    {
+     "text": "Főzd ki a tésztát sós vízben, és szűrd le."
+    },
+    {
+     "text": "Olvaszd fel a vajat, keverd bele a lisztet, és pirítsd 2 percig."
+    },
+    {
+     "text": "Apránként öntsd hozzá a tejet, közben habverővel keverd, és főzd össze.",
+     "done": "A szósz bevonja a kanalat."
+    },
+    {
+     "text": "Vedd le a tűzről, és keverd bele a reszelt cheddart és a mustárt.",
+     "tip": "Ha a szósz felforr, a sajt szemcsés lesz."
+    },
+    {
+     "text": "Keverd össze a tésztával, és azonnal tálald."
+    }
+   ]
+  },
+  "waffles": {
+   "title": "Ropogós gofri",
+   "description": "Kívül aranybarna, belül levegős. Gofrisütő kell hozzá.",
+   "steps": [
+    {
+     "text": "Keverd össze a lisztet, a sütőport, a cukrot és egy csipet sót."
+    },
+    {
+     "text": "Add hozzá a tojást, a tejet és az olvasztott vajat, és röviden keverd össze.",
+     "tip": "Pár csomó nem baj: a túlkevert tésztától kemény lesz a gofri."
+    },
+    {
+     "text": "Forrósítsd fel a gofrisütőt, és süsd ki adagokban, egyenként kb. 5 percig.",
+     "done": "A gofri aranybarna, és már nem gőzöl."
+    },
+    {
+     "text": "Azonnal tálald bogyós gyümölccsel és mézzel."
+    }
+   ]
+  },
+  "falafel": {
+   "title": "Falafel tahinis szósszal",
+   "description": "Ropogós csicseriborsó-golyók friss zöldségekkel.",
+   "steps": [
+    {
+     "text": "Jól szárítsd meg a csicseriborsót, és darabosan pürésítsd a hagymával, a fokhagymával, a petrezselyemmel, a római köménnyel, a liszttel és sóval.",
+     "tip": "Nedves csicseriborsóból szétesik a falafel, ezért itasd le konyharuhával."
+    },
+    {
+     "text": "Hűtsd 20 percig, és formázz kis golyókat."
+    },
+    {
+     "text": "Süsd ki adagokban forró olajban, forgatva.",
+     "done": "Mélyen aranybarna és minden oldalán ropogós."
+    },
+    {
+     "text": "Keverd össze a joghurtot a tahinivel, a citromlével és sóval."
+    },
+    {
+     "text": "A szósszal, uborka- és paradicsomszeletekkel tálald."
+    }
+   ]
+  },
+  "shrimp_pasta": {
+   "title": "Krémes garnélás tészta",
+   "description": "Éttermi vacsora 25 perc alatt.",
+   "steps": [
+    {
+     "text": "Főzd ki a tésztát sós vízben, és tegyél félre egy csésze főzővizet."
+    },
+    {
+     "text": "Töröld szárazra a garnélát, a fokhagymát és a petrezselymet aprítsd fel."
+    },
+    {
+     "text": "Pirítsd meg a garnélát a vajon, az utolsó percben add hozzá a fokhagymát.",
+     "tip": "Ha túlsütöd, gumiszerű lesz.",
+     "done": "A garnéla rózsaszín és összegöndörödött."
+    },
+    {
+     "text": "Öntsd hozzá a tejszínt, add hozzá a parmezánt, és melegítsd át."
+    },
+    {
+     "text": "Keverd össze a tésztával és kevés főzővízzel, petrezselyemmel és citromlével tálald."
+    }
+   ]
+  },
+  "bruschetta": {
+   "title": "Paradicsomos bruschetta",
+   "description": "Ropogós kenyér lédús paradicsommal és bazsalikommal.",
+   "steps": [
+    {
+     "text": "Kockázd fel a paradicsomot, tépd szét a bazsalikomot, és keverd össze az olaj kétharmadával és sóval.",
+     "tip": "A felesleges levét öntsd le, így a kenyér ropogós marad."
+    },
+    {
+     "text": "Kend meg a kenyeret a maradék olajjal, és pirítsd meg serpenyőben mindkét oldalát."
+    },
+    {
+     "text": "Dörzsöld be a forró kenyeret fokhagymával, és kend meg krémsajttal."
+    },
+    {
+     "text": "Tedd rá a paradicsomot, és azonnal tálald."
+    }
+   ]
+  },
+  "caprese": {
+   "title": "Caprese saláta",
+   "description": "Három hozzávaló Olaszország színeiben.",
+   "steps": [
+    {
+     "text": "Vágd a paradicsomot és a mozzarellát egyforma vastag szeletekre."
+    },
+    {
+     "text": "Felváltva rendezd tányérra, és tegyél közéjük bazsalikomleveleket."
+    },
+    {
+     "text": "Hagyd 5 percig szobahőmérsékleten.",
+     "tip": "A hideg paradicsomnak alig van íze."
+    },
+    {
+     "text": "Locsold meg olajjal, sózd és borsozd."
+    }
+   ]
+  },
+  "quesadilla": {
+   "title": "Csirkés quesadilla",
+   "description": "Ropogós tortilla csirkével és nyúlós sajttal.",
+   "steps": [
+    {
+     "text": "Vágd vékony csíkokra a csirkét, a paprikát és a hagymát.",
+     "tip": "A nyers csirkéhez használj külön deszkát."
+    },
+    {
+     "text": "Pirítsd meg az olajon római köménnyel, pirospaprikával és sóval.",
+     "done": "A csirke belül fehér, sehol sem rózsaszín."
+    },
+    {
+     "text": "Oszd el a tölteléket és a reszelt cheddart a tortillák felén, és hajtsd össze."
+    },
+    {
+     "text": "Pirítsd meg száraz serpenyőben mindkét oldalát.",
+     "done": "A tortilla ropogós, a sajt elolvadt."
+    },
+    {
+     "text": "Vágd háromszögekre, és joghurttal tálald."
+    }
+   ]
+  },
+  "steak_peppers": {
+   "title": "Steak paprikával",
+   "description": "Kívül kérges, belül szaftos, édes zöldségekkel.",
+   "steps": [
+    {
+     "text": "Szeleteld fel a paprikát és a hagymát. A steaket töröld szárazra, és sózd meg.",
+     "tip": "A steaket 30 perccel sütés előtt vedd ki a hűtőből."
+    },
+    {
+     "text": "Pirítsd meg a zöldségeket az olaj felén, és tedd félre.",
+     "done": "Puha, pirult szélekkel."
+    },
+    {
+     "text": "Süsd a steaket a maradék olajon, nagyon erős tűzön, oldalanként 2 percig."
+    },
+    {
+     "text": "Vedd lejjebb a tüzet, add hozzá a vajat és a zúzott fokhagymát, és locsolgasd vele a húst.",
+     "done": "57 °C a közepén közepesen véres, 71 °C átsült."
+    },
+    {
+     "text": "Pihentesd a steaket."
+    },
+    {
+     "text": "Szeleteld a rostokra merőlegesen, és a zöldségekkel tálald."
+    }
+   ]
+  },
+  "beef_pho": {
+   "title": "Marhahúsos pho",
+   "description": "Illatos vietnámi leves rizstésztával.",
+   "steps": [
+    {
+     "text": "Vágd félbe a hagymát és a gyömbért, és pirítsd meg száraz serpenyőben.",
+     "done": "A vágott oldaluk majdnem fekete."
+    },
+    {
+     "text": "Tedd az alaplébe a fahéjjal és a szójaszósszal, és lassú tűzön főzd."
+    },
+    {
+     "text": "Szeleteld a marhahúst a lehető legvékonyabbra, az újhagymát, a chilit és a citromot pedig karikákra.",
+     "tip": "Tedd a marhahúst 20 percre a fagyasztóba, és papírvékonyra vághatod."
+    },
+    {
+     "text": "Főzd ki a rizstésztát, szűrd le, és oszd tálakba."
+    },
+    {
+     "text": "Fektesd rá a marhahúst, és öntsd rá a leszűrt, forrásban lévő levet. Újhagymával, chilivel és citrommal tálald.",
+     "done": "A marhahús pirosból szürkére váltott."
+    }
+   ]
+  },
+  "fish_and_chips": {
+   "title": "Fish and chips",
+   "description": "Ropogós bunda és vastag sült krumpli a sütőből.",
+   "steps": [
+    {
+     "text": "Vágd a burgonyát vastag hasábokra, öblítsd le, és szárítsd meg."
+    },
+    {
+     "text": "Keverd össze 2 evőkanál olajjal és sóval, és süsd meg, egyszer forgasd át.",
+     "done": "Aranybarna és ropogós."
+    },
+    {
+     "text": "Keverd ki a lisztet, a sütőport és sót 200 ml nagyon hideg szénsavas vízzel.",
+     "tip": "Minél hidegebb a tészta, annál ropogósabb lesz."
+    },
+    {
+     "text": "Mártsd a halat a tésztába, és forgatva süsd ki a maradék forró olajban.",
+     "done": "A kérge aranybarna, a hal könnyen szétválik."
+    },
+    {
+     "text": "Főzd a borsót 3 percig, és a hallal, a burgonyával és a citrommal tálald."
+    }
+   ]
+  },
+  "lava_cake": {
+   "title": "Csokoládé láva süti",
+   "description": "Meleg sütemény folyós középpel.",
+   "steps": [
+    {
+     "text": "Olvaszd fel vízgőz fölött a csokoládét és a vajat."
+    },
+    {
+     "text": "Verd világos habosra a tojást a cukorral, és keverd bele a csokoládét."
+    },
+    {
+     "text": "Forgasd bele a lisztet, és oszd 4 kivajazott formába.",
+     "tip": "A megtöltött formák a hűtőben várhatnak, amíg a vendégek készen állnak."
+    },
+    {
+     "text": "Süsd meg.",
+     "done": "A széle szilárd, a közepe még remeg."
+    },
+    {
+     "text": "Várj egy percet, borítsd tányérra, és szórd meg kakaóval.",
+     "tip": "A közepe folyós marad, ezért nagyon friss vagy pasztőrözött tojást használj."
+    }
+   ]
+  },
+  "carrot_cake": {
+   "title": "Répatorta",
+   "description": "Szaftos, fűszeres, krémsajtos krémmel.",
+   "steps": [
+    {
+     "text": "Reszeld finomra a sárgarépát, a diót aprítsd fel."
+    },
+    {
+     "text": "Verd fel a tojást, a cukrot és az olajat, forgasd bele a lisztet, a sütőport és a fahéjat, majd a sárgarépát és a diót."
+    },
+    {
+     "text": "Öntsd egy kibélelt, 22 cm-es formába, és süsd meg.",
+     "done": "A fogpiszkáló tisztán jön ki."
+    },
+    {
+     "text": "Hagyd teljesen kihűlni.",
+     "tip": "Meleg tortán elolvad a krém."
+    },
+    {
+     "text": "Verd habosra a krémsajtot a puha vajjal és a mézzel, és kend a tortára."
+    }
+   ]
+  },
+  "choc_chip_cookies": {
+   "title": "Csokidarabos keksz",
+   "description": "Ropogós szél, puha közép és rengeteg csokoládé.",
+   "steps": [
+    {
+     "text": "Verd habosra a puha vajat a cukorral és a vaníliás cukorral, és add hozzá a tojást."
+    },
+    {
+     "text": "Keverd bele a lisztet, a sütőport, egy csipet sót és az aprított csokoládét."
+    },
+    {
+     "text": "Tegyél kis golyókat egymástól távol sütőpapírra, és süsd meg.",
+     "done": "A széle aranybarna, a közepe még puha."
+    },
+    {
+     "text": "Hagyd kihűlni a tepsin.",
+     "tip": "Hűlés közben keményedik meg, ezért ne süsd tovább."
+    }
+   ]
+  },
+  "blueberry_muffins": {
+   "title": "Gyümölcsös muffin",
+   "description": "Könnyű muffinok lédús bogyós gyümölccsel.",
+   "steps": [
+    {
+     "text": "Keverd össze a lisztet, a sütőport és a cukrot."
+    },
+    {
+     "text": "Add hozzá a tojást, a joghurtot és az olvasztott vajat, és röviden keverd össze.",
+     "tip": "Hagyd abba, amint eltűnt a liszt, és szépen feljönnek."
+    },
+    {
+     "text": "Forgasd bele a gyümölcsöt, és tölts meg 12 papírkapszlit.",
+     "tip": "A fagyasztott gyümölcsöt ne olvaszd ki, különben megszínezi a tésztát."
+    },
+    {
+     "text": "Süsd meg.",
+     "done": "A fogpiszkáló tisztán jön ki."
+    },
+    {
+     "text": "Hűtsd 10 percig, és tálald."
+    }
+   ]
+  },
+  "baklava": {
+   "title": "Diós baklava",
+   "description": "Mézes sziruppal átitatott ropogós rétegek.",
+   "steps": [
+    {
+     "text": "Vágd finomra a diót, és keverd össze a fahéjjal."
+    },
+    {
+     "text": "Rétegezd a lapokat egy tepsibe, mindegyiket kend meg olvasztott vajjal, és minden harmadikat szórd meg dióval. Vágd rombuszokra.",
+     "tip": "Tartsd a lapokat nedves konyharuha alatt, mert percek alatt kiszáradnak."
+    },
+    {
+     "text": "Süsd meg.",
+     "done": "Mélyen aranybarna és ropogós."
+    },
+    {
+     "text": "Főzz szirupot a cukorból, a mézből, a citromléből és 150 ml vízből."
+    },
+    {
+     "text": "Öntsd a forró szirupot a baklavára, és hagyd állni 4 órát.",
+     "done": "A szirup felszívódott."
+    }
+   ]
+  },
+  "panna_cotta": {
+   "title": "Panna cotta bogyós gyümölccsel",
+   "description": "Selymes tejszínes desszert, amit előző nap elkészíthetsz.",
+   "steps": [
+    {
+     "text": "Szórd a zselatint 3 evőkanál hideg vízbe, és hagyd megduzzadni."
+    },
+    {
+     "text": "Melegítsd fel a tejszínt, a tejet, a cukrot és a vaníliás cukrot, vedd le a tűzről, és keverd bele a zselatint.",
+     "tip": "Ne forrald: a zselatin elveszti az erejét.",
+     "done": "Nem maradt benne szemcse."
+    },
+    {
+     "text": "Öntsd poharakba, és hűtsd legalább 4 órán át.",
+     "done": "A krém remeg, de nem folyik."
+    },
+    {
+     "text": "Főzd a gyümölcsöt 5 percig, és hűtsd ki."
+    },
+    {
+     "text": "Tedd a gyümölcsöt a krémre, és tálald."
     }
    ]
   }

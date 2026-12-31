@@ -89,7 +89,32 @@
   "yeast": "Sušené droždí",
   "coffee": "Mletá káva",
   "ladyfingers": "Cukrářské piškoty",
-  "walnuts": "Vlašské ořechy"
+  "walnuts": "Vlašské ořechy",
+  "pickles": "Kyselé okurky",
+  "mayonnaise": "Majonéza",
+  "herring": "Solené filety ze sledě",
+  "salmon_roe": "Lososové jikry",
+  "smoked_sausage": "Uzená klobása",
+  "ham": "Vařená šunka",
+  "sauerkraut": "Kysané zelí",
+  "pork_shoulder": "Vepřová plec",
+  "pork_knuckle": "Vepřové koleno",
+  "bay_leaf": "Bobkový list",
+  "orange": "Pomeranč",
+  "buckwheat": "Pohanka",
+  "white_fish": "Filety z bílé ryby",
+  "shrimp": "Loupané krevety",
+  "rice_noodles": "Rýžové nudle",
+  "peanuts": "Pražené arašídy",
+  "phyllo": "Filo těsto",
+  "gelatin": "Želatina",
+  "vanilla_sugar": "Vanilkový cukr",
+  "mustard": "Hořčice",
+  "split_peas": "Loupaný hrách",
+  "beef_steak": "Hovězí steak",
+  "dill": "Čerstvý kopr",
+  "starch": "Škrob",
+  "vinegar": "Ocet"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -1272,6 +1297,1197 @@
     },
     {
      "text": "Nechte ve formě vychladnout a nakrájejte."
+    }
+   ]
+  },
+  "olivier": {
+   "title": "Salát Olivier",
+   "description": "Bez něj se Silvestr neobejde.",
+   "steps": [
+    {
+     "text": "Brambory a mrkev uvařte ve slupce, nechte vychladnout a oloupejte.",
+     "done": "Nůž vjede snadno, ale zelenina se nerozpadá."
+    },
+    {
+     "text": "Uvařte vejce a na poslední 3 minuty přidejte hrášek. Vejce zchlaďte a oloupejte."
+    },
+    {
+     "text": "Brambory, mrkev, vejce, šunku a okurky nakrájejte na kostky velké jako hrášek, kopr nasekejte.",
+     "tip": "Okurky dobře vymačkejte, jinak bude salát vodnatý."
+    },
+    {
+     "text": "Vše smíchejte s majonézou, osolte a opepřete."
+    },
+    {
+     "text": "Před podáváním dejte na hodinu do lednice.",
+     "tip": "Majonézu přidejte jen k tomu, co sníte dnes: bez ní salát vydrží déle."
+    }
+   ]
+  },
+  "shuba": {
+   "title": "Sleď pod kožichem",
+   "description": "Vrstvy sledě, zeleniny a zářivé červené řepy.",
+   "steps": [
+    {
+     "text": "Řepu, brambory a mrkev uvařte ve slupce, nechte vychladnout a oloupejte.",
+     "tip": "Brambory a mrkev vyndejte po 25 minutách, řepa potřebuje celou hodinu."
+    },
+    {
+     "text": "Vejce uvařte natvrdo, zchlaďte a oloupejte."
+    },
+    {
+     "text": "Ze sledě odstraňte kůstky a nakrájejte ho na malé kostky. Cibuli nasekejte nadrobno."
+    },
+    {
+     "text": "Zeleninu nastrouhejte. Vrstvěte brambory, sledě s cibulí, mrkev a řepu a vrstvy potírejte majonézou."
+    },
+    {
+     "text": "Dejte aspoň na 4 hodiny do lednice, aby se vrstvy propojily.",
+     "tip": "Nejlepší je druhý den."
+    },
+    {
+     "text": "Posypte nastrouhanými vejci a koprem a podávejte."
+    }
+   ]
+  },
+  "kholodets": {
+   "title": "Huspenina",
+   "description": "Maso v čirém rosolu s česnekem a ostrou hořčicí.",
+   "steps": [
+    {
+     "text": "Koleno a hovězí zalijte studenou vodou, 10 minut povařte, vodu slijte a maso opláchněte.",
+     "tip": "V tom je tajemství čirého rosolu."
+    },
+    {
+     "text": "Zalijte 3 litry čerstvé vody a velmi mírně vařte 5 hodin.",
+     "tip": "Voda se má sotva hýbat a nesmí se dolévat."
+    },
+    {
+     "text": "Přidejte neoloupanou cibuli, mrkev a bobkový list, osolte a vařte ještě hodinu.",
+     "done": "Maso odpadává od kosti a vývar se lepí na prsty."
+    },
+    {
+     "text": "Maso oberte z kostí, natrhejte a smíchejte s prolisovaným česnekem. Rozdělte do misek a zalijte přecezeným vývarem."
+    },
+    {
+     "text": "Nechte vychladnout a dejte přes noc do lednice.",
+     "done": "Rosol drží tvar, i když misku nakloníte."
+    },
+    {
+     "text": "Seškrábněte tuk a podávejte s hořčicí."
+    }
+   ]
+  },
+  "vinegret": {
+   "title": "Vinegret",
+   "description": "Řepný salát s kysaným zelím a fazolemi.",
+   "steps": [
+    {
+     "text": "Řepu, brambory a mrkev uvařte ve slupce, nechte vychladnout a oloupejte.",
+     "tip": "Brambory a mrkev vyndejte po 25 minutách, řepa potřebuje celou hodinu."
+    },
+    {
+     "text": "Řepu nakrájejte na kostky a smíchejte s olejem.",
+     "tip": "Olej udrží šťávu, takže si ostatní zelenina zachová barvu."
+    },
+    {
+     "text": "Brambory, mrkev, okurky a cibuli nakrájejte na kostky."
+    },
+    {
+     "text": "Vše smíchejte s vymačkaným zelím a scezenými fazolemi a osolte."
+    },
+    {
+     "text": "Před podáváním nechte půl hodiny v lednici."
+    }
+   ]
+  },
+  "herring_potatoes": {
+   "title": "Sleď s bramborami a cibulí",
+   "description": "Jednoduchý předkrm, který zmizí první.",
+   "steps": [
+    {
+     "text": "Brambory oloupejte a uvařte v osolené vodě.",
+     "done": "Nůž vjede snadno."
+    },
+    {
+     "text": "Cibuli nakrájejte na tenká kolečka, pokapejte octem, přidejte špetku cukru a nechte marinovat."
+    },
+    {
+     "text": "Ze sledě odstraňte kůstky a nakrájejte ho na plátky. Nasekejte kopr."
+    },
+    {
+     "text": "Horké brambory, sledě a cibuli naskládejte na talíř, polijte olejem a posypte koprem."
+    }
+   ]
+  },
+  "caviar_blini": {
+   "title": "Bliny s lososovými jikrami",
+   "description": "Nadýchané kynuté lívance se zakysanou smetanou a jikrami.",
+   "steps": [
+    {
+     "text": "Mouku, droždí, vlažné mléko, vejce, cukr a špetku soli vyšlehejte na hladké těsto."
+    },
+    {
+     "text": "Přikryjte a nechte hodinu na teplém místě.",
+     "done": "Těsto vykynulo a je plné bublinek."
+    },
+    {
+     "text": "Horkou pánev potřete máslem a nalijte tenkou vrstvu těsta. Těsto v míse nemíchejte.",
+     "done": "Povrch je suchý a samá dírka."
+    },
+    {
+     "text": "Otočte a krátce opečte. Opakujte se zbylým těstem."
+    },
+    {
+     "text": "Podávejte teplé se zakysanou smetanou a jikrami.",
+     "tip": "Jikry vyndejte z lednice až těsně před podáváním."
+    }
+   ]
+  },
+  "pelmeni": {
+   "title": "Domácí pelmeně",
+   "description": "Šťavnaté masové taštičky, které je zábava lepit s celou rodinou.",
+   "steps": [
+    {
+     "text": "Z mouky, vejce, čajové lžičky soli a asi 200 ml vody uhněťte tuhé těsto. Přikryjte a nechte 30 minut odpočinout."
+    },
+    {
+     "text": "Mleté maso smíchejte s nastrouhanou cibulí, prolisovaným česnekem, solí, pepřem a 80 ml ledové vody.",
+     "tip": "Díky ledové vodě bude náplň šťavnatá."
+    },
+    {
+     "text": "Těsto rozválejte, vykrájejte 5 cm kolečka, dejte na ně trochu náplně, přeložte napůl a spojte rohy.",
+     "tip": "Ty navíc zmrazte na pomoučeném prkně a vařte rovnou z mrazáku."
+    },
+    {
+     "text": "Vařte po částech v osolené vodě s bobkovým listem.",
+     "done": "Plavou 4 až 5 minut a maso uvnitř není růžové."
+    },
+    {
+     "text": "Promíchejte s máslem a podávejte se zakysanou smetanou."
+    }
+   ]
+  },
+  "solyanka": {
+   "title": "Soljanka",
+   "description": "Hustá nakyslá polévka s uzeninami a citronem.",
+   "steps": [
+    {
+     "text": "Hovězí zalijte 2 litry vody, přidejte bobkový list a mírně vařte."
+    },
+    {
+     "text": "Na oleji osmahněte cibuli a okurky nakrájené na kostky a vmíchejte protlak."
+    },
+    {
+     "text": "Klobásu a šunku nakrájejte a na pánvi opečte."
+    },
+    {
+     "text": "Hovězí vyndejte, nakrájejte a vraťte do hrnce se vším z pánve a s olivami. Povařte.",
+     "tip": "Před solením ochutnejte: okurky a klobása už jsou slané.",
+     "done": "Hovězí je měkké."
+    },
+    {
+     "text": "Podávejte s plátkem citronu a lžící zakysané smetany."
+    }
+   ]
+  },
+  "kapustnica": {
+   "title": "Vánoční kapustnica",
+   "description": "Slovenská zelná polévka s klobásou a houbami.",
+   "steps": [
+    {
+     "text": "Vepřové nakrájejte na kostky, klobásu a žampiony na plátky, cibuli a česnek nasekejte."
+    },
+    {
+     "text": "V hrnci osmahněte klobásu s cibulí, pak přidejte vepřové a opečte ho.",
+     "tip": "Klobása pustí dost tuku, olej není potřeba."
+    },
+    {
+     "text": "Přidejte česnek, mletou papriku, zelí, bobkový list a 1,5 litru vody a mírně vařte."
+    },
+    {
+     "text": "Přidejte žampiony a vařte dál.",
+     "done": "Vepřové se pod lžící rozpadá."
+    },
+    {
+     "text": "Podávejte se zakysanou smetanou.",
+     "tip": "Ohřátá druhý den je ještě lepší."
+    }
+   ]
+  },
+  "plov": {
+   "title": "Plov",
+   "description": "Zlatá rýže s hovězím, mrkví a celým česnekem.",
+   "steps": [
+    {
+     "text": "Hovězí nakrájejte na velké kostky, mrkev na silné hranolky a cibuli na kolečka. Rýži proplachujte, dokud není voda čirá."
+    },
+    {
+     "text": "V těžkém hrnci rozehřejte olej, opečte hovězí a pak přidejte cibuli a mrkev."
+    },
+    {
+     "text": "Přidejte římský kmín, sůl a tolik vody, aby zakryla maso, a duste pod pokličkou.",
+     "done": "Hovězí je měkké."
+    },
+    {
+     "text": "Navrch bez míchání rozložte rýži, zalijte horkou vodou 1,5 cm nad ni a zatlačte neoloupaný česnek. Vařte odkryté.",
+     "done": "Voda se vsákla."
+    },
+    {
+     "text": "Odstavte, přikryjte utěrkou a pokličkou a nechte dojít.",
+     "tip": "Rýži až do podávání nemíchejte."
+    },
+    {
+     "text": "Jemně promíchejte odspodu nahoru a podávejte."
+    }
+   ]
+  },
+  "beef_stroganoff": {
+   "title": "Hovězí Stroganov",
+   "description": "Jemné nudličky hovězího ve smetanové omáčce s houbami.",
+   "steps": [
+    {
+     "text": "Hovězí nakrájejte přes vlákna na tenké nudličky. Žampiony a cibuli nakrájejte na plátky, nasekejte petrželku."
+    },
+    {
+     "text": "Těstoviny uvařte v osolené vodě a sceďte."
+    },
+    {
+     "text": "Hovězí po malých částech prudce opečte na polovině másla a odložte.",
+     "tip": "Když pánev přeplníte, maso se bude dusit, ne opékat."
+    },
+    {
+     "text": "Na zbylém másle osmahněte cibuli a žampiony.",
+     "done": "Tekutina se odpařila a houby jsou opečené."
+    },
+    {
+     "text": "Vmíchejte mouku, vývar, hořčici a zakysanou smetanu, vraťte hovězí a prohřejte.",
+     "tip": "Nevařte, jinak se smetana srazí."
+    },
+    {
+     "text": "Podávejte s těstovinami a petrželkou."
+    }
+   ]
+  },
+  "medovik": {
+   "title": "Medovník Medovik",
+   "description": "Tenké medové pláty s krémem ze zakysané smetany.",
+   "steps": [
+    {
+     "text": "Med, máslo a polovinu cukru rozpusťte nad vodní lázní."
+    },
+    {
+     "text": "Odstavte a pár minut chlaďte. Rychle zašlehejte vejce, pak kypřicí prášek a mouku.",
+     "done": "Těsto je měkké a mírně lepivé."
+    },
+    {
+     "text": "Zabalte a půl hodiny chlaďte."
+    },
+    {
+     "text": "Těsto rozdělte na 8 dílů, vyválejte tenké kruhy a pečte po jednom.",
+     "done": "Asi po 5 minutách jsou zlatohnědé. Ořízněte je horké a drobky schovejte."
+    },
+    {
+     "text": "Studenou zakysanou smetanu vyšlehejte se zbylým cukrem a vanilkovým cukrem. Potřete jí pláty a naskládejte je na sebe."
+    },
+    {
+     "text": "Obsypte drobky a dejte přes noc do lednice.",
+     "tip": "Pláty změknou až po 8 hodinách."
+    }
+   ]
+  },
+  "gingerbread": {
+   "title": "Vánoční perníčky",
+   "description": "Voňavé perníčky, ze kterých celý dům voní Vánocemi.",
+   "steps": [
+    {
+     "text": "Med, máslo a cukr zahřívejte, až se rozpustí, a 10 minut chlaďte."
+    },
+    {
+     "text": "Vmíchejte mouku, nastrouhaný zázvor, skořici, kypřicí prášek a vejce.",
+     "done": "Těsto je hladké a měkké."
+    },
+    {
+     "text": "Zabalte a hodinu chlaďte."
+    },
+    {
+     "text": "Vyválejte na 5 mm, vykrájejte tvary a pečte.",
+     "done": "Okraje právě hnědnou. Střed ztuhne při chladnutí."
+    },
+    {
+     "text": "Nechte vychladnout a ozdobte.",
+     "tip": "V plechovce vydrží až 3 týdny a časem měknou."
+    }
+   ]
+  },
+  "stuffed_eggs": {
+   "title": "Plněná vejce",
+   "description": "Rychlý předkrm z toho, co je vždycky v lednici.",
+   "steps": [
+    {
+     "text": "Vejce uvařte natvrdo a zchlaďte ve studené vodě.",
+     "tip": "Týden stará vejce se loupou snáz než čerstvá."
+    },
+    {
+     "text": "Oloupejte, podélně rozkrojte a vyndejte žloutky."
+    },
+    {
+     "text": "Žloutky rozmačkejte s majonézou, hořčicí a špetkou soli.",
+     "done": "Náplň je hladká a drží tvar."
+    },
+    {
+     "text": "Naplňte bílky a poprašte mletou paprikou."
+    }
+   ]
+  },
+  "roast_pork": {
+   "title": "Pečené vepřové s česnekem",
+   "description": "Sváteční pečeně, která chutná i studená druhý den.",
+   "steps": [
+    {
+     "text": "Vepřové osušte, ze všech stran hluboce nařízněte a do zářezů vtlačte plátky česneku. Potřete solí a pepřem."
+    },
+    {
+     "text": "Smíchejte hořčici, med a mletou papriku a maso potřete.",
+     "tip": "Máte-li čas, nechte ho přes noc v lednici."
+    },
+    {
+     "text": "Vložte do pekáče se sklenicí vody, přikryjte a pečte."
+    },
+    {
+     "text": "Odkryjte, přidejte kusy mrkve a brambor, olej a sůl a pečte dál.",
+     "done": "75 °C uprostřed, zlatá kůrka."
+    },
+    {
+     "text": "Maso vyndejte, přikryjte a nechte odpočinout.",
+     "tip": "Šťáva tak zůstane v mase."
+    },
+    {
+     "text": "Nakrájejte a podávejte se zeleninou a výpekem."
+    }
+   ]
+  },
+  "onion_soup": {
+   "title": "Francouzská cibulačka",
+   "description": "Sladká karamelizovaná cibule pod sýrovou kůrkou.",
+   "steps": [
+    {
+     "text": "Cibuli nakrájejte na tenké půlměsíčky."
+    },
+    {
+     "text": "Pomalu ji restujte na másle s cukrem a špetkou soli, často míchejte.",
+     "tip": "Trpělivost je základ: na prudkém ohni se cibule spálí a nezesládne.",
+     "done": "Cibule je měkká a sytě hnědá."
+    },
+    {
+     "text": "Vmíchejte mouku, zalijte vývarem, přidejte bobkový list a mírně vařte."
+    },
+    {
+     "text": "Rozlijte do žáruvzdorných misek, navrch dejte chléb a nastrouhaný čedar a zapečte.",
+     "done": "Sýr bublá a je zlatý."
+    },
+    {
+     "text": "Opepřete a podávejte opatrně, misky jsou horké."
+    }
+   ]
+  },
+  "potato_gratin": {
+   "title": "Gratinované brambory",
+   "description": "Tenké plátky brambor zapečené v česnekové smetaně.",
+   "steps": [
+    {
+     "text": "Brambory oloupejte a nakrájejte na plátky silné 3 mm.",
+     "tip": "Plátky neoplachujte: škrob zahustí omáčku."
+    },
+    {
+     "text": "Zahřejte smetanu, mléko, prolisovaný česnek a sůl, přidejte brambory a mírně vařte."
+    },
+    {
+     "text": "Mísu vymažte máslem, rozložte brambory se smetanou a posypte nastrouhaným čedarem."
+    },
+    {
+     "text": "Pečte.",
+     "done": "Povrch je zlatý a nůž vjede snadno."
+    },
+    {
+     "text": "Nechte 10 minut odstát, aby omáčka zhoustla."
+    }
+   ]
+  },
+  "shepherds_pie": {
+   "title": "Pastýřský koláč",
+   "description": "Šťavnaté mleté maso pod bramborovou kaší.",
+   "steps": [
+    {
+     "text": "Brambory oloupejte, uvařte v osolené vodě a sceďte."
+    },
+    {
+     "text": "Mleté maso opečte na suché pánvi a přidejte cibuli a mrkev na kostky.",
+     "done": "Maso už není růžové."
+    },
+    {
+     "text": "Vmíchejte protlak, vývar a hrášek a duste do zhoustnutí."
+    },
+    {
+     "text": "Brambory rozmačkejte s máslem a horkým mlékem."
+    },
+    {
+     "text": "Náplň dejte do mísy, zakryjte kaší, posypte čedarem a pečte.",
+     "tip": "Vidličkou udělejte rýhy: budou křupavé.",
+     "done": "Povrch je zlatý a okraje bublají."
+    },
+    {
+     "text": "Nechte pár minut odstát a podávejte."
+    }
+   ]
+  },
+  "beef_stew": {
+   "title": "Zimní hovězí ragú",
+   "description": "Pomalu dušené ragú na studený večer.",
+   "steps": [
+    {
+     "text": "Hovězí nakrájejte na velké kostky a obalte v mouce se solí. Nakrájejte zeleninu."
+    },
+    {
+     "text": "Hovězí po částech opečte na oleji a odložte.",
+     "tip": "Tmavý přípek na dně dává ragú chuť."
+    },
+    {
+     "text": "Ve stejném hrnci nechte změknout cibuli a mrkev, přidejte česnek a protlak."
+    },
+    {
+     "text": "Vraťte hovězí, přidejte vývar a bobkový list a duste pod pokličkou."
+    },
+    {
+     "text": "Přidejte brambory a duste dál.",
+     "done": "Hovězí se pod vidličkou rozpadá."
+    },
+    {
+     "text": "Osolte a podávejte s petrželkou."
+    }
+   ]
+  },
+  "hot_chocolate": {
+   "title": "Hustá horká čokoláda",
+   "description": "Pravá čokoláda rozpuštěná v teplém mléce.",
+   "steps": [
+    {
+     "text": "Čokoládu nasekejte nadrobno."
+    },
+    {
+     "text": "Mléko zahřívejte s kakaem, cukrem a skořicí a míchejte metličkou.",
+     "tip": "Mléko se nesmí začít vařit."
+    },
+    {
+     "text": "Odstavte a vmíchejte čokoládu.",
+     "done": "Nápoj je hladký a lesklý."
+    },
+    {
+     "text": "Vyšlehejte smetanu, dejte ji navrch a podávejte."
+    }
+   ]
+  },
+  "winter_punch": {
+   "title": "Kořeněný ovocný punč",
+   "description": "Horký nápoj bez alkoholu s pomerančem a skořicí.",
+   "steps": [
+    {
+     "text": "Pomeranče a jablko dobře omyjte a nakrájejte na plátky. Nakrájejte zázvor."
+    },
+    {
+     "text": "Lesní ovoce, polovinu pomerančů, jablko, zázvor a skořici zalijte 1 litrem vody a mírně vařte.",
+     "done": "Ovoce popraskalo a nápoj je tmavě červený."
+    },
+    {
+     "text": "Odstavte a nechte pod pokličkou louhovat."
+    },
+    {
+     "text": "Přeceďte, vmíchejte med a podávejte horký se zbylým pomerančem.",
+     "tip": "Med přidejte nakonec podle chuti, ovoce bývá kyselé."
+    }
+   ]
+  },
+  "baked_apples": {
+   "title": "Pečená jablka s ořechy",
+   "description": "Měkká jablka s medem a křupavou náplní.",
+   "steps": [
+    {
+     "text": "Z jablek vykrojte jádřince, spodek nechte celý. Ořechy nasekejte.",
+     "tip": "Nejlépe drží tvar pevná kyselá jablka."
+    },
+    {
+     "text": "Ořechy smíchejte s medem, skořicí a měkkým máslem a naplňte jablka."
+    },
+    {
+     "text": "Dejte do mísy s trochou vody a pečte.",
+     "done": "Slupka popraskala a jablka jsou měkká."
+    },
+    {
+     "text": "Podávejte teplá se šťávou z mísy."
+    }
+   ]
+  },
+  "butter_cookies": {
+   "title": "Vánoční máslové cukroví",
+   "description": "Křehké hvězdičky, které se rozplývají na jazyku.",
+   "steps": [
+    {
+     "text": "Máslo rozetřete s moukou, přidejte cukr, vanilkový cukr a vejce a rychle spojte v těsto."
+    },
+    {
+     "text": "Zabalte a půl hodiny chlaďte."
+    },
+    {
+     "text": "Vyválejte na 4 mm a vykrájejte hvězdičky a kolečka.",
+     "tip": "Vykrajovátko namáčejte do mouky a těsto se nepřilepí."
+    },
+    {
+     "text": "Pečte.",
+     "done": "Okraje jsou světle zlaté."
+    },
+    {
+     "text": "Nechte vychladnout na plechu.",
+     "tip": "Horké cukroví je křehké, hned ho nepřendávejte."
+    }
+   ]
+  },
+  "cinnamon_rolls": {
+   "title": "Skořicoví šneci",
+   "description": "Měkcí šneci s lepivou skořicovou náplní.",
+   "steps": [
+    {
+     "text": "Mouku, droždí, vlažné mléko, vejce, třetinu cukru, špetku soli a 60 g másla hněťte 10 minut.",
+     "done": "Těsto je hladké a nelepí se na ruce."
+    },
+    {
+     "text": "Přikryjte a nechte hodinu na teplém místě.",
+     "done": "Těsto zdvojnásobilo objem."
+    },
+    {
+     "text": "Vyválejte obdélník, potřete zbylým měkkým máslem, posypte zbylým cukrem a skořicí. Srolujte a nakrájejte na 12 kousků.",
+     "tip": "Krájejte pevnou nití a šneci si udrží tvar."
+    },
+    {
+     "text": "Naskládejte do formy s mezerami a nechte nakynout."
+    },
+    {
+     "text": "Pečte.",
+     "done": "Povrch je zlatohnědý."
+    },
+    {
+     "text": "Ještě teplé potřete krémovým sýrem."
+    }
+   ]
+  },
+  "pavlova": {
+   "title": "Pavlova s ovocem",
+   "description": "Křupavá pusinka, měkký střed a oblak smetany.",
+   "steps": [
+    {
+     "text": "Bílky vyšlehejte se špetkou soli a po lžících přidávejte cukr.",
+     "tip": "Nesmí se tam dostat ani kapka žloutku, jinak se bílky nevyšlehají.",
+     "done": "Sníh je lesklý a drží pevné špičky."
+    },
+    {
+     "text": "Jemně vmíchejte škrob a ocet."
+    },
+    {
+     "text": "Na pečicí papír rozetřete kruh o průměru 20 cm a pečte.",
+     "done": "Zvenku je suchá a světlá."
+    },
+    {
+     "text": "Troubu vypněte a pusinku nechte hodinu chladnout uvnitř.",
+     "tip": "Když chladne příliš rychle, popraská."
+    },
+    {
+     "text": "Těsně před podáváním ozdobte vyšlehanou smetanou a ovocem."
+    }
+   ]
+  },
+  "creamy_meatballs": {
+   "title": "Masové kuličky s kaší a smetanovou omáčkou",
+   "description": "Pohodové jídlo po švédsku s ovocem.",
+   "steps": [
+    {
+     "text": "Smíchejte mleté maso, nastrouhanou cibuli, strouhanku, vejce, 50 ml mléka a sůl. Mokrýma rukama vytvarujte malé kuličky."
+    },
+    {
+     "text": "Brambory oloupejte, uvařte v osolené vodě a sceďte."
+    },
+    {
+     "text": "Kuličky opečte na polovině másla, obracejte je a odložte.",
+     "done": "71 °C uprostřed."
+    },
+    {
+     "text": "Na stejné pánvi rozmíchejte mouku, přilijte vývar, smetanu a sójovou omáčku a povařte. Kuličky vraťte.",
+     "done": "Omáčka obalí lžíci."
+    },
+    {
+     "text": "Brambory rozmačkejte se zbylým máslem a horkým mlékem."
+    },
+    {
+     "text": "Podávejte s plátky okurek a ovocem."
+    }
+   ]
+  },
+  "baked_fish": {
+   "title": "Pečená ryba s citronem a koprem",
+   "description": "Lehké hlavní jídlo za 40 minut.",
+   "steps": [
+    {
+     "text": "Citrony, rajčata a cibuli nakrájejte na plátky, nasekejte česnek a kopr."
+    },
+    {
+     "text": "Rybu osušte a potřete olejem s česnekem, koprem, mletou paprikou a solí.",
+     "tip": "Přejeďte filety prsty, jestli v nich nejsou kosti."
+    },
+    {
+     "text": "Rybu položte na plátky citronu a pečte.",
+     "done": "63 °C uvnitř, maso se snadno odděluje."
+    },
+    {
+     "text": "Podávejte s rajčaty, cibulí a chlebem."
+    }
+   ]
+  },
+  "buckwheat_meatballs": {
+   "title": "Pohanka s masovými kuličkami",
+   "description": "Domácí jídlo s rajčatovou omáčkou.",
+   "steps": [
+    {
+     "text": "Pohanku opláchněte, zalijte dvojnásobkem vody, osolte a vařte pod pokličkou na mírném ohni.",
+     "done": "Voda se vsákla a zrna jsou sypká."
+    },
+    {
+     "text": "Smíchejte mleté maso, nastrouhanou cibuli, vejce, strouhanku a sůl a vytvarujte malé kuličky."
+    },
+    {
+     "text": "Kuličky opečte na oleji ze všech stran."
+    },
+    {
+     "text": "Přidejte rajčata a prolisovaný česnek a duste.",
+     "done": "71 °C uprostřed, omáčka je hustá."
+    },
+    {
+     "text": "Podávejte s pohankou a petrželkou."
+    }
+   ]
+  },
+  "pea_soup": {
+   "title": "Krémová hrachová polévka",
+   "description": "Hustá, hřejivá a velmi levná.",
+   "steps": [
+    {
+     "text": "Hrách opláchněte. Cibuli a mrkev nakrájejte na kostky, česnek nasekejte.",
+     "tip": "Hrách na pár hodin namočte a uvaří se rychleji."
+    },
+    {
+     "text": "Zeleninu nechte změknout na másle."
+    },
+    {
+     "text": "Přidejte hrách, vývar a bobkový list, mírně vařte a sbírejte pěnu.",
+     "done": "Hrách se rozpadá."
+    },
+    {
+     "text": "Vyndejte bobkový list, rozmixujte dohladka a osolte.",
+     "tip": "Solte až nakonec: ve slané vodě hrách měkne déle."
+    },
+    {
+     "text": "Podávejte s petrželkou a kapkou oleje."
+    }
+   ]
+  },
+  "khachapuri": {
+   "title": "Adžarské chačapuri",
+   "description": "Lodička z těsta s rozpuštěným sýrem a žloutkem.",
+   "steps": [
+    {
+     "text": "Mouku, droždí, vlažné mléko, cukr a špetku soli hněťte 10 minut.",
+     "done": "Těsto je měkké a pružné."
+    },
+    {
+     "text": "Přikryjte a nechte hodinu na teplém místě.",
+     "done": "Těsto zdvojnásobilo objem."
+    },
+    {
+     "text": "Smíchejte nastrouhanou mozzarellu a rozdrobenou fetu. Z těsta vytvarujte 3 lodičky a naplňte je sýrem."
+    },
+    {
+     "text": "Pečte na horkém plechu.",
+     "done": "Okraje jsou zlaté a sýr se rozpustil."
+    },
+    {
+     "text": "V každé lodičce udělejte důlek, rozklepněte do něj vejce a vraťte do trouby.",
+     "done": "Bílek ztuhl. Pečte déle, máte-li rádi pevný žloutek."
+    },
+    {
+     "text": "Přidejte máslo a podávejte horké.",
+     "tip": "Odtrhávejte okraje a namáčejte je do sýra."
+    }
+   ]
+  },
+  "kharcho": {
+   "title": "Charčo",
+   "description": "Gruzínská hovězí polévka s rýží a ořechy.",
+   "steps": [
+    {
+     "text": "Hovězí zalijte 2 litry vody, přidejte bobkový list a mírně vařte.",
+     "tip": "Sbírejte pěnu a vývar zůstane čirý."
+    },
+    {
+     "text": "Cibuli na kostky nechte změknout na oleji a vmíchejte protlak."
+    },
+    {
+     "text": "Hovězí nakrájejte a vraťte do hrnce s cibulí, rýží, mletými ořechy a nasekaným chilli. Vařte.",
+     "done": "Rýže i hovězí jsou měkké."
+    },
+    {
+     "text": "Odstavte, přidejte prolisovaný česnek a nasekanou petrželku a nechte pod pokličkou odstát."
+    },
+    {
+     "text": "Osolte, opepřete a podávejte."
+    }
+   ]
+  },
+  "butter_chicken": {
+   "title": "Máslové kuře",
+   "description": "Jemné kuře v krémové rajčatové omáčce.",
+   "steps": [
+    {
+     "text": "Kuřecí maso nakrájejte na kostky a smíchejte s jogurtem, kari, polovinou česneku a nastrouhaným zázvorem. Chlaďte 30 minut.",
+     "tip": "Po syrovém kuřeti umyjte ruce, nůž i prkénko."
+    },
+    {
+     "text": "Rýži opláchněte, zalijte dvojnásobkem vody a vařte pod pokličkou na mírném ohni."
+    },
+    {
+     "text": "Kuřecí opečte na polovině másla a odložte."
+    },
+    {
+     "text": "Na stejné pánvi nechte změknout cibuli na kostky a zbylý česnek, přidejte rajčata a duste."
+    },
+    {
+     "text": "Přidejte smetanu, zbylé máslo a kuřecí a duste.",
+     "done": "74 °C uvnitř masa, omáčka je hedvábná."
+    },
+    {
+     "text": "Osolte a podávejte s rýží."
+    }
+   ]
+  },
+  "pad_thai": {
+   "title": "Pad thai s krevetami",
+   "description": "Sladké, kyselé a slané nudle s arašídy.",
+   "steps": [
+    {
+     "text": "Nudle namočte do horké vody a sceďte.",
+     "done": "Ohýbají se, ale uprostřed jsou ještě pevné."
+    },
+    {
+     "text": "Nasekejte česnek, jarní cibulku, arašídy a chilli. Sójovou omáčku smíchejte s cukrem a šťávou z poloviny citronu."
+    },
+    {
+     "text": "Krevety s česnekem prudce opečte na oleji.",
+     "done": "Krevety jsou růžové a stočené."
+    },
+    {
+     "text": "Odsuňte je stranou, rozklepněte vejce a promíchejte."
+    },
+    {
+     "text": "Přidejte nudle, omáčku a jarní cibulku a rychle osmahněte.",
+     "tip": "Je to suché? Přidejte lžíci vody."
+    },
+    {
+     "text": "Podávejte s arašídy, chilli a citronem."
+    }
+   ]
+  },
+  "tomato_gnocchi": {
+   "title": "Gnocchi v rajčatové omáčce",
+   "description": "Domácí bramborové noky lehké jako obláček.",
+   "steps": [
+    {
+     "text": "Brambory uvařte ve slupce, horké oloupejte a rozmačkejte.",
+     "tip": "Moučné brambory potřebují méně mouky a gnocchi budou lehké."
+    },
+    {
+     "text": "Rychle smíchejte s moukou, vejcem a solí, vyválejte válečky a nakrájejte na 2 cm kousky."
+    },
+    {
+     "text": "Nasekaný česnek prohřejte na oleji, přidejte rajčata a duste.",
+     "done": "Omáčka je hustá."
+    },
+    {
+     "text": "Gnocchi vařte po částech v osolené vodě.",
+     "done": "Vyplavaly na hladinu."
+    },
+    {
+     "text": "Promíchejte s omáčkou a přidejte natrhanou mozzarellu a bazalku."
+    }
+   ]
+  },
+  "mac_and_cheese": {
+   "title": "Mac and cheese",
+   "description": "Krémové těstoviny se sýrem za 25 minut.",
+   "steps": [
+    {
+     "text": "Těstoviny uvařte v osolené vodě a sceďte."
+    },
+    {
+     "text": "Rozpusťte máslo, vmíchejte mouku a 2 minuty smažte."
+    },
+    {
+     "text": "Po troškách přilévejte mléko, míchejte metličkou a povařte.",
+     "done": "Omáčka obalí lžíci."
+    },
+    {
+     "text": "Odstavte a vmíchejte nastrouhaný čedar a hořčici.",
+     "tip": "Když se omáčka začne vařit, sýr se srazí."
+    },
+    {
+     "text": "Smíchejte s těstovinami a hned podávejte."
+    }
+   ]
+  },
+  "waffles": {
+   "title": "Křupavé vafle",
+   "description": "Zvenku zlaté, uvnitř nadýchané. Potřebujete vaflovač.",
+   "steps": [
+    {
+     "text": "Smíchejte mouku, kypřicí prášek, cukr a špetku soli."
+    },
+    {
+     "text": "Přidejte vejce, mléko a rozpuštěné máslo a krátce promíchejte.",
+     "tip": "Pár hrudek nevadí: z přemíchaného těsta jsou vafle tuhé."
+    },
+    {
+     "text": "Vaflovač rozehřejte a pečte po částech, každou asi 5 minut.",
+     "done": "Vafle jsou zlaté a už se z nich nekouří."
+    },
+    {
+     "text": "Hned podávejte s ovocem a medem."
+    }
+   ]
+  },
+  "falafel": {
+   "title": "Falafel s tahini omáčkou",
+   "description": "Křupavé cizrnové kuličky s čerstvou zeleninou.",
+   "steps": [
+    {
+     "text": "Cizrnu dobře osušte a s cibulí, česnekem, petrželkou, římským kmínem, moukou a solí rozmixujte nahrubo.",
+     "tip": "Z mokré cizrny se falafel rozpadne, proto ji osušte utěrkou."
+    },
+    {
+     "text": "Chlaďte 20 minut a vytvarujte malé kuličky."
+    },
+    {
+     "text": "Smažte po částech v horkém oleji a obracejte.",
+     "done": "Sytě hnědé a křupavé ze všech stran."
+    },
+    {
+     "text": "Smíchejte jogurt s tahini, citronovou šťávou a solí."
+    },
+    {
+     "text": "Podávejte s omáčkou, plátky okurky a rajčat."
+    }
+   ]
+  },
+  "shrimp_pasta": {
+   "title": "Krémové těstoviny s krevetami",
+   "description": "Večeře jako z restaurace za 25 minut.",
+   "steps": [
+    {
+     "text": "Těstoviny uvařte v osolené vodě a odložte si hrnek vody."
+    },
+    {
+     "text": "Krevety osušte, nasekejte česnek a petrželku."
+    },
+    {
+     "text": "Krevety opečte na másle, na poslední minutu přidejte česnek.",
+     "tip": "Nedělejte je příliš dlouho, jinak budou gumové.",
+     "done": "Krevety jsou růžové a stočené."
+    },
+    {
+     "text": "Přilijte smetanu, přidejte parmazán a prohřejte."
+    },
+    {
+     "text": "Promíchejte s těstovinami a trochou vody z nich, podávejte s petrželkou a citronovou šťávou."
+    }
+   ]
+  },
+  "bruschetta": {
+   "title": "Bruschetta s rajčaty",
+   "description": "Křupavý chléb se šťavnatými rajčaty a bazalkou.",
+   "steps": [
+    {
+     "text": "Rajčata nakrájejte na kostky, bazalku natrhejte a smíchejte se dvěma třetinami oleje a solí.",
+     "tip": "Přebytečnou šťávu slijte a chléb zůstane křupavý."
+    },
+    {
+     "text": "Chléb potřete zbylým olejem a opečte na pánvi z obou stran."
+    },
+    {
+     "text": "Horký chléb potřete česnekem a namažte krémovým sýrem."
+    },
+    {
+     "text": "Navrch dejte rajčata a hned podávejte."
+    }
+   ]
+  },
+  "caprese": {
+   "title": "Salát Caprese",
+   "description": "Tři suroviny v barvách Itálie.",
+   "steps": [
+    {
+     "text": "Rajčata a mozzarellu nakrájejte na stejně silné plátky."
+    },
+    {
+     "text": "Střídavě je naskládejte na talíř a mezi ně vložte lístky bazalky."
+    },
+    {
+     "text": "Nechte 5 minut při pokojové teplotě.",
+     "tip": "Studená rajčata nemají skoro žádnou chuť."
+    },
+    {
+     "text": "Pokapejte olejem, osolte a opepřete."
+    }
+   ]
+  },
+  "quesadilla": {
+   "title": "Kuřecí quesadilla",
+   "description": "Křupavé tortilly s kuřecím masem a táhlým sýrem.",
+   "steps": [
+    {
+     "text": "Kuřecí maso, papriku a cibuli nakrájejte na tenké proužky.",
+     "tip": "Na syrové kuře použijte samostatné prkénko."
+    },
+    {
+     "text": "Opečte na oleji s římským kmínem, mletou paprikou a solí.",
+     "done": "Kuřecí je uvnitř bílé, nikde není růžové."
+    },
+    {
+     "text": "Na polovinu každé tortilly dejte náplň a nastrouhaný čedar a přeložte."
+    },
+    {
+     "text": "Opečte na suché pánvi z obou stran.",
+     "done": "Tortilla je křupavá a sýr se rozpustil."
+    },
+    {
+     "text": "Nakrájejte na trojúhelníky a podávejte s jogurtem."
+    }
+   ]
+  },
+  "steak_peppers": {
+   "title": "Steak s paprikou",
+   "description": "Zvenku kůrka, uvnitř šťáva a k tomu sladká zelenina.",
+   "steps": [
+    {
+     "text": "Papriku a cibuli nakrájejte. Steak osušte a osolte.",
+     "tip": "Steak vyndejte z lednice 30 minut před pečením."
+    },
+    {
+     "text": "Zeleninu opečte na polovině oleje a odložte.",
+     "done": "Měkká s opečenými okraji."
+    },
+    {
+     "text": "Steak opečte na zbylém oleji na velmi prudkém ohni, 2 minuty z každé strany."
+    },
+    {
+     "text": "Stáhněte oheň, přidejte máslo a prolisovaný česnek a maso přelévejte.",
+     "done": "57 °C uprostřed je medium rare, 71 °C je propečený."
+    },
+    {
+     "text": "Steak nechte odpočinout."
+    },
+    {
+     "text": "Nakrájejte přes vlákna a podávejte se zeleninou."
+    }
+   ]
+  },
+  "beef_pho": {
+   "title": "Hovězí pho",
+   "description": "Voňavý vietnamský vývar s rýžovými nudlemi.",
+   "steps": [
+    {
+     "text": "Cibuli a zázvor rozkrojte a opalte na suché pánvi.",
+     "done": "Řezné plochy jsou skoro černé."
+    },
+    {
+     "text": "Vložte je do vývaru se skořicí a sójovou omáčkou a mírně vařte."
+    },
+    {
+     "text": "Hovězí nakrájejte co nejtenčeji, jarní cibulku, chilli a citron na plátky.",
+     "tip": "Dejte hovězí na 20 minut do mrazáku a nakrájíte ho tence jako papír."
+    },
+    {
+     "text": "Nudle uvařte, sceďte a rozdělte do misek."
+    },
+    {
+     "text": "Navrch naskládejte hovězí a zalijte přecezeným vroucím vývarem. Podávejte s jarní cibulkou, chilli a citronem.",
+     "done": "Hovězí se z červeného změnilo na šedé."
+    }
+   ]
+  },
+  "fish_and_chips": {
+   "title": "Fish and chips",
+   "description": "Křupavé těstíčko a silné hranolky z trouby.",
+   "steps": [
+    {
+     "text": "Brambory nakrájejte na silné hranolky, opláchněte a osušte."
+    },
+    {
+     "text": "Promíchejte se 2 polévkovými lžícemi oleje a solí a pečte, jednou obraťte.",
+     "done": "Zlaté a křupavé."
+    },
+    {
+     "text": "Mouku, kypřicí prášek a sůl vyšlehejte s 200 ml velmi studené perlivé vody.",
+     "tip": "Čím je těstíčko studenější, tím je kůrka křupavější."
+    },
+    {
+     "text": "Rybu namočte do těstíčka a smažte ve zbylém horkém oleji, obracejte.",
+     "done": "Kůrka je zlatá a ryba se snadno odděluje."
+    },
+    {
+     "text": "Hrášek povařte 3 minuty a podávejte s rybou, hranolky a citronem."
+    }
+   ]
+  },
+  "lava_cake": {
+   "title": "Čokoládový lávový dortík",
+   "description": "Teplý dortík s tekutým středem.",
+   "steps": [
+    {
+     "text": "Čokoládu a máslo rozpusťte nad vodní lázní."
+    },
+    {
+     "text": "Vejce s cukrem vyšlehejte do světlé pěny a vmíchejte čokoládu."
+    },
+    {
+     "text": "Vmíchejte mouku a rozdělte do 4 vymazaných formiček.",
+     "tip": "Naplněné formičky můžou počkat v lednici, než budou hosté připraveni."
+    },
+    {
+     "text": "Pečte.",
+     "done": "Okraje jsou pevné a střed se ještě chvěje."
+    },
+    {
+     "text": "Minutu počkejte, vyklopte na talíře a poprašte kakaem.",
+     "tip": "Střed zůstává tekutý, proto použijte velmi čerstvá nebo pasterovaná vejce."
+    }
+   ]
+  },
+  "carrot_cake": {
+   "title": "Mrkvový dort",
+   "description": "Vláčný, kořeněný, s krémem z krémového sýra.",
+   "steps": [
+    {
+     "text": "Mrkev nastrouhejte najemno a ořechy nasekejte."
+    },
+    {
+     "text": "Vyšlehejte vejce, cukr a olej, vmíchejte mouku, kypřicí prášek a skořici, pak mrkev a ořechy."
+    },
+    {
+     "text": "Vylijte do 22 cm formy s papírem a pečte.",
+     "done": "Párátko vyjde čisté."
+    },
+    {
+     "text": "Nechte úplně vychladnout.",
+     "tip": "Na teplém dortu se krém rozpustí."
+    },
+    {
+     "text": "Krémový sýr vyšlehejte s měkkým máslem a medem a natřete na dort."
+    }
+   ]
+  },
+  "choc_chip_cookies": {
+   "title": "Sušenky s kousky čokolády",
+   "description": "Křupavé okraje, měkký střed a spousta čokolády.",
+   "steps": [
+    {
+     "text": "Měkké máslo vyšlehejte s cukrem a vanilkovým cukrem a přidejte vejce."
+    },
+    {
+     "text": "Vmíchejte mouku, kypřicí prášek, špetku soli a nasekanou čokoládu."
+    },
+    {
+     "text": "Malé kuličky dávejte daleko od sebe na plech s papírem a pečte.",
+     "done": "Okraje jsou zlaté a střed ještě měkký."
+    },
+    {
+     "text": "Nechte vychladnout na plechu.",
+     "tip": "Při chladnutí ztuhnou, proto je nepečte déle."
+    }
+   ]
+  },
+  "blueberry_muffins": {
+   "title": "Ovocné muffiny",
+   "description": "Nadýchané muffiny plné šťavnatého ovoce.",
+   "steps": [
+    {
+     "text": "Smíchejte mouku, kypřicí prášek a cukr."
+    },
+    {
+     "text": "Přidejte vejce, jogurt a rozpuštěné máslo a krátce promíchejte.",
+     "tip": "Přestaňte, jakmile mouka zmizí, a muffiny pěkně vyběhnou."
+    },
+    {
+     "text": "Vmíchejte ovoce a naplňte 12 papírových košíčků.",
+     "tip": "Mražené ovoce nerozmrazujte, jinak těsto obarví."
+    },
+    {
+     "text": "Pečte.",
+     "done": "Párátko vyjde čisté."
+    },
+    {
+     "text": "Nechte 10 minut chladnout a podávejte."
+    }
+   ]
+  },
+  "baklava": {
+   "title": "Ořechová baklava",
+   "description": "Křupavé listy nasáklé medovým sirupem.",
+   "steps": [
+    {
+     "text": "Ořechy nasekejte nadrobno a smíchejte se skořicí."
+    },
+    {
+     "text": "Těsto vrstvěte do formy, každý list potřete rozpuštěným máslem a každý třetí posypte ořechy. Nakrájejte na kosočtverce.",
+     "tip": "Těsto mějte pod vlhkou utěrkou, za pár minut vyschne."
+    },
+    {
+     "text": "Pečte.",
+     "done": "Sytě zlatá a křupavá."
+    },
+    {
+     "text": "Cukr, med a citronovou šťávu uvařte se 150 ml vody na sirup."
+    },
+    {
+     "text": "Baklavu zalijte horkým sirupem a nechte 4 hodiny.",
+     "done": "Sirup se vsákl."
+    }
+   ]
+  },
+  "panna_cotta": {
+   "title": "Panna cotta s ovocem",
+   "description": "Hedvábný smetanový dezert, který připravíte den předem.",
+   "steps": [
+    {
+     "text": "Želatinu nasypte na 3 polévkové lžíce studené vody a nechte nabobtnat."
+    },
+    {
+     "text": "Zahřejte smetanu, mléko, cukr a vanilkový cukr, odstavte a vmíchejte želatinu.",
+     "tip": "Nevařte: želatina by ztratila sílu.",
+     "done": "Nezůstala žádná zrnka."
+    },
+    {
+     "text": "Rozlijte do sklenic a chlaďte aspoň 4 hodiny.",
+     "done": "Krém se chvěje, ale neteče."
+    },
+    {
+     "text": "Ovoce povařte 5 minut a nechte vychladnout."
+    },
+    {
+     "text": "Ovoce dejte na krém a podávejte."
     }
    ]
   }

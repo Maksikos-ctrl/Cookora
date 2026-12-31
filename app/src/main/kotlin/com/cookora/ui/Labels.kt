@@ -30,6 +30,7 @@ import kotlin.math.abs
 import kotlin.math.roundToInt
 
 val RecipeCategory.label @StringRes get() = when (this) {
+    RecipeCategory.FESTIVE -> R.string.category_festive
     RecipeCategory.BREAKFAST -> R.string.category_breakfast
     RecipeCategory.LUNCH -> R.string.category_lunch
     RecipeCategory.DINNER -> R.string.category_dinner
@@ -41,6 +42,7 @@ val RecipeCategory.label @StringRes get() = when (this) {
 }
 
 val RecipeCategory.emoji get() = when (this) {
+    RecipeCategory.FESTIVE -> "🎄"
     RecipeCategory.BREAKFAST -> "🍳"
     RecipeCategory.LUNCH -> "🥗"
     RecipeCategory.DINNER -> "🍝"

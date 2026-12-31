@@ -190,4 +190,18 @@ class AppFlowTest {
         compose.waitForIdle()
         shot("17-pantry-dark-ru")
     }
+
+    @Test
+    @Config(qualifiers = "ru-rRU-w411dp-h891dp-420dpi")
+    fun `the holiday table is one tap away from the home screen`() {
+        launch { it.copy(onboarded = true) }
+        waitFor("Подобрано для вас")
+        compose.onNodeWithText("Праздничный стол").performClick()
+        waitFor("Салат Оливье")
+        shot("18-holiday-ru")
+        compose.onNode(hasText("Селёдка под шубой") and hasClickAction()).performScrollTo().performClick()
+        waitFor("Начать готовить")
+        compose.mainClock.advanceTimeBy(1_000)
+        shot("19-shuba-ru")
+    }
 }

@@ -89,7 +89,32 @@
   "yeast": "Levure sèche de boulanger",
   "coffee": "Café moulu",
   "ladyfingers": "Biscuits à la cuillère",
-  "walnuts": "Noix"
+  "walnuts": "Noix",
+  "pickles": "Cornichons",
+  "mayonnaise": "Mayonnaise",
+  "herring": "Filets de hareng salé",
+  "salmon_roe": "Œufs de saumon",
+  "smoked_sausage": "Saucisse fumée",
+  "ham": "Jambon cuit",
+  "sauerkraut": "Choucroute crue",
+  "pork_shoulder": "Épaule de porc",
+  "pork_knuckle": "Jarret de porc",
+  "bay_leaf": "Laurier",
+  "orange": "Orange",
+  "buckwheat": "Sarrasin",
+  "white_fish": "Filets de poisson blanc",
+  "shrimp": "Crevettes décortiquées",
+  "rice_noodles": "Nouilles de riz",
+  "peanuts": "Cacahuètes grillées",
+  "phyllo": "Pâte filo",
+  "gelatin": "Gélatine en poudre",
+  "vanilla_sugar": "Sucre vanillé",
+  "mustard": "Moutarde",
+  "split_peas": "Pois cassés",
+  "beef_steak": "Steak de bœuf",
+  "dill": "Aneth frais",
+  "starch": "Fécule",
+  "vinegar": "Vinaigre"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -1272,6 +1297,1197 @@
     },
     {
      "text": "Laissez refroidir dans le moule, puis tranchez."
+    }
+   ]
+  },
+  "olivier": {
+   "title": "Salade Olivier",
+   "description": "Sans elle, pas de table du Nouvel An.",
+   "steps": [
+    {
+     "text": "Faites cuire les pommes de terre et les carottes avec leur peau, laissez refroidir et épluchez.",
+     "done": "La lame entre facilement, mais les légumes ne se défont pas."
+    },
+    {
+     "text": "Faites cuire les œufs et ajoutez les petits pois pour les 3 dernières minutes. Refroidissez et écalez les œufs."
+    },
+    {
+     "text": "Coupez les pommes de terre, les carottes, les œufs, le jambon et les cornichons en dés de la taille d'un petit pois et hachez l'aneth.",
+     "tip": "Pressez bien les cornichons, sinon la salade rendra de l'eau."
+    },
+    {
+     "text": "Mélangez le tout avec la mayonnaise, salez et poivrez."
+    },
+    {
+     "text": "Réservez une heure au frais avant de servir.",
+     "tip": "N'assaisonnez que la part du jour : sans mayonnaise, la salade se garde mieux."
+    }
+   ]
+  },
+  "shuba": {
+   "title": "Hareng en manteau de fourrure",
+   "description": "Des couches de hareng, de légumes et de betterave éclatante.",
+   "steps": [
+    {
+     "text": "Faites cuire la betterave, les pommes de terre et les carottes avec leur peau, laissez refroidir et épluchez.",
+     "tip": "Sortez les pommes de terre et les carottes après 25 minutes, la betterave a besoin d'une heure entière."
+    },
+    {
+     "text": "Faites durcir les œufs, refroidissez-les et écalez-les."
+    },
+    {
+     "text": "Retirez les arêtes du hareng et coupez-le en petits dés. Hachez finement l'oignon."
+    },
+    {
+     "text": "Râpez les légumes. Superposez les pommes de terre, le hareng avec l'oignon, les carottes et la betterave, avec de la mayonnaise entre les couches."
+    },
+    {
+     "text": "Réservez au moins 4 heures au frais pour que les couches s'imprègnent.",
+     "tip": "C'est encore meilleur le lendemain."
+    },
+    {
+     "text": "Couvrez avec les œufs râpés et l'aneth et servez."
+    }
+   ]
+  },
+  "kholodets": {
+   "title": "Kholodets",
+   "description": "De la viande en gelée claire, avec de l'ail et une moutarde forte.",
+   "steps": [
+    {
+     "text": "Couvrez le jarret et le bœuf d'eau froide, faites bouillir 10 minutes, jetez l'eau et rincez la viande.",
+     "tip": "C'est le secret d'une gelée claire."
+    },
+    {
+     "text": "Couvrez avec 3 litres d'eau fraîche et laissez frémir très doucement 5 heures.",
+     "tip": "L'eau doit à peine bouger et il ne faut pas en rajouter."
+    },
+    {
+     "text": "Ajoutez l'oignon non épluché, la carotte et le laurier, salez et laissez frémir encore une heure.",
+     "done": "La viande se détache de l'os et le bouillon colle aux doigts."
+    },
+    {
+     "text": "Désossez la viande, effilochez-la et mélangez-la avec l'ail écrasé. Répartissez dans des plats et versez le bouillon filtré."
+    },
+    {
+     "text": "Laissez refroidir, puis réservez au frais toute la nuit.",
+     "done": "La gelée se tient quand on penche le plat."
+    },
+    {
+     "text": "Raclez le gras et servez avec la moutarde."
+    }
+   ]
+  },
+  "vinegret": {
+   "title": "Vinegret",
+   "description": "Salade de betterave à la choucroute et aux haricots.",
+   "steps": [
+    {
+     "text": "Faites cuire la betterave, les pommes de terre et les carottes avec leur peau, laissez refroidir et épluchez.",
+     "tip": "Sortez les pommes de terre et les carottes après 25 minutes, la betterave a besoin d'une heure entière."
+    },
+    {
+     "text": "Coupez la betterave en dés et mélangez-la avec l'huile.",
+     "tip": "L'huile retient le jus et les autres légumes gardent leur couleur."
+    },
+    {
+     "text": "Coupez en dés les pommes de terre, les carottes, les cornichons et l'oignon."
+    },
+    {
+     "text": "Mélangez le tout avec la choucroute pressée et les haricots égouttés, puis salez."
+    },
+    {
+     "text": "Laissez une demi-heure au frais avant de servir."
+    }
+   ]
+  },
+  "herring_potatoes": {
+   "title": "Hareng, pommes de terre et oignon",
+   "description": "Une entrée toute simple qui disparaît la première.",
+   "steps": [
+    {
+     "text": "Épluchez les pommes de terre et faites-les cuire à l'eau salée.",
+     "done": "La lame entre facilement."
+    },
+    {
+     "text": "Coupez l'oignon en fines rondelles, arrosez de vinaigre, ajoutez une pincée de sucre et laissez mariner."
+    },
+    {
+     "text": "Retirez les arêtes du hareng et coupez-le en tranches. Hachez l'aneth."
+    },
+    {
+     "text": "Disposez les pommes de terre chaudes, le hareng et l'oignon, arrosez d'huile et parsemez d'aneth."
+    }
+   ]
+  },
+  "caviar_blini": {
+   "title": "Blinis aux œufs de saumon",
+   "description": "Des crêpes levées et moelleuses, avec de la crème aigre.",
+   "steps": [
+    {
+     "text": "Fouettez la farine, la levure, le lait tiède, les œufs, le sucre et une pincée de sel en une pâte lisse."
+    },
+    {
+     "text": "Couvrez et laissez une heure dans un endroit chaud.",
+     "done": "La pâte a levé et elle est pleine de bulles."
+    },
+    {
+     "text": "Beurrez une poêle chaude et versez une fine couche de pâte. Ne remuez pas la pâte dans le saladier.",
+     "done": "La surface est sèche et pleine de trous."
+    },
+    {
+     "text": "Retournez et faites dorer brièvement. Recommencez avec le reste de pâte."
+    },
+    {
+     "text": "Servez tiède avec la crème aigre et les œufs de saumon.",
+     "tip": "Ne sortez les œufs de saumon du réfrigérateur qu'au moment de servir."
+    }
+   ]
+  },
+  "pelmeni": {
+   "title": "Pelmeni maison",
+   "description": "Des raviolis juteux, bien plus amusants à façonner en famille.",
+   "steps": [
+    {
+     "text": "Pétrissez la farine, l'œuf, une cuillère à café de sel et environ 200 ml d'eau en une pâte ferme. Couvrez et laissez reposer 30 minutes."
+    },
+    {
+     "text": "Mélangez la viande hachée avec l'oignon râpé, l'ail écrasé, du sel, du poivre et 80 ml d'eau glacée.",
+     "tip": "L'eau glacée rend la farce juteuse."
+    },
+    {
+     "text": "Étalez la pâte, découpez des ronds de 5 cm, posez un peu de farce, pliez en deux et joignez les coins.",
+     "tip": "Congelez le surplus sur une planche farinée et faites-le cuire sans décongeler."
+    },
+    {
+     "text": "Faites cuire en plusieurs fois dans l'eau salée avec le laurier.",
+     "done": "Ils flottent depuis 4 à 5 minutes et la viande n'est plus rose."
+    },
+    {
+     "text": "Mélangez avec le beurre et servez avec la crème aigre."
+    }
+   ]
+  },
+  "solyanka": {
+   "title": "Solianka",
+   "description": "Une soupe riche et acidulée, à la saucisse et au citron.",
+   "steps": [
+    {
+     "text": "Couvrez le bœuf de 2 litres d'eau, ajoutez le laurier et laissez frémir."
+    },
+    {
+     "text": "Faites revenir dans l'huile les oignons et les cornichons en dés, puis incorporez le concentré de tomate."
+    },
+    {
+     "text": "Coupez la saucisse et le jambon et faites-les dorer à la poêle."
+    },
+    {
+     "text": "Sortez le bœuf, coupez-le et remettez-le dans la casserole avec le contenu de la poêle et les olives. Laissez mijoter.",
+     "tip": "Goûtez avant de saler : les cornichons et la saucisse le sont déjà.",
+     "done": "Le bœuf est tendre."
+    },
+    {
+     "text": "Servez avec une tranche de citron et une cuillerée de crème aigre."
+    }
+   ]
+  },
+  "kapustnica": {
+   "title": "Kapustnica de Noël",
+   "description": "La soupe slovaque de Noël à la choucroute, à la saucisse et aux champignons.",
+   "steps": [
+    {
+     "text": "Coupez le porc en dés, la saucisse et les champignons en tranches, hachez l'oignon et l'ail."
+    },
+    {
+     "text": "Faites revenir la saucisse et l'oignon dans une casserole, puis ajoutez le porc et faites-le dorer.",
+     "tip": "La saucisse rend assez de gras, pas besoin d'huile."
+    },
+    {
+     "text": "Ajoutez l'ail, le paprika, la choucroute, le laurier et 1,5 litre d'eau et laissez frémir."
+    },
+    {
+     "text": "Ajoutez les champignons et poursuivez la cuisson.",
+     "done": "Le porc se défait à la cuillère."
+    },
+    {
+     "text": "Servez avec la crème aigre.",
+     "tip": "Réchauffée le lendemain, elle est encore meilleure."
+    }
+   ]
+  },
+  "plov": {
+   "title": "Plov",
+   "description": "Un riz doré au bœuf, aux carottes et à l'ail entier.",
+   "steps": [
+    {
+     "text": "Coupez le bœuf en gros cubes, les carottes en gros bâtonnets et les oignons en rondelles. Rincez le riz jusqu'à ce que l'eau soit claire."
+    },
+    {
+     "text": "Chauffez l'huile dans une cocotte, faites dorer le bœuf, puis ajoutez les oignons et les carottes."
+    },
+    {
+     "text": "Ajoutez le cumin, du sel et assez d'eau pour couvrir la viande et laissez mijoter à couvert.",
+     "done": "Le bœuf est tendre."
+    },
+    {
+     "text": "Étalez le riz dessus sans mélanger, versez de l'eau chaude 1,5 cm au-dessus et enfoncez l'ail non épluché. Faites cuire à découvert.",
+     "done": "L'eau est absorbée."
+    },
+    {
+     "text": "Retirez du feu, couvrez d'un torchon et du couvercle et laissez reposer.",
+     "tip": "Ne remuez pas le riz avant de servir."
+    },
+    {
+     "text": "Mélangez délicatement de bas en haut et servez."
+    }
+   ]
+  },
+  "beef_stroganoff": {
+   "title": "Bœuf Stroganoff",
+   "description": "De tendres lanières de bœuf dans une sauce crémeuse aux champignons.",
+   "steps": [
+    {
+     "text": "Coupez le bœuf en fines lanières, en travers des fibres. Émincez les champignons et l'oignon, hachez le persil."
+    },
+    {
+     "text": "Faites cuire les pâtes à l'eau salée et égouttez-les."
+    },
+    {
+     "text": "Saisissez le bœuf en petites quantités dans la moitié du beurre et réservez.",
+     "tip": "Dans une poêle trop pleine, la viande bout au lieu de dorer."
+    },
+    {
+     "text": "Faites revenir l'oignon et les champignons dans le reste du beurre.",
+     "done": "Le liquide s'est évaporé et les champignons sont dorés."
+    },
+    {
+     "text": "Incorporez la farine, le bouillon, la moutarde et la crème aigre, remettez le bœuf et réchauffez.",
+     "tip": "Ne faites pas bouillir, sinon la crème tranche."
+    },
+    {
+     "text": "Servez avec les pâtes et le persil."
+    }
+   ]
+  },
+  "medovik": {
+   "title": "Gâteau au miel Medovik",
+   "description": "De fines couches au miel, garnies de crème aigre.",
+   "steps": [
+    {
+     "text": "Faites fondre le miel, le beurre et la moitié du sucre au bain-marie."
+    },
+    {
+     "text": "Retirez du feu et laissez tiédir quelques minutes. Incorporez vite les œufs, puis la levure chimique et la farine.",
+     "done": "La pâte est souple et un peu collante."
+    },
+    {
+     "text": "Emballez et réservez une demi-heure au frais."
+    },
+    {
+     "text": "Divisez la pâte en 8, étalez de fins disques et faites-les cuire un par un.",
+     "done": "Bien dorés après environ 5 minutes. Égalisez-les encore chauds et gardez les miettes."
+    },
+    {
+     "text": "Fouettez la crème aigre froide avec le reste du sucre et le sucre vanillé. Garnissez les disques et empilez-les."
+    },
+    {
+     "text": "Couvrez de miettes et réservez au frais toute la nuit.",
+     "tip": "Les couches ne deviennent moelleuses qu'après 8 heures."
+    }
+   ]
+  },
+  "gingerbread": {
+   "title": "Pains d'épices de Noël",
+   "description": "Des biscuits épicés qui parfument toute la maison.",
+   "steps": [
+    {
+     "text": "Faites chauffer le miel, le beurre et le sucre jusqu'à ce que tout soit fondu et laissez tiédir 10 minutes."
+    },
+    {
+     "text": "Incorporez la farine, le gingembre râpé, la cannelle, la levure chimique et l'œuf.",
+     "done": "La pâte est lisse et souple."
+    },
+    {
+     "text": "Emballez et réservez une heure au frais."
+    },
+    {
+     "text": "Étalez sur 5 mm, découpez des formes et enfournez.",
+     "done": "Les bords colorent à peine. Le centre durcit en refroidissant."
+    },
+    {
+     "text": "Laissez refroidir et décorez.",
+     "tip": "Ils se gardent 3 semaines dans une boîte en métal et s'attendrissent avec le temps."
+    }
+   ]
+  },
+  "stuffed_eggs": {
+   "title": "Œufs mimosa au paprika",
+   "description": "Une entrée rapide avec ce qu'on a toujours au réfrigérateur.",
+   "steps": [
+    {
+     "text": "Faites durcir les œufs et refroidissez-les dans l'eau froide.",
+     "tip": "Des œufs d'une semaine s'écalent mieux que des œufs extra-frais."
+    },
+    {
+     "text": "Écalez-les, coupez-les en deux dans la longueur et retirez les jaunes."
+    },
+    {
+     "text": "Écrasez les jaunes avec la mayonnaise, la moutarde et une pincée de sel.",
+     "done": "La farce est lisse et se tient."
+    },
+    {
+     "text": "Garnissez les blancs et saupoudrez de paprika."
+    }
+   ]
+  },
+  "roast_pork": {
+   "title": "Rôti de porc à l'ail",
+   "description": "Un rôti de fête, aussi bon froid le lendemain.",
+   "steps": [
+    {
+     "text": "Séchez le porc, entaillez-le profondément de tous les côtés et glissez-y des lamelles d'ail. Frottez de sel et de poivre."
+    },
+    {
+     "text": "Mélangez la moutarde, le miel et le paprika et badigeonnez la viande.",
+     "tip": "Si vous avez le temps, laissez-la toute la nuit au réfrigérateur."
+    },
+    {
+     "text": "Mettez dans un plat avec un verre d'eau, couvrez et enfournez."
+    },
+    {
+     "text": "Découvrez, ajoutez les morceaux de carottes et de pommes de terre, l'huile et du sel et poursuivez la cuisson.",
+     "done": "75 °C à cœur, croûte dorée."
+    },
+    {
+     "text": "Sortez la viande, couvrez-la et laissez-la reposer.",
+     "tip": "Le jus reste ainsi dans la viande."
+    },
+    {
+     "text": "Tranchez et servez avec les légumes et le jus de cuisson."
+    }
+   ]
+  },
+  "onion_soup": {
+   "title": "Soupe à l'oignon gratinée",
+   "description": "Des oignons doux et caramélisés sous une croûte de fromage.",
+   "steps": [
+    {
+     "text": "Émincez finement les oignons."
+    },
+    {
+     "text": "Faites-les fondre lentement dans le beurre avec le sucre et une pincée de sel, en remuant souvent.",
+     "tip": "La patience paie : à feu vif, les oignons brûlent au lieu de devenir doux.",
+     "done": "Les oignons sont fondants et bien dorés."
+    },
+    {
+     "text": "Incorporez la farine, versez le bouillon, ajoutez le laurier et laissez frémir."
+    },
+    {
+     "text": "Versez dans des bols allant au four, couvrez de pain et de cheddar râpé et faites gratiner.",
+     "done": "Le fromage bouillonne et il est doré."
+    },
+    {
+     "text": "Poivrez et servez avec précaution, les bols sont brûlants."
+    }
+   ]
+  },
+  "potato_gratin": {
+   "title": "Gratin dauphinois",
+   "description": "De fines tranches de pommes de terre dans une crème à l'ail.",
+   "steps": [
+    {
+     "text": "Épluchez les pommes de terre et coupez-les en tranches de 3 mm.",
+     "tip": "Ne les rincez pas : l'amidon épaissit la sauce."
+    },
+    {
+     "text": "Chauffez la crème, le lait, l'ail écrasé et du sel, ajoutez les pommes de terre et laissez frémir."
+    },
+    {
+     "text": "Beurrez un plat, versez-y les pommes de terre et la crème et parsemez de cheddar râpé."
+    },
+    {
+     "text": "Enfournez.",
+     "done": "Le dessus est doré et la lame entre facilement."
+    },
+    {
+     "text": "Laissez reposer 10 minutes pour que la sauce épaississe."
+    }
+   ]
+  },
+  "shepherds_pie": {
+   "title": "Hachis parmentier à l'anglaise",
+   "description": "De la viande hachée juteuse sous une purée dorée.",
+   "steps": [
+    {
+     "text": "Épluchez les pommes de terre, faites-les cuire à l'eau salée et égouttez-les."
+    },
+    {
+     "text": "Faites dorer la viande dans une poêle sèche, ajoutez l'oignon et les carottes en dés.",
+     "done": "La viande n'est plus rose."
+    },
+    {
+     "text": "Incorporez le concentré de tomate, le bouillon et les petits pois et laissez épaissir."
+    },
+    {
+     "text": "Écrasez les pommes de terre avec le beurre et le lait chaud."
+    },
+    {
+     "text": "Versez la farce dans un plat, couvrez de purée, parsemez de cheddar et enfournez.",
+     "tip": "Tracez des sillons à la fourchette : ils deviendront croustillants.",
+     "done": "Le dessus est doré et les bords bouillonnent."
+    },
+    {
+     "text": "Laissez reposer quelques minutes et servez."
+    }
+   ]
+  },
+  "beef_stew": {
+   "title": "Ragoût de bœuf d'hiver",
+   "description": "Un plat mijoté pour les soirées froides.",
+   "steps": [
+    {
+     "text": "Coupez le bœuf en gros cubes et enrobez-les de farine salée. Coupez les légumes."
+    },
+    {
+     "text": "Faites dorer le bœuf dans l'huile en plusieurs fois et réservez.",
+     "tip": "Les sucs bruns au fond donnent du goût au ragoût."
+    },
+    {
+     "text": "Dans la même cocotte, faites fondre les oignons et les carottes, ajoutez l'ail et le concentré de tomate."
+    },
+    {
+     "text": "Remettez le bœuf, ajoutez le bouillon et le laurier et laissez mijoter à couvert."
+    },
+    {
+     "text": "Ajoutez les pommes de terre et poursuivez la cuisson.",
+     "done": "Le bœuf se défait à la fourchette."
+    },
+    {
+     "text": "Salez et servez avec le persil."
+    }
+   ]
+  },
+  "hot_chocolate": {
+   "title": "Chocolat chaud épais",
+   "description": "Du vrai chocolat fondu dans le lait chaud.",
+   "steps": [
+    {
+     "text": "Hachez finement le chocolat."
+    },
+    {
+     "text": "Chauffez le lait avec le cacao, le sucre et la cannelle en fouettant.",
+     "tip": "Le lait ne doit pas bouillir."
+    },
+    {
+     "text": "Retirez du feu et incorporez le chocolat.",
+     "done": "La boisson est lisse et brillante."
+    },
+    {
+     "text": "Fouettez la crème, déposez-la dessus et servez."
+    }
+   ]
+  },
+  "winter_punch": {
+   "title": "Punch épicé aux fruits rouges",
+   "description": "Une boisson chaude sans alcool à l'orange et à la cannelle.",
+   "steps": [
+    {
+     "text": "Lavez bien les oranges et la pomme et coupez-les en tranches. Émincez le gingembre."
+    },
+    {
+     "text": "Couvrez les fruits rouges, la moitié des oranges, la pomme, le gingembre et la cannelle avec 1 litre d'eau et laissez frémir.",
+     "done": "Les fruits ont éclaté et la boisson est rouge foncé."
+    },
+    {
+     "text": "Retirez du feu et laissez infuser à couvert."
+    },
+    {
+     "text": "Filtrez, incorporez le miel et servez chaud avec le reste d'orange.",
+     "tip": "Ajoutez le miel à la fin, selon votre goût, car les fruits rouges sont parfois acides."
+    }
+   ]
+  },
+  "baked_apples": {
+   "title": "Pommes au four aux noix",
+   "description": "Des pommes fondantes au miel, avec une farce croquante.",
+   "steps": [
+    {
+     "text": "Évidez les pommes en gardant le fond intact. Hachez les noix.",
+     "tip": "Les pommes fermes et acidulées se tiennent le mieux."
+    },
+    {
+     "text": "Mélangez les noix avec le miel, la cannelle et le beurre mou et garnissez les pommes."
+    },
+    {
+     "text": "Posez dans un plat avec un fond d'eau et enfournez.",
+     "done": "La peau s'est fendue et les pommes sont tendres."
+    },
+    {
+     "text": "Servez tiède avec le jus du plat."
+    }
+   ]
+  },
+  "butter_cookies": {
+   "title": "Sablés de Noël",
+   "description": "Des étoiles friables qui fondent dans la bouche.",
+   "steps": [
+    {
+     "text": "Sablez le beurre avec la farine, ajoutez le sucre, le sucre vanillé et l'œuf et rassemblez vite la pâte."
+    },
+    {
+     "text": "Emballez et réservez une demi-heure au frais."
+    },
+    {
+     "text": "Étalez sur 4 mm et découpez des étoiles et des ronds.",
+     "tip": "Trempez l'emporte-pièce dans la farine et rien ne collera."
+    },
+    {
+     "text": "Enfournez.",
+     "done": "Les bords sont dorés pâles."
+    },
+    {
+     "text": "Laissez refroidir sur la plaque.",
+     "tip": "Les sablés chauds sont fragiles, ne les déplacez pas tout de suite."
+    }
+   ]
+  },
+  "cinnamon_rolls": {
+   "title": "Brioches roulées à la cannelle",
+   "description": "Moelleuses, avec un cœur fondant à la cannelle.",
+   "steps": [
+    {
+     "text": "Pétrissez 10 minutes la farine, la levure, le lait tiède, l'œuf, un tiers du sucre, une pincée de sel et 60 g de beurre.",
+     "done": "La pâte est lisse et ne colle plus aux mains."
+    },
+    {
+     "text": "Couvrez et laissez une heure dans un endroit chaud.",
+     "done": "La pâte a doublé de volume."
+    },
+    {
+     "text": "Étalez en rectangle, tartinez avec le reste du beurre mou, parsemez du reste du sucre et de cannelle. Roulez et coupez en 12 morceaux.",
+     "tip": "Coupez avec un fil solide et les brioches garderont leur forme."
+    },
+    {
+     "text": "Disposez dans un moule en les espaçant et laissez lever."
+    },
+    {
+     "text": "Enfournez.",
+     "done": "Le dessus est bien doré."
+    },
+    {
+     "text": "Tartinez les brioches tièdes de fromage frais."
+    }
+   ]
+  },
+  "pavlova": {
+   "title": "Pavlova aux fruits rouges",
+   "description": "Une meringue craquante, un cœur tendre et un nuage de crème.",
+   "steps": [
+    {
+     "text": "Montez les blancs avec une pincée de sel en ajoutant le sucre cuillère par cuillère.",
+     "tip": "Pas une goutte de jaune, sinon les blancs ne monteront pas.",
+     "done": "La meringue brille et forme des pics fermes."
+    },
+    {
+     "text": "Incorporez délicatement la fécule et le vinaigre."
+    },
+    {
+     "text": "Étalez un disque de 20 cm sur du papier cuisson et enfournez.",
+     "done": "L'extérieur est sec et clair."
+    },
+    {
+     "text": "Éteignez le four et laissez la meringue y refroidir une heure.",
+     "tip": "Si elle refroidit trop vite, elle se fend."
+    },
+    {
+     "text": "Juste avant de servir, garnissez de crème fouettée et de fruits rouges."
+    }
+   ]
+  },
+  "creamy_meatballs": {
+   "title": "Boulettes à la crème et purée",
+   "description": "Un plat réconfortant à la suédoise, avec des fruits rouges.",
+   "steps": [
+    {
+     "text": "Mélangez la viande hachée, l'oignon râpé, la chapelure, l'œuf, 50 ml de lait et du sel. Formez de petites boulettes avec les mains mouillées."
+    },
+    {
+     "text": "Épluchez les pommes de terre, faites-les cuire à l'eau salée et égouttez-les."
+    },
+    {
+     "text": "Faites dorer les boulettes dans la moitié du beurre en les tournant et réservez.",
+     "done": "71 °C à cœur."
+    },
+    {
+     "text": "Dans la même poêle, délayez la farine, versez le bouillon, la crème et la sauce soja et laissez mijoter. Remettez les boulettes.",
+     "done": "La sauce nappe la cuillère."
+    },
+    {
+     "text": "Écrasez les pommes de terre avec le reste du beurre et le lait chaud."
+    },
+    {
+     "text": "Servez avec des tranches de cornichons et des fruits rouges."
+    }
+   ]
+  },
+  "baked_fish": {
+   "title": "Poisson au four, citron et aneth",
+   "description": "Un plat léger en 40 minutes.",
+   "steps": [
+    {
+     "text": "Coupez les citrons, les tomates et l'oignon en tranches, hachez l'ail et l'aneth."
+    },
+    {
+     "text": "Séchez le poisson et frottez-le avec l'huile, l'ail, l'aneth, le paprika et du sel.",
+     "tip": "Passez les doigts sur les filets pour repérer les arêtes."
+    },
+    {
+     "text": "Posez le poisson sur les tranches de citron et enfournez.",
+     "done": "63 °C à cœur, la chair s'effeuille facilement."
+    },
+    {
+     "text": "Servez avec les tomates, l'oignon et le pain."
+    }
+   ]
+  },
+  "buckwheat_meatballs": {
+   "title": "Sarrasin et boulettes à la tomate",
+   "description": "Un plat familial avec sa sauce tomate.",
+   "steps": [
+    {
+     "text": "Rincez le sarrasin, couvrez de deux fois son volume d'eau, salez et faites cuire à couvert à feu doux.",
+     "done": "L'eau est absorbée et les grains se détachent."
+    },
+    {
+     "text": "Mélangez la viande hachée, l'oignon râpé, l'œuf, la chapelure et du sel et formez de petites boulettes."
+    },
+    {
+     "text": "Faites dorer les boulettes dans l'huile de tous les côtés."
+    },
+    {
+     "text": "Ajoutez les tomates et l'ail écrasé et laissez mijoter.",
+     "done": "71 °C à cœur, la sauce est épaisse."
+    },
+    {
+     "text": "Servez avec le sarrasin et le persil."
+    }
+   ]
+  },
+  "pea_soup": {
+   "title": "Velouté de pois cassés",
+   "description": "Épais, réconfortant et très économique.",
+   "steps": [
+    {
+     "text": "Rincez les pois cassés. Coupez l'oignon et les carottes en dés, hachez l'ail.",
+     "tip": "Trempés quelques heures, les pois cuisent plus vite."
+    },
+    {
+     "text": "Faites fondre les légumes dans le beurre."
+    },
+    {
+     "text": "Ajoutez les pois, le bouillon et le laurier, laissez frémir et écumez.",
+     "done": "Les pois se défont."
+    },
+    {
+     "text": "Retirez le laurier, mixez finement et salez.",
+     "tip": "Salez à la fin : dans l'eau salée, les pois mettent plus de temps à s'attendrir."
+    },
+    {
+     "text": "Servez avec le persil et un filet d'huile."
+    }
+   ]
+  },
+  "khachapuri": {
+   "title": "Khatchapouri adjarien",
+   "description": "Une barque de pâte au fromage fondu et au jaune d'œuf.",
+   "steps": [
+    {
+     "text": "Pétrissez 10 minutes la farine, la levure, le lait tiède, le sucre et une pincée de sel.",
+     "done": "La pâte est souple et élastique."
+    },
+    {
+     "text": "Couvrez et laissez une heure dans un endroit chaud.",
+     "done": "La pâte a doublé de volume."
+    },
+    {
+     "text": "Mélangez la mozzarella râpée et la feta émiettée. Façonnez 3 barques et garnissez-les de fromage."
+    },
+    {
+     "text": "Faites cuire sur une plaque chaude.",
+     "done": "Les bords sont dorés et le fromage a fondu."
+    },
+    {
+     "text": "Creusez un puits dans chaque barque, cassez-y un œuf et remettez au four.",
+     "done": "Le blanc a pris. Prolongez si vous préférez un jaune ferme."
+    },
+    {
+     "text": "Ajoutez le beurre et servez chaud.",
+     "tip": "Détachez les bords et trempez-les dans le fromage."
+    }
+   ]
+  },
+  "kharcho": {
+   "title": "Kharcho",
+   "description": "Une soupe géorgienne au bœuf, au riz et aux noix.",
+   "steps": [
+    {
+     "text": "Couvrez le bœuf de 2 litres d'eau, ajoutez le laurier et laissez frémir.",
+     "tip": "Écumez et le bouillon restera clair."
+    },
+    {
+     "text": "Faites fondre les oignons en dés dans l'huile et incorporez le concentré de tomate."
+    },
+    {
+     "text": "Coupez le bœuf et remettez-le dans la casserole avec les oignons, le riz, les noix moulues et le piment haché. Laissez mijoter.",
+     "done": "Le riz et le bœuf sont tendres."
+    },
+    {
+     "text": "Retirez du feu, ajoutez l'ail écrasé et le persil haché et laissez reposer à couvert."
+    },
+    {
+     "text": "Salez, poivrez et servez."
+    }
+   ]
+  },
+  "butter_chicken": {
+   "title": "Poulet au beurre",
+   "description": "Un poulet tendre dans une sauce tomate crémeuse.",
+   "steps": [
+    {
+     "text": "Coupez le poulet en dés et mélangez-le avec le yaourt, le curry, la moitié de l'ail et le gingembre râpé. Réservez 30 minutes au frais.",
+     "tip": "Après le poulet cru, lavez-vous les mains et lavez le couteau et la planche."
+    },
+    {
+     "text": "Rincez le riz, couvrez de deux fois son volume d'eau et faites cuire à couvert à feu doux."
+    },
+    {
+     "text": "Faites dorer le poulet dans la moitié du beurre et réservez."
+    },
+    {
+     "text": "Dans la même poêle, faites fondre l'oignon en dés et le reste de l'ail, ajoutez les tomates et laissez mijoter."
+    },
+    {
+     "text": "Ajoutez la crème, le reste du beurre et le poulet et laissez mijoter.",
+     "done": "74 °C à cœur du poulet, sauce soyeuse."
+    },
+    {
+     "text": "Salez et servez avec le riz."
+    }
+   ]
+  },
+  "pad_thai": {
+   "title": "Pad thaï aux crevettes",
+   "description": "Des nouilles sucrées, acidulées et salées, aux cacahuètes.",
+   "steps": [
+    {
+     "text": "Faites tremper les nouilles dans l'eau chaude et égouttez-les.",
+     "done": "Elles se plient mais restent fermes au centre."
+    },
+    {
+     "text": "Hachez l'ail, les oignons verts, les cacahuètes et le piment. Mélangez la sauce soja avec le sucre et le jus d'un demi-citron."
+    },
+    {
+     "text": "Saisissez les crevettes et l'ail dans l'huile.",
+     "done": "Les crevettes sont roses et recourbées."
+    },
+    {
+     "text": "Poussez-les sur le côté, cassez les œufs et brouillez-les."
+    },
+    {
+     "text": "Ajoutez les nouilles, la sauce et les oignons verts et faites sauter rapidement.",
+     "tip": "Trop sec ? Ajoutez une cuillerée d'eau."
+    },
+    {
+     "text": "Servez avec les cacahuètes, le piment et le citron."
+    }
+   ]
+  },
+  "tomato_gnocchi": {
+   "title": "Gnocchis à la sauce tomate",
+   "description": "De petites quenelles de pommes de terre, légères comme un nuage.",
+   "steps": [
+    {
+     "text": "Faites cuire les pommes de terre avec leur peau, épluchez-les chaudes et écrasez-les.",
+     "tip": "Des pommes de terre farineuses demandent moins de farine et les gnocchis restent légers."
+    },
+    {
+     "text": "Mélangez rapidement avec la farine, l'œuf et du sel, roulez des boudins et coupez des morceaux de 2 cm."
+    },
+    {
+     "text": "Chauffez l'ail haché dans l'huile, ajoutez les tomates et laissez mijoter.",
+     "done": "La sauce est épaisse."
+    },
+    {
+     "text": "Faites cuire les gnocchis en plusieurs fois à l'eau salée.",
+     "done": "Ils remontent à la surface."
+    },
+    {
+     "text": "Mélangez avec la sauce, ajoutez la mozzarella déchirée et le basilic."
+    }
+   ]
+  },
+  "mac_and_cheese": {
+   "title": "Mac and cheese",
+   "description": "Des pâtes au fromage, crémeuses et prêtes en 25 minutes.",
+   "steps": [
+    {
+     "text": "Faites cuire les pâtes à l'eau salée et égouttez-les."
+    },
+    {
+     "text": "Faites fondre le beurre, incorporez la farine et laissez cuire 2 minutes."
+    },
+    {
+     "text": "Versez le lait peu à peu en fouettant et laissez mijoter.",
+     "done": "La sauce nappe la cuillère."
+    },
+    {
+     "text": "Retirez du feu, incorporez le cheddar râpé et la moutarde.",
+     "tip": "Si la sauce bout, le fromage devient granuleux."
+    },
+    {
+     "text": "Mélangez avec les pâtes et servez aussitôt."
+    }
+   ]
+  },
+  "waffles": {
+   "title": "Gaufres croustillantes",
+   "description": "Dorées dehors, légères dedans. Il vous faut un gaufrier.",
+   "steps": [
+    {
+     "text": "Mélangez la farine, la levure chimique, le sucre et une pincée de sel."
+    },
+    {
+     "text": "Ajoutez les œufs, le lait et le beurre fondu et mélangez brièvement.",
+     "tip": "Quelques grumeaux ne gênent pas : une pâte trop travaillée donne des gaufres dures."
+    },
+    {
+     "text": "Chauffez le gaufrier et faites cuire en plusieurs fois, environ 5 minutes chacune.",
+     "done": "Les gaufres sont dorées et ne fument plus."
+    },
+    {
+     "text": "Servez aussitôt avec les fruits rouges et le miel."
+    }
+   ]
+  },
+  "falafel": {
+   "title": "Falafels sauce tahini",
+   "description": "Des boulettes de pois chiches croustillantes et des légumes frais.",
+   "steps": [
+    {
+     "text": "Séchez bien les pois chiches et mixez-les grossièrement avec l'oignon, l'ail, le persil, le cumin, la farine et du sel.",
+     "tip": "Avec des pois chiches humides, les falafels se défont, séchez-les donc dans un torchon."
+    },
+    {
+     "text": "Réservez 20 minutes au frais et formez de petites boulettes."
+    },
+    {
+     "text": "Faites frire en plusieurs fois dans l'huile chaude en les tournant.",
+     "done": "Bien dorés et croustillants de tous les côtés."
+    },
+    {
+     "text": "Mélangez le yaourt avec le tahini, le jus de citron et du sel."
+    },
+    {
+     "text": "Servez avec la sauce et des tranches de concombre et de tomates."
+    }
+   ]
+  },
+  "shrimp_pasta": {
+   "title": "Pâtes crémeuses aux crevettes",
+   "description": "Un dîner de restaurant en 25 minutes.",
+   "steps": [
+    {
+     "text": "Faites cuire les pâtes à l'eau salée et gardez une tasse d'eau de cuisson."
+    },
+    {
+     "text": "Séchez les crevettes, hachez l'ail et le persil."
+    },
+    {
+     "text": "Saisissez les crevettes dans le beurre et ajoutez l'ail pour la dernière minute.",
+     "tip": "Trop cuites, elles deviennent caoutchouteuses.",
+     "done": "Les crevettes sont roses et recourbées."
+    },
+    {
+     "text": "Versez la crème, ajoutez le parmesan et réchauffez."
+    },
+    {
+     "text": "Mélangez avec les pâtes et un peu d'eau de cuisson, servez avec le persil et le jus de citron."
+    }
+   ]
+  },
+  "bruschetta": {
+   "title": "Bruschettas à la tomate",
+   "description": "Du pain croustillant, des tomates juteuses et du basilic.",
+   "steps": [
+    {
+     "text": "Coupez les tomates en dés, déchirez le basilic et mélangez avec les deux tiers de l'huile et du sel.",
+     "tip": "Jetez l'excès de jus et le pain restera croustillant."
+    },
+    {
+     "text": "Badigeonnez le pain du reste de l'huile et faites-le griller à la poêle des deux côtés."
+    },
+    {
+     "text": "Frottez le pain chaud d'ail et tartinez-le de fromage frais."
+    },
+    {
+     "text": "Garnissez de tomates et servez aussitôt."
+    }
+   ]
+  },
+  "caprese": {
+   "title": "Salade Caprese",
+   "description": "Trois ingrédients aux couleurs de l'Italie.",
+   "steps": [
+    {
+     "text": "Coupez les tomates et la mozzarella en tranches de même épaisseur."
+    },
+    {
+     "text": "Alternez-les sur une assiette en glissant des feuilles de basilic entre elles."
+    },
+    {
+     "text": "Laissez reposer 5 minutes à température ambiante.",
+     "tip": "Les tomates froides n'ont presque pas de goût."
+    },
+    {
+     "text": "Arrosez d'huile, salez et poivrez."
+    }
+   ]
+  },
+  "quesadilla": {
+   "title": "Quesadillas au poulet",
+   "description": "Des tortillas croustillantes, du poulet et du fromage filant.",
+   "steps": [
+    {
+     "text": "Coupez le poulet, le poivron et l'oignon en fines lanières.",
+     "tip": "Utilisez une planche séparée pour le poulet cru."
+    },
+    {
+     "text": "Faites revenir dans l'huile avec le cumin, le paprika et du sel.",
+     "done": "Le poulet est blanc à l'intérieur, sans trace de rose."
+    },
+    {
+     "text": "Répartissez la garniture et le cheddar râpé sur une moitié de chaque tortilla et pliez."
+    },
+    {
+     "text": "Faites griller à la poêle sèche des deux côtés.",
+     "done": "La tortilla est croustillante et le fromage a fondu."
+    },
+    {
+     "text": "Coupez en triangles et servez avec le yaourt."
+    }
+   ]
+  },
+  "steak_peppers": {
+   "title": "Steak aux poivrons",
+   "description": "Une croûte dorée, un cœur juteux et des légumes doux.",
+   "steps": [
+    {
+     "text": "Émincez les poivrons et l'oignon. Séchez le steak et salez-le.",
+     "tip": "Sortez le steak du réfrigérateur 30 minutes avant la cuisson."
+    },
+    {
+     "text": "Faites revenir les légumes dans la moitié de l'huile et réservez.",
+     "done": "Tendres, avec des bords dorés."
+    },
+    {
+     "text": "Saisissez le steak dans le reste de l'huile à feu très vif, 2 minutes par face."
+    },
+    {
+     "text": "Baissez le feu, ajoutez le beurre et l'ail écrasé et arrosez la viande.",
+     "done": "57 °C à cœur pour une viande à point, 71 °C pour une viande bien cuite."
+    },
+    {
+     "text": "Laissez reposer le steak."
+    },
+    {
+     "text": "Tranchez en travers des fibres et servez avec les légumes."
+    }
+   ]
+  },
+  "beef_pho": {
+   "title": "Pho au bœuf",
+   "description": "Un bouillon vietnamien parfumé aux nouilles de riz.",
+   "steps": [
+    {
+     "text": "Coupez l'oignon et le gingembre en deux et faites-les griller à la poêle sèche.",
+     "done": "Les faces coupées sont presque noires."
+    },
+    {
+     "text": "Mettez-les dans le bouillon avec la cannelle et la sauce soja et laissez frémir."
+    },
+    {
+     "text": "Coupez le bœuf le plus finement possible, puis les oignons verts, le piment et le citron en tranches.",
+     "tip": "Mettez le bœuf 20 minutes au congélateur et il se coupera aussi fin que du papier."
+    },
+    {
+     "text": "Faites cuire les nouilles, égouttez-les et répartissez-les dans des bols."
+    },
+    {
+     "text": "Posez le bœuf dessus et versez le bouillon bouillant filtré. Servez avec les oignons verts, le piment et le citron.",
+     "done": "Le bœuf est passé du rouge au gris."
+    }
+   ]
+  },
+  "fish_and_chips": {
+   "title": "Fish and chips",
+   "description": "Une pâte croustillante et de grosses frites au four.",
+   "steps": [
+    {
+     "text": "Coupez les pommes de terre en grosses frites, rincez-les et séchez-les."
+    },
+    {
+     "text": "Mélangez avec 2 cuillères à soupe d'huile et du sel et enfournez, en les retournant une fois.",
+     "done": "Dorées et croustillantes."
+    },
+    {
+     "text": "Fouettez la farine, la levure chimique et du sel avec 200 ml d'eau gazeuse très froide.",
+     "tip": "Plus la pâte est froide, plus elle croustille."
+    },
+    {
+     "text": "Trempez le poisson dans la pâte et faites-le frire dans le reste de l'huile chaude en le retournant.",
+     "done": "La croûte est dorée et le poisson s'effeuille facilement."
+    },
+    {
+     "text": "Faites cuire les petits pois 3 minutes et servez avec le poisson, les frites et le citron."
+    }
+   ]
+  },
+  "lava_cake": {
+   "title": "Mi-cuit au chocolat",
+   "description": "Un petit gâteau chaud au cœur coulant.",
+   "steps": [
+    {
+     "text": "Faites fondre le chocolat et le beurre au bain-marie."
+    },
+    {
+     "text": "Fouettez les œufs et le sucre jusqu'à ce qu'ils blanchissent et incorporez le chocolat."
+    },
+    {
+     "text": "Incorporez la farine et répartissez dans 4 moules beurrés.",
+     "tip": "Les moules remplis peuvent attendre au réfrigérateur que les invités soient prêts."
+    },
+    {
+     "text": "Enfournez.",
+     "done": "Les bords sont pris et le centre tremble encore."
+    },
+    {
+     "text": "Attendez une minute, démoulez sur des assiettes et saupoudrez de cacao.",
+     "tip": "Le cœur reste coulant, utilisez donc des œufs extra-frais ou pasteurisés."
+    }
+   ]
+  },
+  "carrot_cake": {
+   "title": "Gâteau aux carottes",
+   "description": "Moelleux, épicé, avec une crème au fromage frais.",
+   "steps": [
+    {
+     "text": "Râpez finement les carottes et hachez les noix."
+    },
+    {
+     "text": "Fouettez les œufs, le sucre et l'huile, incorporez la farine, la levure chimique et la cannelle, puis les carottes et les noix."
+    },
+    {
+     "text": "Versez dans un moule de 22 cm chemisé et enfournez.",
+     "done": "Un cure-dent ressort propre."
+    },
+    {
+     "text": "Laissez refroidir complètement.",
+     "tip": "La crème fond sur un gâteau tiède."
+    },
+    {
+     "text": "Fouettez le fromage frais avec le beurre mou et le miel et étalez sur le gâteau."
+    }
+   ]
+  },
+  "choc_chip_cookies": {
+   "title": "Cookies aux pépites de chocolat",
+   "description": "Des bords croustillants, un cœur tendre et plein de chocolat.",
+   "steps": [
+    {
+     "text": "Battez le beurre mou avec le sucre et le sucre vanillé, puis ajoutez l'œuf."
+    },
+    {
+     "text": "Incorporez la farine, la levure chimique, une pincée de sel et le chocolat haché."
+    },
+    {
+     "text": "Posez de petites boules bien espacées sur du papier cuisson et enfournez.",
+     "done": "Les bords sont dorés et le centre encore mou."
+    },
+    {
+     "text": "Laissez refroidir sur la plaque.",
+     "tip": "Ils durcissent en refroidissant, ne prolongez donc pas la cuisson."
+    }
+   ]
+  },
+  "blueberry_muffins": {
+   "title": "Muffins aux fruits rouges",
+   "description": "Des muffins légers, pleins de fruits juteux.",
+   "steps": [
+    {
+     "text": "Mélangez la farine, la levure chimique et le sucre."
+    },
+    {
+     "text": "Ajoutez les œufs, le yaourt et le beurre fondu et mélangez brièvement.",
+     "tip": "Arrêtez dès que la farine disparaît et les muffins gonfleront bien."
+    },
+    {
+     "text": "Incorporez les fruits rouges et remplissez 12 caissettes.",
+     "tip": "Ne décongelez pas les fruits surgelés, sinon ils colorent la pâte."
+    },
+    {
+     "text": "Enfournez.",
+     "done": "Un cure-dent ressort propre."
+    },
+    {
+     "text": "Laissez tiédir 10 minutes et servez."
+    }
+   ]
+  },
+  "baklava": {
+   "title": "Baklava aux noix",
+   "description": "Des couches croustillantes imbibées de sirop au miel.",
+   "steps": [
+    {
+     "text": "Hachez finement les noix et mélangez-les avec la cannelle."
+    },
+    {
+     "text": "Superposez les feuilles dans un plat, badigeonnez chacune de beurre fondu et parsemez une sur trois de noix. Coupez en losanges.",
+     "tip": "Gardez la pâte sous un torchon humide, elle sèche en quelques minutes."
+    },
+    {
+     "text": "Enfournez.",
+     "done": "Bien doré et croustillant."
+    },
+    {
+     "text": "Faites bouillir le sucre, le miel et le jus de citron avec 150 ml d'eau pour obtenir un sirop."
+    },
+    {
+     "text": "Versez le sirop chaud sur le baklava et laissez reposer 4 heures.",
+     "done": "Le sirop est absorbé."
+    }
+   ]
+  },
+  "panna_cotta": {
+   "title": "Panna cotta aux fruits rouges",
+   "description": "Un dessert soyeux à la crème, à préparer la veille.",
+   "steps": [
+    {
+     "text": "Saupoudrez la gélatine sur 3 cuillères à soupe d'eau froide et laissez gonfler."
+    },
+    {
+     "text": "Chauffez la crème, le lait, le sucre et le sucre vanillé, retirez du feu et incorporez la gélatine.",
+     "tip": "Ne faites pas bouillir : la gélatine perdrait sa force.",
+     "done": "Il ne reste aucun grain."
+    },
+    {
+     "text": "Versez dans des verres et réservez au moins 4 heures au frais.",
+     "done": "La crème tremble mais ne coule pas."
+    },
+    {
+     "text": "Faites cuire les fruits rouges 5 minutes et laissez refroidir."
+    },
+    {
+     "text": "Posez les fruits sur la crème et servez."
     }
    ]
   }
