@@ -89,7 +89,32 @@
   "yeast": "Suszone drożdże",
   "coffee": "Mielona kawa",
   "ladyfingers": "Biszkopty podłużne",
-  "walnuts": "Orzechy włoskie"
+  "walnuts": "Orzechy włoskie",
+  "pickles": "Ogórki kiszone",
+  "mayonnaise": "Majonez",
+  "herring": "Solone filety śledziowe",
+  "salmon_roe": "Kawior z łososia",
+  "smoked_sausage": "Wędzona kiełbasa",
+  "ham": "Szynka gotowana",
+  "sauerkraut": "Kapusta kiszona",
+  "pork_shoulder": "Łopatka wieprzowa",
+  "pork_knuckle": "Golonka",
+  "bay_leaf": "Liść laurowy",
+  "orange": "Pomarańcza",
+  "buckwheat": "Kasza gryczana",
+  "white_fish": "Filety z białej ryby",
+  "shrimp": "Obrane krewetki",
+  "rice_noodles": "Makaron ryżowy",
+  "peanuts": "Prażone orzeszki ziemne",
+  "phyllo": "Ciasto filo",
+  "gelatin": "Żelatyna",
+  "vanilla_sugar": "Cukier waniliowy",
+  "mustard": "Musztarda",
+  "split_peas": "Groch łuskany",
+  "beef_steak": "Stek wołowy",
+  "dill": "Świeży koperek",
+  "starch": "Skrobia",
+  "vinegar": "Ocet"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -1272,6 +1297,1197 @@
     },
     {
      "text": "Ostudź w formie i pokrój."
+    }
+   ]
+  },
+  "olivier": {
+   "title": "Sałatka Olivier",
+   "description": "Bez niej nie ma sylwestra.",
+   "steps": [
+    {
+     "text": "Ugotuj ziemniaki i marchew w skórce, ostudź i obierz.",
+     "done": "Nóż wchodzi łatwo, ale warzywa się nie rozpadają."
+    },
+    {
+     "text": "Ugotuj jajka, na ostatnie 3 minuty dodaj groszek. Jajka ostudź i obierz."
+    },
+    {
+     "text": "Pokrój ziemniaki, marchew, jajka, szynkę i ogórki w kostkę wielkości groszku, koperek posiekaj.",
+     "tip": "Dobrze odciśnij ogórki, inaczej sałatka będzie wodnista."
+    },
+    {
+     "text": "Wymieszaj wszystko z majonezem, dopraw solą i pieprzem."
+    },
+    {
+     "text": "Wstaw na godzinę do lodówki.",
+     "tip": "Majonez dodaj tylko do tego, co zjesz dziś: bez niego sałatka dłużej się trzyma."
+    }
+   ]
+  },
+  "shuba": {
+   "title": "Śledź pod pierzynką",
+   "description": "Warstwy śledzia, warzyw i jaskrawego buraka.",
+   "steps": [
+    {
+     "text": "Ugotuj buraki, ziemniaki i marchew w skórce, ostudź i obierz.",
+     "tip": "Ziemniaki i marchew wyjmij po 25 minutach, buraki potrzebują całej godziny."
+    },
+    {
+     "text": "Ugotuj jajka na twardo, ostudź i obierz."
+    },
+    {
+     "text": "Usuń ze śledzia ości i pokrój go w drobną kostkę. Cebulę drobno posiekaj."
+    },
+    {
+     "text": "Zetrzyj warzywa. Układaj warstwami ziemniaki, śledzia z cebulą, marchew i buraki, smarując majonezem."
+    },
+    {
+     "text": "Wstaw do lodówki na co najmniej 4 godziny, żeby warstwy się przegryzły.",
+     "tip": "Najlepszy jest następnego dnia."
+    },
+    {
+     "text": "Posyp startymi jajkami i koperkiem i podaj."
+    }
+   ]
+  },
+  "kholodets": {
+   "title": "Zimne nogi",
+   "description": "Mięso w klarownej galarecie z czosnkiem i ostrą musztardą.",
+   "steps": [
+    {
+     "text": "Zalej golonkę i wołowinę zimną wodą, gotuj 10 minut, odlej wodę i opłucz mięso.",
+     "tip": "To sekret klarownej galarety."
+    },
+    {
+     "text": "Zalej 3 litrami świeżej wody i gotuj na najmniejszym ogniu 5 godzin.",
+     "tip": "Woda ma ledwo mrugać i nie wolno jej dolewać."
+    },
+    {
+     "text": "Dodaj nieobraną cebulę, marchew i liść laurowy, posól i gotuj jeszcze godzinę.",
+     "done": "Mięso odchodzi od kości, a wywar klei się do palców."
+    },
+    {
+     "text": "Oddziel mięso od kości, rozdrobnij i wymieszaj z przeciśniętym czosnkiem. Rozłóż do misek i zalej przecedzonym wywarem."
+    },
+    {
+     "text": "Ostudź i wstaw na noc do lodówki.",
+     "done": "Galareta trzyma kształt, gdy przechylisz miskę."
+    },
+    {
+     "text": "Zdejmij tłuszcz i podaj z musztardą."
+    }
+   ]
+  },
+  "vinegret": {
+   "title": "Winegret",
+   "description": "Sałatka z buraków z kiszoną kapustą i fasolą.",
+   "steps": [
+    {
+     "text": "Ugotuj buraki, ziemniaki i marchew w skórce, ostudź i obierz.",
+     "tip": "Ziemniaki i marchew wyjmij po 25 minutach, buraki potrzebują całej godziny."
+    },
+    {
+     "text": "Pokrój buraki w kostkę i wymieszaj z olejem.",
+     "tip": "Olej zatrzyma sok i reszta warzyw zachowa kolor."
+    },
+    {
+     "text": "Pokrój w kostkę ziemniaki, marchew, ogórki i cebulę."
+    },
+    {
+     "text": "Wymieszaj wszystko z odciśniętą kapustą i odsączoną fasolą, posól."
+    },
+    {
+     "text": "Przed podaniem odstaw na pół godziny do lodówki."
+    }
+   ]
+  },
+  "herring_potatoes": {
+   "title": "Śledź z ziemniakami i cebulą",
+   "description": "Prosta przystawka, która znika pierwsza.",
+   "steps": [
+    {
+     "text": "Obierz ziemniaki i ugotuj w osolonej wodzie.",
+     "done": "Nóż wchodzi łatwo."
+    },
+    {
+     "text": "Pokrój cebulę w cienkie krążki, skrop octem, dodaj szczyptę cukru i zostaw do zamarynowania."
+    },
+    {
+     "text": "Usuń ze śledzia ości i pokrój go w plastry. Posiekaj koperek."
+    },
+    {
+     "text": "Ułóż na talerzu gorące ziemniaki, śledzia i cebulę, polej olejem i posyp koperkiem."
+    }
+   ]
+  },
+  "caviar_blini": {
+   "title": "Bliny z kawiorem z łososia",
+   "description": "Puszyste drożdżowe placuszki ze śmietaną i kawiorem.",
+   "steps": [
+    {
+     "text": "Ubij mąkę, drożdże, ciepłe mleko, jajka, cukier i szczyptę soli na gładkie ciasto."
+    },
+    {
+     "text": "Przykryj i odstaw na godzinę w ciepłe miejsce.",
+     "done": "Ciasto urosło i jest pełne bąbelków."
+    },
+    {
+     "text": "Posmaruj gorącą patelnię masłem i wlej cienką warstwę ciasta. Ciasta w misce nie mieszaj.",
+     "done": "Wierzch jest suchy i pełen dziurek."
+    },
+    {
+     "text": "Odwróć i krótko zrumień. Powtórz z resztą ciasta."
+    },
+    {
+     "text": "Podawaj ciepłe ze śmietaną i kawiorem.",
+     "tip": "Kawior wyjmij z lodówki tuż przed podaniem."
+    }
+   ]
+  },
+  "pelmeni": {
+   "title": "Domowe pielmieni",
+   "description": "Soczyste pierożki z mięsem, które najweselej lepi się całą rodziną.",
+   "steps": [
+    {
+     "text": "Zagnieć twarde ciasto z mąki, jajka, łyżeczki soli i około 200 ml wody. Przykryj i odstaw na 30 minut."
+    },
+    {
+     "text": "Wymieszaj mięso mielone ze startą cebulą, przeciśniętym czosnkiem, solą, pieprzem i 80 ml lodowatej wody.",
+     "tip": "Lodowata woda sprawia, że farsz jest soczysty."
+    },
+    {
+     "text": "Rozwałkuj ciasto, wytnij krążki po 5 cm, nałóż trochę farszu, złóż na pół i połącz rogi.",
+     "tip": "Nadmiar zamroź na desce z mąką i gotuj prosto z zamrażarki."
+    },
+    {
+     "text": "Gotuj partiami w osolonej wodzie z liściem laurowym.",
+     "done": "Pływają od 4 do 5 minut, a mięso w środku nie jest różowe."
+    },
+    {
+     "text": "Wymieszaj z masłem i podaj ze śmietaną."
+    }
+   ]
+  },
+  "solyanka": {
+   "title": "Solanka",
+   "description": "Gęsta, kwaskowa zupa z wędlinami i cytryną.",
+   "steps": [
+    {
+     "text": "Zalej wołowinę 2 litrami wody, dodaj liść laurowy i gotuj na małym ogniu."
+    },
+    {
+     "text": "Podsmaż na oleju cebulę i ogórki pokrojone w kostkę, wmieszaj koncentrat."
+    },
+    {
+     "text": "Pokrój kiełbasę i szynkę i zrumień na patelni."
+    },
+    {
+     "text": "Wyjmij wołowinę, pokrój i włóż z powrotem do garnka razem z zawartością patelni i oliwkami. Pogotuj.",
+     "tip": "Spróbuj, zanim posolisz: ogórki i kiełbasa są już słone.",
+     "done": "Wołowina jest miękka."
+    },
+    {
+     "text": "Podawaj z plasterkiem cytryny i łyżką śmietany."
+    }
+   ]
+  },
+  "kapustnica": {
+   "title": "Kapustnica świąteczna",
+   "description": "Słowacka zupa z kiszonej kapusty z kiełbasą i grzybami.",
+   "steps": [
+    {
+     "text": "Pokrój wieprzowinę w kostkę, kiełbasę i pieczarki w plasterki, posiekaj cebulę i czosnek."
+    },
+    {
+     "text": "Podsmaż w garnku kiełbasę z cebulą, potem dodaj wieprzowinę i zrumień.",
+     "tip": "Kiełbasa puści dość tłuszczu, olej nie jest potrzebny."
+    },
+    {
+     "text": "Dodaj czosnek, mieloną paprykę, kapustę, liść laurowy i 1,5 litra wody i gotuj na małym ogniu."
+    },
+    {
+     "text": "Dodaj pieczarki i gotuj dalej.",
+     "done": "Wieprzowina rozpada się pod łyżką."
+    },
+    {
+     "text": "Podawaj ze śmietaną.",
+     "tip": "Odgrzana następnego dnia jest jeszcze lepsza."
+    }
+   ]
+  },
+  "plov": {
+   "title": "Płow",
+   "description": "Złocisty ryż z wołowiną, marchewką i całym czosnkiem.",
+   "steps": [
+    {
+     "text": "Pokrój wołowinę w dużą kostkę, marchew w grube słupki, cebulę w krążki. Płucz ryż, aż woda będzie czysta."
+    },
+    {
+     "text": "Rozgrzej olej w ciężkim garnku, obsmaż wołowinę, potem dodaj cebulę i marchew."
+    },
+    {
+     "text": "Dodaj kumin, sól i tyle wody, by zakryła mięso, i duś pod przykryciem.",
+     "done": "Wołowina jest miękka."
+    },
+    {
+     "text": "Rozłóż na wierzchu ryż, nie mieszając, wlej gorącą wodę 1,5 cm ponad ryż i wciśnij nieobrany czosnek. Gotuj bez przykrycia.",
+     "done": "Woda się wchłonęła."
+    },
+    {
+     "text": "Zdejmij z ognia, przykryj ściereczką i pokrywką i odstaw.",
+     "tip": "Nie mieszaj ryżu aż do podania."
+    },
+    {
+     "text": "Delikatnie przemieszaj od dołu i podaj."
+    }
+   ]
+  },
+  "beef_stroganoff": {
+   "title": "Boeuf Stroganow",
+   "description": "Delikatne paski wołowiny w śmietanowym sosie z grzybami.",
+   "steps": [
+    {
+     "text": "Pokrój wołowinę w cienkie paski w poprzek włókien. Pieczarki i cebulę pokrój w plasterki, posiekaj natkę."
+    },
+    {
+     "text": "Ugotuj makaron w osolonej wodzie i odcedź."
+    },
+    {
+     "text": "Szybko obsmaż wołowinę małymi partiami na połowie masła i odłóż.",
+     "tip": "Gdy na patelni jest za dużo mięsa, dusi się zamiast smażyć."
+    },
+    {
+     "text": "Podsmaż cebulę i pieczarki na reszcie masła.",
+     "done": "Płyn odparował, a pieczarki się zrumieniły."
+    },
+    {
+     "text": "Wmieszaj mąkę, bulion, musztardę i śmietanę, włóż wołowinę i podgrzej.",
+     "tip": "Nie gotuj, bo śmietana się zwarzy."
+    },
+    {
+     "text": "Podawaj z makaronem i natką."
+    }
+   ]
+  },
+  "medovik": {
+   "title": "Miodownik",
+   "description": "Cienkie miodowe blaty przełożone śmietaną.",
+   "steps": [
+    {
+     "text": "Rozpuść miód, masło i połowę cukru w kąpieli wodnej."
+    },
+    {
+     "text": "Zdejmij z ognia i studź kilka minut. Szybko wmieszaj jajka, potem proszek do pieczenia i mąkę.",
+     "done": "Ciasto jest miękkie i lekko lepkie."
+    },
+    {
+     "text": "Zawiń i chłodź pół godziny."
+    },
+    {
+     "text": "Podziel ciasto na 8 części, rozwałkuj cienkie koła i piecz po jednym.",
+     "done": "Złotobrązowe po około 5 minutach. Przytnij gorące, okruchy zachowaj."
+    },
+    {
+     "text": "Ubij zimną śmietanę z resztą cukru i cukrem waniliowym. Posmaruj blaty i ułóż jeden na drugim."
+    },
+    {
+     "text": "Obsyp okruchami i wstaw na noc do lodówki.",
+     "tip": "Blaty zmiękną dopiero po 8 godzinach."
+    }
+   ]
+  },
+  "gingerbread": {
+   "title": "Pierniczki świąteczne",
+   "description": "Korzenne ciasteczka, od których cały dom pachnie świętami.",
+   "steps": [
+    {
+     "text": "Podgrzewaj miód, masło i cukier, aż się rozpuszczą, i studź 10 minut."
+    },
+    {
+     "text": "Wmieszaj mąkę, starty imbir, cynamon, proszek do pieczenia i jajko.",
+     "done": "Ciasto jest gładkie i miękkie."
+    },
+    {
+     "text": "Zawiń i chłodź przez godzinę."
+    },
+    {
+     "text": "Rozwałkuj na 5 mm, wytnij kształty i piecz.",
+     "done": "Brzegi ledwo się rumienią. Środek stwardnieje, gdy ostygnie."
+    },
+    {
+     "text": "Ostudź i udekoruj.",
+     "tip": "W puszce wytrzymają do 3 tygodni i z czasem miękną."
+    }
+   ]
+  },
+  "stuffed_eggs": {
+   "title": "Jajka faszerowane",
+   "description": "Szybka przystawka z tego, co zawsze jest w lodówce.",
+   "steps": [
+    {
+     "text": "Ugotuj jajka na twardo i ostudź w zimnej wodzie.",
+     "tip": "Tygodniowe jajka obiera się łatwiej niż świeże."
+    },
+    {
+     "text": "Obierz, przekrój wzdłuż i wyjmij żółtka."
+    },
+    {
+     "text": "Rozgnieć żółtka z majonezem, musztardą i szczyptą soli.",
+     "done": "Farsz jest gładki i trzyma kształt."
+    },
+    {
+     "text": "Napełnij białka i oprósz mieloną papryką."
+    }
+   ]
+  },
+  "roast_pork": {
+   "title": "Pieczeń wieprzowa z czosnkiem",
+   "description": "Świąteczna pieczeń, która smakuje też na zimno.",
+   "steps": [
+    {
+     "text": "Osusz wieprzowinę, natnij głęboko z każdej strony i wciśnij plasterki czosnku. Natrzyj solą i pieprzem."
+    },
+    {
+     "text": "Wymieszaj musztardę, miód i mieloną paprykę i natrzyj mięso.",
+     "tip": "Jeśli masz czas, zostaw je na noc w lodówce."
+    },
+    {
+     "text": "Włóż do brytfanny ze szklanką wody, przykryj i piecz."
+    },
+    {
+     "text": "Odkryj, dodaj kawałki marchwi i ziemniaków, olej i sól i piecz dalej.",
+     "done": "75 °C w środku, złota skórka."
+    },
+    {
+     "text": "Wyjmij mięso, przykryj i daj mu odpocząć.",
+     "tip": "Dzięki temu soki zostaną w środku."
+    },
+    {
+     "text": "Pokrój i podaj z warzywami i sosem z brytfanny."
+    }
+   ]
+  },
+  "onion_soup": {
+   "title": "Francuska zupa cebulowa",
+   "description": "Słodka karmelizowana cebula pod serową skorupką.",
+   "steps": [
+    {
+     "text": "Pokrój cebulę w cienkie półplasterki."
+    },
+    {
+     "text": "Powoli smaż ją na maśle z cukrem i szczyptą soli, często mieszając.",
+     "tip": "Cierpliwość to podstawa: na dużym ogniu cebula się spali, a nie zrobi słodka.",
+     "done": "Cebula jest miękka i głęboko złota."
+    },
+    {
+     "text": "Wmieszaj mąkę, wlej bulion, dodaj liść laurowy i gotuj na małym ogniu."
+    },
+    {
+     "text": "Rozlej do żaroodpornych misek, przykryj chlebem i startym cheddarem i zapiecz.",
+     "done": "Ser bulgocze i jest złocisty."
+    },
+    {
+     "text": "Dopraw pieprzem i podawaj ostrożnie, miski są gorące."
+    }
+   ]
+  },
+  "potato_gratin": {
+   "title": "Zapiekanka ziemniaczana gratin",
+   "description": "Cienkie plasterki ziemniaków w czosnkowej śmietance.",
+   "steps": [
+    {
+     "text": "Obierz ziemniaki i pokrój w plasterki grubości 3 mm.",
+     "tip": "Nie płucz plasterków: skrobia zagęści sos."
+    },
+    {
+     "text": "Podgrzej śmietankę, mleko, przeciśnięty czosnek i sól, dodaj ziemniaki i gotuj na małym ogniu."
+    },
+    {
+     "text": "Wysmaruj naczynie masłem, wyłóż ziemniaki ze śmietanką i posyp startym cheddarem."
+    },
+    {
+     "text": "Piecz.",
+     "done": "Wierzch jest złoty, a nóż wchodzi łatwo."
+    },
+    {
+     "text": "Odstaw na 10 minut, żeby sos zgęstniał."
+    }
+   ]
+  },
+  "shepherds_pie": {
+   "title": "Zapiekanka pasterska",
+   "description": "Soczyste mięso mielone pod puree ziemniaczanym.",
+   "steps": [
+    {
+     "text": "Obierz ziemniaki, ugotuj w osolonej wodzie i odcedź."
+    },
+    {
+     "text": "Obsmaż mięso na suchej patelni, dodaj cebulę i marchew pokrojone w kostkę.",
+     "done": "Mięso nie jest już różowe."
+    },
+    {
+     "text": "Wmieszaj koncentrat, bulion i groszek i duś do zgęstnienia."
+    },
+    {
+     "text": "Rozgnieć ziemniaki z masłem i gorącym mlekiem."
+    },
+    {
+     "text": "Przełóż farsz do naczynia, przykryj puree, posyp cheddarem i piecz.",
+     "tip": "Zrób widelcem rowki: będą chrupiące.",
+     "done": "Wierzch jest złoty, a brzegi bulgoczą."
+    },
+    {
+     "text": "Odstaw na kilka minut i podaj."
+    }
+   ]
+  },
+  "beef_stew": {
+   "title": "Zimowy gulasz wołowy",
+   "description": "Wolno duszona wołowina na zimny wieczór.",
+   "steps": [
+    {
+     "text": "Pokrój wołowinę w dużą kostkę i obtocz w mące z solą. Pokrój warzywa."
+    },
+    {
+     "text": "Obsmaż wołowinę partiami na oleju i odłóż.",
+     "tip": "Ciemny osad na dnie daje potrawie smak."
+    },
+    {
+     "text": "W tym samym garnku zeszklij cebulę i marchew, dodaj czosnek i koncentrat."
+    },
+    {
+     "text": "Włóż wołowinę, dodaj bulion i liść laurowy i duś pod przykryciem."
+    },
+    {
+     "text": "Dodaj ziemniaki i duś dalej.",
+     "done": "Wołowina rozpada się pod widelcem."
+    },
+    {
+     "text": "Posól i podaj z natką."
+    }
+   ]
+  },
+  "hot_chocolate": {
+   "title": "Gęsta gorąca czekolada",
+   "description": "Prawdziwa czekolada rozpuszczona w ciepłym mleku.",
+   "steps": [
+    {
+     "text": "Drobno posiekaj czekoladę."
+    },
+    {
+     "text": "Podgrzej mleko z kakao, cukrem i cynamonem, mieszając trzepaczką.",
+     "tip": "Nie dopuść do zagotowania mleka."
+    },
+    {
+     "text": "Zdejmij z ognia i wmieszaj czekoladę.",
+     "done": "Napój jest gładki i błyszczący."
+    },
+    {
+     "text": "Ubij śmietankę, nałóż na wierzch i podaj."
+    }
+   ]
+  },
+  "winter_punch": {
+   "title": "Korzenny poncz owocowy",
+   "description": "Gorący napój bez alkoholu z pomarańczą i cynamonem.",
+   "steps": [
+    {
+     "text": "Dobrze umyj pomarańcze i jabłko i pokrój w plasterki. Pokrój imbir."
+    },
+    {
+     "text": "Zalej owoce leśne, połowę pomarańczy, jabłko, imbir i cynamon 1 litrem wody i gotuj na małym ogniu.",
+     "done": "Owoce popękały, a napój jest ciemnoczerwony."
+    },
+    {
+     "text": "Zdejmij z ognia i zostaw pod przykryciem do naciągnięcia."
+    },
+    {
+     "text": "Przecedź, wmieszaj miód i podawaj gorący z resztą pomarańczy.",
+     "tip": "Miód dodaj na końcu do smaku, owoce bywają kwaśne."
+    }
+   ]
+  },
+  "baked_apples": {
+   "title": "Pieczone jabłka z orzechami",
+   "description": "Miękkie jabłka z miodem i chrupiącym farszem.",
+   "steps": [
+    {
+     "text": "Wydrąż gniazda nasienne, zostawiając spód cały. Posiekaj orzechy.",
+     "tip": "Kształt najlepiej trzymają twarde, kwaśne jabłka."
+    },
+    {
+     "text": "Wymieszaj orzechy z miodem, cynamonem i miękkim masłem i napełnij jabłka."
+    },
+    {
+     "text": "Włóż do naczynia z odrobiną wody i piecz.",
+     "done": "Skórka popękała, a jabłka są miękkie."
+    },
+    {
+     "text": "Podawaj ciepłe z sokiem z naczynia."
+    }
+   ]
+  },
+  "butter_cookies": {
+   "title": "Świąteczne ciasteczka maślane",
+   "description": "Kruche gwiazdki, które rozpływają się w ustach.",
+   "steps": [
+    {
+     "text": "Rozetrzyj masło z mąką, dodaj cukier, cukier waniliowy i jajko i szybko zagnieć ciasto."
+    },
+    {
+     "text": "Zawiń i chłodź pół godziny."
+    },
+    {
+     "text": "Rozwałkuj na 4 mm i wytnij gwiazdki i kółka.",
+     "tip": "Zanurzaj foremkę w mące, a ciasto się nie przyklei."
+    },
+    {
+     "text": "Piecz.",
+     "done": "Brzegi są jasnozłote."
+    },
+    {
+     "text": "Ostudź na blasze.",
+     "tip": "Gorące ciastka są kruche, nie przekładaj ich od razu."
+    }
+   ]
+  },
+  "cinnamon_rolls": {
+   "title": "Bułeczki cynamonowe",
+   "description": "Miękkie ślimaczki z lepkim cynamonowym nadzieniem.",
+   "steps": [
+    {
+     "text": "Wyrabiaj mąkę, drożdże, ciepłe mleko, jajko, jedną trzecią cukru, szczyptę soli i 60 g masła przez 10 minut.",
+     "done": "Ciasto jest gładkie i nie klei się do rąk."
+    },
+    {
+     "text": "Przykryj i odstaw na godzinę w ciepłe miejsce.",
+     "done": "Ciasto podwoiło objętość."
+    },
+    {
+     "text": "Rozwałkuj prostokąt, posmaruj resztą miękkiego masła, posyp resztą cukru i cynamonem. Zwiń i pokrój na 12 kawałków.",
+     "tip": "Tnij mocną nitką, a bułeczki zachowają kształt."
+    },
+    {
+     "text": "Ułóż w formie z odstępami i zostaw do wyrośnięcia."
+    },
+    {
+     "text": "Piecz.",
+     "done": "Wierzch jest złotobrązowy."
+    },
+    {
+     "text": "Ciepłe posmaruj serkiem śmietankowym."
+    }
+   ]
+  },
+  "pavlova": {
+   "title": "Pavlova z owocami",
+   "description": "Chrupiąca beza, miękki środek i chmura śmietanki.",
+   "steps": [
+    {
+     "text": "Ubij białka ze szczyptą soli, dodając cukier po łyżce.",
+     "tip": "Ani kropli żółtka, bo białka się nie ubiją.",
+     "done": "Piana jest lśniąca i trzyma sztywne czubki."
+    },
+    {
+     "text": "Delikatnie wmieszaj skrobię i ocet."
+    },
+    {
+     "text": "Rozsmaruj na papierze do pieczenia koło o średnicy 20 cm i piecz.",
+     "done": "Z zewnątrz jest sucha i jasna."
+    },
+    {
+     "text": "Wyłącz piekarnik i zostaw bezę w środku na godzinę.",
+     "tip": "Gdy stygnie za szybko, pęka."
+    },
+    {
+     "text": "Tuż przed podaniem udekoruj ubitą śmietanką i owocami."
+    }
+   ]
+  },
+  "creamy_meatballs": {
+   "title": "Klopsiki z puree w sosie śmietankowym",
+   "description": "Domowe danie po szwedzku z owocami.",
+   "steps": [
+    {
+     "text": "Wymieszaj mięso mielone, startą cebulę, bułkę tartą, jajko, 50 ml mleka i sól. Mokrymi rękami uformuj małe kulki."
+    },
+    {
+     "text": "Obierz ziemniaki, ugotuj w osolonej wodzie i odcedź."
+    },
+    {
+     "text": "Obsmaż klopsiki na połowie masła, obracając, i odłóż.",
+     "done": "71 °C w środku."
+    },
+    {
+     "text": "Na tej samej patelni rozmieszaj mąkę, wlej bulion, śmietankę i sos sojowy i pogotuj. Włóż klopsiki.",
+     "done": "Sos oblepia łyżkę."
+    },
+    {
+     "text": "Rozgnieć ziemniaki z resztą masła i gorącym mlekiem."
+    },
+    {
+     "text": "Podawaj z plasterkami ogórków i owocami."
+    }
+   ]
+  },
+  "baked_fish": {
+   "title": "Pieczona ryba z cytryną i koperkiem",
+   "description": "Lekkie danie główne w 40 minut.",
+   "steps": [
+    {
+     "text": "Pokrój cytryny, pomidory i cebulę w plasterki, posiekaj czosnek i koperek."
+    },
+    {
+     "text": "Osusz rybę i natrzyj olejem z czosnkiem, koperkiem, mieloną papryką i solą.",
+     "tip": "Przesuń palcami po filetach, żeby znaleźć ości."
+    },
+    {
+     "text": "Ułóż rybę na plasterkach cytryny i piecz.",
+     "done": "63 °C w środku, mięso łatwo się rozwarstwia."
+    },
+    {
+     "text": "Podawaj z pomidorami, cebulą i chlebem."
+    }
+   ]
+  },
+  "buckwheat_meatballs": {
+   "title": "Kasza gryczana z pulpetami",
+   "description": "Domowy obiad z sosem pomidorowym.",
+   "steps": [
+    {
+     "text": "Opłucz kaszę, zalej podwójną ilością wody, posól i gotuj pod przykryciem na małym ogniu.",
+     "done": "Woda się wchłonęła, a kasza jest sypka."
+    },
+    {
+     "text": "Wymieszaj mięso mielone, startą cebulę, jajko, bułkę tartą i sól i uformuj małe kulki."
+    },
+    {
+     "text": "Obsmaż pulpety na oleju ze wszystkich stron."
+    },
+    {
+     "text": "Dodaj pomidory i przeciśnięty czosnek i duś.",
+     "done": "71 °C w środku, sos jest gęsty."
+    },
+    {
+     "text": "Podawaj z kaszą i natką."
+    }
+   ]
+  },
+  "pea_soup": {
+   "title": "Kremowa grochówka",
+   "description": "Gęsta, rozgrzewająca i bardzo tania.",
+   "steps": [
+    {
+     "text": "Opłucz groch. Pokrój cebulę i marchew w kostkę, posiekaj czosnek.",
+     "tip": "Namocz groch na kilka godzin, a ugotuje się szybciej."
+    },
+    {
+     "text": "Zeszklij warzywa na maśle."
+    },
+    {
+     "text": "Dodaj groch, bulion i liść laurowy, gotuj na małym ogniu i zbieraj pianę.",
+     "done": "Groch się rozpada."
+    },
+    {
+     "text": "Wyjmij liść laurowy, zmiksuj na gładko i posól.",
+     "tip": "Sól na końcu: w słonej wodzie groch dłużej mięknie."
+    },
+    {
+     "text": "Podawaj z natką i kroplą oleju."
+    }
+   ]
+  },
+  "khachapuri": {
+   "title": "Chaczapuri adżarskie",
+   "description": "Łódka z ciasta z roztopionym serem i żółtkiem.",
+   "steps": [
+    {
+     "text": "Wyrabiaj mąkę, drożdże, ciepłe mleko, cukier i szczyptę soli przez 10 minut.",
+     "done": "Ciasto jest miękkie i elastyczne."
+    },
+    {
+     "text": "Przykryj i odstaw na godzinę w ciepłe miejsce.",
+     "done": "Ciasto podwoiło objętość."
+    },
+    {
+     "text": "Wymieszaj startą mozzarellę i pokruszoną fetę. Uformuj 3 łódki i napełnij je serem."
+    },
+    {
+     "text": "Piecz na gorącej blasze.",
+     "done": "Brzegi są złote, a ser się roztopił."
+    },
+    {
+     "text": "Zrób w każdej łódce wgłębienie, wbij jajko i wstaw z powrotem do piekarnika.",
+     "done": "Białko się ścięło. Trzymaj dłużej, jeśli lubisz twarde żółtko."
+    },
+    {
+     "text": "Dodaj masło i podawaj gorące.",
+     "tip": "Odrywaj brzegi i maczaj w serze."
+    }
+   ]
+  },
+  "kharcho": {
+   "title": "Charczo",
+   "description": "Gruzińska zupa wołowa z ryżem i orzechami.",
+   "steps": [
+    {
+     "text": "Zalej wołowinę 2 litrami wody, dodaj liść laurowy i gotuj na małym ogniu.",
+     "tip": "Zbieraj pianę, a bulion będzie klarowny."
+    },
+    {
+     "text": "Zeszklij na oleju cebulę pokrojoną w kostkę i wmieszaj koncentrat."
+    },
+    {
+     "text": "Pokrój wołowinę i włóż z powrotem do garnka z cebulą, ryżem, mielonymi orzechami i posiekanym chili. Gotuj.",
+     "done": "Ryż i wołowina są miękkie."
+    },
+    {
+     "text": "Zdejmij z ognia, dodaj przeciśnięty czosnek i posiekaną natkę i odstaw pod przykryciem."
+    },
+    {
+     "text": "Dopraw solą i pieprzem i podaj."
+    }
+   ]
+  },
+  "butter_chicken": {
+   "title": "Kurczak maślany",
+   "description": "Delikatny kurczak w kremowym sosie pomidorowym.",
+   "steps": [
+    {
+     "text": "Pokrój kurczaka w kostkę i wymieszaj z jogurtem, curry, połową czosnku i startym imbirem. Chłodź 30 minut.",
+     "tip": "Po surowym kurczaku umyj ręce, nóż i deskę."
+    },
+    {
+     "text": "Opłucz ryż, zalej podwójną ilością wody i gotuj pod przykryciem na małym ogniu."
+    },
+    {
+     "text": "Obsmaż kurczaka na połowie masła i odłóż."
+    },
+    {
+     "text": "Na tej samej patelni zeszklij cebulę w kostkę i resztę czosnku, dodaj pomidory i duś."
+    },
+    {
+     "text": "Dodaj śmietankę, resztę masła i kurczaka i duś.",
+     "done": "74 °C w środku mięsa, sos jest aksamitny."
+    },
+    {
+     "text": "Posól i podaj z ryżem."
+    }
+   ]
+  },
+  "pad_thai": {
+   "title": "Pad thai z krewetkami",
+   "description": "Słodko-kwaśno-słony makaron z orzeszkami.",
+   "steps": [
+    {
+     "text": "Namocz makaron w gorącej wodzie i odcedź.",
+     "done": "Zgina się, ale w środku jest jeszcze twardawy."
+    },
+    {
+     "text": "Posiekaj czosnek, dymkę, orzeszki i chili. Wymieszaj sos sojowy z cukrem i sokiem z połowy cytryny."
+    },
+    {
+     "text": "Obsmaż krewetki z czosnkiem na oleju na dużym ogniu.",
+     "done": "Krewetki są różowe i zwinięte."
+    },
+    {
+     "text": "Odsuń je na bok, wbij jajka i mieszaj, aż się zetną."
+    },
+    {
+     "text": "Dodaj makaron, sos i dymkę i szybko podsmaż.",
+     "tip": "Za sucho? Dodaj łyżkę wody."
+    },
+    {
+     "text": "Podawaj z orzeszkami, chili i cytryną."
+    }
+   ]
+  },
+  "tomato_gnocchi": {
+   "title": "Gnocchi w sosie pomidorowym",
+   "description": "Domowe kluseczki ziemniaczane lekkie jak chmurka.",
+   "steps": [
+    {
+     "text": "Ugotuj ziemniaki w skórce, obierz gorące i rozgnieć.",
+     "tip": "Mączyste ziemniaki potrzebują mniej mąki, a gnocchi będą lekkie."
+    },
+    {
+     "text": "Szybko wymieszaj z mąką, jajkiem i solą, uformuj wałeczki i pokrój na 2 cm kawałki."
+    },
+    {
+     "text": "Podgrzej posiekany czosnek na oleju, dodaj pomidory i duś.",
+     "done": "Sos jest gęsty."
+    },
+    {
+     "text": "Gotuj gnocchi partiami w osolonej wodzie.",
+     "done": "Wypłynęły na powierzchnię."
+    },
+    {
+     "text": "Wymieszaj z sosem i dodaj porwaną mozzarellę i bazylię."
+    }
+   ]
+  },
+  "mac_and_cheese": {
+   "title": "Makaron z serem",
+   "description": "Kremowy, ciągnący się i gotowy w 25 minut.",
+   "steps": [
+    {
+     "text": "Ugotuj makaron w osolonej wodzie i odcedź."
+    },
+    {
+     "text": "Rozpuść masło, wmieszaj mąkę i smaż 2 minuty."
+    },
+    {
+     "text": "Po trochu wlewaj mleko, mieszając trzepaczką, i pogotuj.",
+     "done": "Sos oblepia łyżkę."
+    },
+    {
+     "text": "Zdejmij z ognia i wmieszaj starty cheddar i musztardę.",
+     "tip": "Gdy sos się zagotuje, ser się zwarzy."
+    },
+    {
+     "text": "Wymieszaj z makaronem i od razu podaj."
+    }
+   ]
+  },
+  "waffles": {
+   "title": "Chrupiące gofry",
+   "description": "Złote z zewnątrz, puszyste w środku. Potrzebna gofrownica.",
+   "steps": [
+    {
+     "text": "Wymieszaj mąkę, proszek do pieczenia, cukier i szczyptę soli."
+    },
+    {
+     "text": "Dodaj jajka, mleko i rozpuszczone masło i krótko wymieszaj.",
+     "tip": "Kilka grudek nie szkodzi: od długiego mieszania gofry twardnieją."
+    },
+    {
+     "text": "Rozgrzej gofrownicę i piecz partiami, każdą około 5 minut.",
+     "done": "Gofry są złote i już nie parują."
+    },
+    {
+     "text": "Od razu podawaj z owocami i miodem."
+    }
+   ]
+  },
+  "falafel": {
+   "title": "Falafel z sosem tahini",
+   "description": "Chrupiące kulki z ciecierzycy ze świeżymi warzywami.",
+   "steps": [
+    {
+     "text": "Dobrze osusz ciecierzycę i zmiksuj na grubą pastę z cebulą, czosnkiem, natką, kuminem, mąką i solą.",
+     "tip": "Z mokrej ciecierzycy falafel się rozpada, więc osusz ją ściereczką."
+    },
+    {
+     "text": "Chłodź 20 minut i uformuj małe kulki."
+    },
+    {
+     "text": "Smaż partiami w gorącym oleju, obracając.",
+     "done": "Ciemnozłote i chrupiące z każdej strony."
+    },
+    {
+     "text": "Wymieszaj jogurt z tahini, sokiem z cytryny i solą."
+    },
+    {
+     "text": "Podawaj z sosem oraz plasterkami ogórka i pomidorów."
+    }
+   ]
+  },
+  "shrimp_pasta": {
+   "title": "Kremowy makaron z krewetkami",
+   "description": "Kolacja jak z restauracji w 25 minut.",
+   "steps": [
+    {
+     "text": "Ugotuj makaron w osolonej wodzie i zachowaj kubek wody."
+    },
+    {
+     "text": "Osusz krewetki, posiekaj czosnek i natkę."
+    },
+    {
+     "text": "Obsmaż krewetki na maśle, na ostatnią minutę dodaj czosnek.",
+     "tip": "Nie smaż za długo, bo będą gumowate.",
+     "done": "Krewetki są różowe i zwinięte."
+    },
+    {
+     "text": "Wlej śmietankę, dodaj parmezan i podgrzej."
+    },
+    {
+     "text": "Wymieszaj z makaronem i odrobiną wody z gotowania, podaj z natką i sokiem z cytryny."
+    }
+   ]
+  },
+  "bruschetta": {
+   "title": "Bruschetta z pomidorami",
+   "description": "Chrupiący chleb z soczystymi pomidorami i bazylią.",
+   "steps": [
+    {
+     "text": "Pokrój pomidory w kostkę, porwij bazylię, wymieszaj z dwiema trzecimi oliwy i solą.",
+     "tip": "Odlej nadmiar soku, a chleb zostanie chrupiący."
+    },
+    {
+     "text": "Posmaruj chleb resztą oliwy i opiecz na patelni z obu stron."
+    },
+    {
+     "text": "Natrzyj gorący chleb czosnkiem i posmaruj serkiem śmietankowym."
+    },
+    {
+     "text": "Nałóż pomidory i od razu podaj."
+    }
+   ]
+  },
+  "caprese": {
+   "title": "Sałatka Caprese",
+   "description": "Trzy składniki w kolorach Włoch.",
+   "steps": [
+    {
+     "text": "Pokrój pomidory i mozzarellę w plastry tej samej grubości."
+    },
+    {
+     "text": "Układaj je na talerzu na przemian, wkładając między nie listki bazylii."
+    },
+    {
+     "text": "Odstaw na 5 minut w temperaturze pokojowej.",
+     "tip": "Zimne pomidory prawie nie mają smaku."
+    },
+    {
+     "text": "Skrop oliwą, dopraw solą i pieprzem."
+    }
+   ]
+  },
+  "quesadilla": {
+   "title": "Quesadilla z kurczakiem",
+   "description": "Chrupiące tortille z kurczakiem i ciągnącym się serem.",
+   "steps": [
+    {
+     "text": "Pokrój kurczaka, paprykę i cebulę w cienkie paski.",
+     "tip": "Do surowego kurczaka użyj osobnej deski."
+    },
+    {
+     "text": "Usmaż na oleju z kuminem, mieloną papryką i solą.",
+     "done": "Kurczak jest w środku biały, nigdzie nie różowy."
+    },
+    {
+     "text": "Na połowie każdej tortilli rozłóż farsz i starty cheddar i złóż."
+    },
+    {
+     "text": "Opiecz na suchej patelni z obu stron.",
+     "done": "Tortilla jest chrupiąca, a ser się roztopił."
+    },
+    {
+     "text": "Pokrój w trójkąty i podaj z jogurtem."
+    }
+   ]
+  },
+  "steak_peppers": {
+   "title": "Stek z papryką",
+   "description": "Skórka z zewnątrz, sok w środku i słodkie warzywa.",
+   "steps": [
+    {
+     "text": "Pokrój paprykę i cebulę. Osusz stek i posól.",
+     "tip": "Wyjmij stek z lodówki 30 minut przed smażeniem."
+    },
+    {
+     "text": "Obsmaż warzywa na połowie oleju i odłóż.",
+     "done": "Miękkie, z rumianymi brzegami."
+    },
+    {
+     "text": "Smaż stek na reszcie oleju na bardzo dużym ogniu, po 2 minuty z każdej strony."
+    },
+    {
+     "text": "Zmniejsz ogień, dodaj masło i przeciśnięty czosnek i polewaj mięso.",
+     "done": "57 °C w środku to medium rare, 71 °C to stek dobrze wysmażony."
+    },
+    {
+     "text": "Daj stekowi odpocząć."
+    },
+    {
+     "text": "Pokrój w poprzek włókien i podaj z warzywami."
+    }
+   ]
+  },
+  "beef_pho": {
+   "title": "Zupa pho z wołowiną",
+   "description": "Aromatyczny wietnamski bulion z makaronem ryżowym.",
+   "steps": [
+    {
+     "text": "Przekrój cebulę i imbir i opal na suchej patelni.",
+     "done": "Przekrojone strony są prawie czarne."
+    },
+    {
+     "text": "Włóż je do bulionu z cynamonem i sosem sojowym i gotuj na małym ogniu."
+    },
+    {
+     "text": "Pokrój wołowinę jak najcieniej, a dymkę, chili i cytrynę w plasterki.",
+     "tip": "Włóż wołowinę na 20 minut do zamrażarki, a pokroisz ją cienko jak papier."
+    },
+    {
+     "text": "Ugotuj makaron, odcedź i rozłóż do misek."
+    },
+    {
+     "text": "Ułóż na wierzchu wołowinę i zalej przecedzonym wrzącym bulionem. Podawaj z dymką, chili i cytryną.",
+     "done": "Wołowina zmieniła kolor z czerwonego na szary."
+    }
+   ]
+  },
+  "fish_and_chips": {
+   "title": "Ryba z frytkami po angielsku",
+   "description": "Chrupiąca panierka i grube frytki z piekarnika.",
+   "steps": [
+    {
+     "text": "Pokrój ziemniaki w grube frytki, opłucz i osusz."
+    },
+    {
+     "text": "Wymieszaj z 2 łyżkami oleju i solą i piecz, raz odwracając.",
+     "done": "Złote i chrupiące."
+    },
+    {
+     "text": "Ubij mąkę, proszek do pieczenia i sól z 200 ml bardzo zimnej wody gazowanej.",
+     "tip": "Im zimniejsze ciasto, tym bardziej chrupie."
+    },
+    {
+     "text": "Zanurz rybę w cieście i smaż na reszcie gorącego oleju, obracając.",
+     "done": "Skórka jest złota, a ryba łatwo się rozwarstwia."
+    },
+    {
+     "text": "Gotuj groszek 3 minuty i podaj z rybą, frytkami i cytryną."
+    }
+   ]
+  },
+  "lava_cake": {
+   "title": "Fondant czekoladowy",
+   "description": "Ciepłe ciastko z płynnym środkiem.",
+   "steps": [
+    {
+     "text": "Rozpuść czekoladę i masło w kąpieli wodnej."
+    },
+    {
+     "text": "Ubij jajka z cukrem na jasną pianę i wmieszaj czekoladę."
+    },
+    {
+     "text": "Wmieszaj mąkę i rozlej do 4 wysmarowanych foremek.",
+     "tip": "Napełnione foremki mogą poczekać w lodówce, aż goście będą gotowi."
+    },
+    {
+     "text": "Piecz.",
+     "done": "Brzegi są ścięte, a środek jeszcze drży."
+    },
+    {
+     "text": "Odczekaj minutę, wyłóż na talerze i oprósz kakao.",
+     "tip": "Środek zostaje płynny, więc użyj bardzo świeżych lub pasteryzowanych jajek."
+    }
+   ]
+  },
+  "carrot_cake": {
+   "title": "Ciasto marchewkowe",
+   "description": "Wilgotne, korzenne, z kremem z serka.",
+   "steps": [
+    {
+     "text": "Drobno zetrzyj marchew i posiekaj orzechy."
+    },
+    {
+     "text": "Ubij jajka, cukier i olej, wmieszaj mąkę, proszek do pieczenia i cynamon, a potem marchew i orzechy."
+    },
+    {
+     "text": "Wlej do formy 22 cm z papierem i piecz.",
+     "done": "Patyczek wychodzi czysty."
+    },
+    {
+     "text": "Całkowicie ostudź.",
+     "tip": "Na ciepłym cieście krem się roztopi."
+    },
+    {
+     "text": "Ubij serek śmietankowy z miękkim masłem i miodem i posmaruj ciasto."
+    }
+   ]
+  },
+  "choc_chip_cookies": {
+   "title": "Ciastka z kawałkami czekolady",
+   "description": "Chrupiące brzegi, miękki środek i mnóstwo czekolady.",
+   "steps": [
+    {
+     "text": "Ubij miękkie masło z cukrem i cukrem waniliowym i dodaj jajko."
+    },
+    {
+     "text": "Wmieszaj mąkę, proszek do pieczenia, szczyptę soli i posiekaną czekoladę."
+    },
+    {
+     "text": "Ułóż małe kulki daleko od siebie na papierze do pieczenia i piecz.",
+     "done": "Brzegi są złote, a środek jeszcze miękki."
+    },
+    {
+     "text": "Ostudź na blasze.",
+     "tip": "Twardnieją, gdy stygną, więc nie piecz ich dłużej."
+    }
+   ]
+  },
+  "blueberry_muffins": {
+   "title": "Muffinki z owocami",
+   "description": "Puszyste muffinki pełne soczystych owoców.",
+   "steps": [
+    {
+     "text": "Wymieszaj mąkę, proszek do pieczenia i cukier."
+    },
+    {
+     "text": "Dodaj jajka, jogurt i rozpuszczone masło i krótko wymieszaj.",
+     "tip": "Przestań, gdy tylko zniknie mąka, a muffinki pięknie urosną."
+    },
+    {
+     "text": "Wmieszaj owoce i napełnij 12 papilotek.",
+     "tip": "Mrożonych owoców nie rozmrażaj, bo zabarwią ciasto."
+    },
+    {
+     "text": "Piecz.",
+     "done": "Patyczek wychodzi czysty."
+    },
+    {
+     "text": "Studź 10 minut i podaj."
+    }
+   ]
+  },
+  "baklava": {
+   "title": "Baklawa z orzechami",
+   "description": "Chrupiące warstwy nasączone miodowym syropem.",
+   "steps": [
+    {
+     "text": "Drobno posiekaj orzechy i wymieszaj z cynamonem."
+    },
+    {
+     "text": "Układaj ciasto w formie, smarując każdy arkusz rozpuszczonym masłem i posypując co trzeci orzechami. Pokrój w romby.",
+     "tip": "Trzymaj ciasto pod wilgotną ściereczką, bo wysycha w kilka minut."
+    },
+    {
+     "text": "Piecz.",
+     "done": "Ciemnozłota i chrupiąca."
+    },
+    {
+     "text": "Zagotuj cukier, miód i sok z cytryny ze 150 ml wody na syrop."
+    },
+    {
+     "text": "Zalej baklawę gorącym syropem i zostaw na 4 godziny.",
+     "done": "Syrop się wchłonął."
+    }
+   ]
+  },
+  "panna_cotta": {
+   "title": "Panna cotta z owocami",
+   "description": "Jedwabisty deser śmietankowy, który zrobisz dzień wcześniej.",
+   "steps": [
+    {
+     "text": "Wsyp żelatynę do 3 łyżek zimnej wody i zostaw do napęcznienia."
+    },
+    {
+     "text": "Podgrzej śmietankę, mleko, cukier i cukier waniliowy, zdejmij z ognia i wmieszaj żelatynę.",
+     "tip": "Nie gotuj: żelatyna straci moc.",
+     "done": "Nie zostały żadne ziarenka."
+    },
+    {
+     "text": "Rozlej do szklanek i chłodź co najmniej 4 godziny.",
+     "done": "Krem drży, ale nie płynie."
+    },
+    {
+     "text": "Gotuj owoce 5 minut i ostudź."
+    },
+    {
+     "text": "Nałóż owoce na krem i podaj."
     }
    ]
   }

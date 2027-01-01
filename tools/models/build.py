@@ -1,4 +1,4 @@
-"""Builds the dish models and the animated mascot. Usage: python build.py OUTPUT_DIR (needs numpy)."""
+"""Builds the dish models and the animated mascot. Usage: python build.py OUTPUT_DIR [NAME...] (needs numpy)."""
 
 import sys
 from pathlib import Path
@@ -272,6 +272,50 @@ def salad():
             feta, *[fleck("#3f8f4f", 0.035).move(x * 0.3, 0.97, z * 0.2) for x, z in (spot(1) for _ in range(26))]]
 
 
+def shuba():
+    """Herring under a fur coat with a slice taken out, so the layers show."""
+    turn = 145  # points the gap at the camera
+    layers = [("#efdc9c", 0.2), ("#fffaf0", 0.03), ("#a9a6ab", 0.13), ("#fffaf0", 0.03), ("#ee8a2c", 0.17), ("#fffaf0", 0.03), ("#a01a52", 0.2)]
+    cake, y = [], 0.07
+    for color, h in layers:
+        for a in (0, 1, 2):
+            cake.append(wedge(1.02, h, 100, color=color, mat="satin", jitter=0.0).rot(y=turn + (a - 1) * 95).move(y=y))
+        y += h
+    shred = lambda color, n: [tube([[0, 0, 0], [0.06, 0.02, 0.01], [0.12, 0, u(-0.02, 0.02)]], 0.014, 5, color=color, mat="gloss", jitter=0.05).rot(u(-25, 25), u(0, 360), u(-20, 20)) for _ in range(n)]
+    gap = lambda x, z: abs((np.degrees(np.arctan2(-z, x)) - turn + 180) % 360 - 180) > 140
+    top = []
+    for m, (x, z) in zip(shred("#b3205e", 420), (spot(0.97, i, 420) for i in range(420))):
+        if not gap(x, z):
+            top.append(m.move(x, y + 0.01, z))
+    egg = [fleck(c, 0.05).move(x, y + 0.05, z) for i, (x, z) in enumerate(spot(0.42, i, 90) for i in range(90)) for c in [("#f7c93c", "#fffdf2")[i % 2]] if not gap(x, z)]
+    dill = [tube([[x, y + 0.06, z], [x + u(-0.1, 0.1), y + 0.1, z + u(-0.1, 0.1)]], 0.01, 5, color="#4da05a") for x, z in (spot(0.9) for _ in range(70)) if not gap(x, z)]
+    return [*plate(), *cake, *top, *egg, *dill]
+
+
+def kholodets():
+    def slab(w, d):
+        block = box(w, 0.46, d, 0.12, 14, color="#d3a868", mat="gloss").tint("#f0d49b", lambda v: (v[:, 1] - 0.12) * 5)
+        # Shreds lie flat in the two sides that face the camera.
+        shred = lambda: tube([[-0.09, -0.01, 0], [0, 0.012, 0], [0.09, 0, 0]], u(0.018, 0.032), 6, color=rng.choice(["#a3633f", "#8a4a30", "#c08a62"]), jitter=0.05).scale(u(0.7, 1.2), 1, 0.7).rot(z=u(-50, 50))
+        meat = [shred().move(u(-0.36, 0.36) * w, u(-0.17, 0.09), d / 2 - 0.004) for _ in range(20)] + [shred().rot(y=90).move(w / 2 - 0.004, u(-0.17, 0.09), u(-0.34, 0.34) * d) for _ in range(16)]
+        carrot = [disc(0.12, 0.035, 0.012, 20, color="#f08a24", mat="gloss").move(x * w, 0.235, z * d) for x, z in [(-0.25, 0.15), (0.24, -0.2)]]
+        herbs = [leaf(0.24, "#3f9a4f").move(x * w, 0.27, z * d) for x, z in [(0.02, 0.0), (0.1, 0.12), (-0.08, -0.16)]]
+        return [block, *meat, *carrot, *herbs]
+    parts = []
+    for w, d, turn, x, z in [(0.86, 0.7, 14, -0.42, -0.4), (0.86, 0.7, -8, 0.5, -0.28), (0.9, 0.7, 6, -0.12, 0.52)]:
+        parts += [p.rot(y=turn).move(x, 0.3, z) for p in slab(w, d)]
+    mustard = [lathe([[1e-4, 0], [0.16, 0], [0.23, 0.12], [0.2, 0.13], [0.15, 0.05], [1e-4, 0.05]], 28, color="#2d6a4f", mat="gloss"), sphere(0.17, 20, 10, color="#e0a526", mat="gloss").scale(1, 0.4, 1).noise(0.015, 8).move(y=0.1)]
+    return [*plate("#26302c", "#3f4d46"), *parts, *[p.move(0.86, 0.09, 0.56) for p in mustard]]
+
+
+def vinegret():
+    colors = ["#8f1240", "#a01a52", "#8f1240", "#e27f8d", "#ee8a2c", "#7f9a3a", "#d9788a"]
+    bean = lambda: sphere(0.1, 14, 10, color="#e6b9a0", mat="gloss", jitter=0.05).scale(1.25, 0.75, 0.75).rot(u(-30, 30), u(0, 360), u(-30, 30))
+    cabbage = lambda: tube([[-0.12, 0, 0], [-0.07, 0.025, 0.02], [0, 0.03, 0.03], [0.07, 0.02, 0.01], [0.12, 0, -0.03]], 0.014, 6, color="#ecd9b0", jitter=0.04).rot(u(-30, 30), u(0, 360), u(-30, 30))
+    return [*bowl("#f3efe4", "#d9d2bd"), disc(1.05, 0.14, color="#8f1240", mat="matte").move(y=0.32), *scatter(lambda: cube(0.17, rng.choice(colors), 0.04, "gloss"), 170, 0.95, 0.4, 0.4, True),
+            *scatter(bean, 20, 0.9, 0.42, 0.43), *scatter(cabbage, 26, 0.85, 0.42, 0.47), *scatter(lambda: tube([[0, 0, 0], [u(0.05, 0.12), 0.03, 0.03]], 0.01, 5, color="#4da05a").rot(y=u(0, 360)), 46, 0.75, 0.42, 0.54)]
+
+
 # ---- mascot --------------------------------------------------------------------------------------------------------
 
 def quat(x=0, y=0, z=0):
@@ -346,11 +390,15 @@ def mascot():
 
 
 DISHES = {"pasta": pasta, "noodles": noodles, "cheesecake": cheesecake, "salmon": salmon, "tomato_pasta": tomato_pasta, "bowl": chicken_bowl,
-          "pancakes": pancakes, "omelette": omelette, "halusky": halusky, "soup_red": soup_red, "soup_orange": soup_orange, "salad": salad}
+          "pancakes": pancakes, "omelette": omelette, "halusky": halusky, "soup_red": soup_red, "soup_orange": soup_orange, "salad": salad,
+          "shuba": shuba, "kholodets": kholodets, "vinegret": vinegret}
 
 if __name__ == "__main__":
     out = Path(sys.argv[1])
     out.mkdir(parents=True, exist_ok=True)
+    names = sys.argv[2:] or [*DISHES, "mascot"]
     for name, make in DISHES.items():
-        write(out / f"{name}.glb", Node(name, make()))
-    write(out / "mascot.glb", *mascot())
+        if name in names:
+            write(out / f"{name}.glb", Node(name, make()))
+    if "mascot" in names:
+        write(out / "mascot.glb", *mascot())

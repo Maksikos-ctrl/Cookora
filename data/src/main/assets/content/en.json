@@ -89,7 +89,32 @@
   "yeast": "Dry yeast",
   "coffee": "Ground coffee",
   "ladyfingers": "Ladyfingers",
-  "walnuts": "Walnuts"
+  "walnuts": "Walnuts",
+  "pickles": "Pickled cucumbers",
+  "mayonnaise": "Mayonnaise",
+  "herring": "Salted herring fillets",
+  "salmon_roe": "Salmon roe",
+  "smoked_sausage": "Smoked sausage",
+  "ham": "Cooked ham",
+  "sauerkraut": "Sauerkraut",
+  "pork_shoulder": "Pork shoulder",
+  "pork_knuckle": "Pork knuckle",
+  "bay_leaf": "Bay leaves",
+  "orange": "Orange",
+  "buckwheat": "Buckwheat",
+  "white_fish": "White fish fillets",
+  "shrimp": "Peeled shrimp",
+  "rice_noodles": "Rice noodles",
+  "peanuts": "Roasted peanuts",
+  "phyllo": "Filo pastry",
+  "gelatin": "Gelatine powder",
+  "vanilla_sugar": "Vanilla sugar",
+  "mustard": "Mustard",
+  "split_peas": "Split peas",
+  "beef_steak": "Beef steak",
+  "dill": "Fresh dill",
+  "starch": "Starch",
+  "vinegar": "Vinegar"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -1272,6 +1297,1197 @@
     },
     {
      "text": "Let it cool in the tin, then slice."
+    }
+   ]
+  },
+  "olivier": {
+   "title": "Olivier Salad",
+   "description": "The salad no New Year's table can do without.",
+   "steps": [
+    {
+     "text": "Boil the potatoes and carrots in their skins, then cool and peel.",
+     "done": "A knife goes in easily but nothing falls apart."
+    },
+    {
+     "text": "Boil the eggs and add the peas for the last 3 minutes. Cool and peel the eggs."
+    },
+    {
+     "text": "Cut the potatoes, carrots, eggs, ham and pickles into cubes the size of a pea and chop the dill.",
+     "tip": "Drain the pickles well or the salad turns watery."
+    },
+    {
+     "text": "Mix everything with the mayonnaise and season with salt and pepper."
+    },
+    {
+     "text": "Chill for an hour before serving.",
+     "tip": "Dress only what you will eat today: the salad keeps better without mayonnaise."
+    }
+   ]
+  },
+  "shuba": {
+   "title": "Herring under a Fur Coat",
+   "description": "Layers of herring, vegetables and bright beetroot.",
+   "steps": [
+    {
+     "text": "Boil the beetroot, potatoes and carrots in their skins, then cool and peel.",
+     "tip": "Take out the potatoes and carrots after 25 minutes, the beetroot needs a full hour."
+    },
+    {
+     "text": "Hard-boil the eggs, cool and peel."
+    },
+    {
+     "text": "Remove any bones from the herring and cut it into small cubes. Finely chop the onion."
+    },
+    {
+     "text": "Grate the vegetables. Layer the potatoes, herring with onion, carrots and beetroot, spreading mayonnaise between the layers."
+    },
+    {
+     "text": "Chill for at least 4 hours so the layers soak.",
+     "tip": "It tastes best the next day."
+    },
+    {
+     "text": "Cover with the grated eggs and dill and serve."
+    }
+   ]
+  },
+  "kholodets": {
+   "title": "Kholodets",
+   "description": "Meat in its own clear jelly, with garlic and hot mustard.",
+   "steps": [
+    {
+     "text": "Cover the knuckle and beef with cold water, boil for 10 minutes, pour the water away and rinse the meat.",
+     "tip": "This is the secret of a clear jelly."
+    },
+    {
+     "text": "Cover with 3 litres of fresh water and simmer very gently for 5 hours.",
+     "tip": "The water should barely move and must not be topped up."
+    },
+    {
+     "text": "Add the unpeeled onion, carrot and bay leaves, season with salt and simmer for one more hour.",
+     "done": "The meat falls off the bone and the broth sticks to your fingers."
+    },
+    {
+     "text": "Take the meat off the bones, shred it and mix with the crushed garlic. Put it into dishes and strain the broth over it."
+    },
+    {
+     "text": "Cool, then chill overnight.",
+     "done": "The jelly holds its shape when the dish is tilted."
+    },
+    {
+     "text": "Scrape off the fat and serve with the mustard."
+    }
+   ]
+  },
+  "vinegret": {
+   "title": "Vinegret",
+   "description": "Beetroot salad with sauerkraut and beans.",
+   "steps": [
+    {
+     "text": "Boil the beetroot, potatoes and carrots in their skins, then cool and peel.",
+     "tip": "Take out the potatoes and carrots after 25 minutes, the beetroot needs a full hour."
+    },
+    {
+     "text": "Dice the beetroot and mix it with the oil.",
+     "tip": "The oil seals in the juice, so the other vegetables keep their colour."
+    },
+    {
+     "text": "Dice the potatoes, carrots, pickles and onion."
+    },
+    {
+     "text": "Mix everything with the squeezed sauerkraut and drained beans and season with salt."
+    },
+    {
+     "text": "Leave in the fridge for half an hour before serving."
+    }
+   ]
+  },
+  "herring_potatoes": {
+   "title": "Herring with Potatoes and Onion",
+   "description": "A simple starter that disappears first.",
+   "steps": [
+    {
+     "text": "Peel the potatoes and boil them in salted water.",
+     "done": "A knife goes in easily."
+    },
+    {
+     "text": "Slice the onion into thin rings, sprinkle with the vinegar and a pinch of sugar and leave to marinate."
+    },
+    {
+     "text": "Remove any bones from the herring and slice it. Chop the dill."
+    },
+    {
+     "text": "Arrange the hot potatoes, herring and onion on a plate, pour over the oil and sprinkle with dill."
+    }
+   ]
+  },
+  "caviar_blini": {
+   "title": "Blini with Salmon Roe",
+   "description": "Airy yeast pancakes with sour cream and red caviar.",
+   "steps": [
+    {
+     "text": "Whisk the flour, yeast, warm milk, eggs, sugar and a pinch of salt into a smooth batter."
+    },
+    {
+     "text": "Cover and leave in a warm place for an hour.",
+     "done": "The batter has risen and is full of bubbles."
+    },
+    {
+     "text": "Butter a hot pan and pour in a thin layer of batter. Do not stir the batter in the bowl.",
+     "done": "The surface is dry and covered in holes."
+    },
+    {
+     "text": "Flip and cook briefly. Repeat with the rest of the batter."
+    },
+    {
+     "text": "Serve warm with the sour cream and salmon roe.",
+     "tip": "Take the roe out of the fridge just before serving."
+    }
+   ]
+  },
+  "pelmeni": {
+   "title": "Homemade Pelmeni",
+   "description": "Juicy meat dumplings worth making with the whole family.",
+   "steps": [
+    {
+     "text": "Knead the flour, egg, a teaspoon of salt and about 200 ml of water into a firm dough. Cover and rest for 30 minutes."
+    },
+    {
+     "text": "Mix the mince with the grated onion, crushed garlic, salt, pepper and 80 ml of ice water.",
+     "tip": "Ice water makes the filling juicy."
+    },
+    {
+     "text": "Roll out the dough, cut 5 cm circles, add a little filling, fold in half and join the corners.",
+     "tip": "Freeze the extra ones on a floured board and boil them straight from the freezer."
+    },
+    {
+     "text": "Boil in batches in salted water with the bay leaves.",
+     "done": "They have floated for 4 to 5 minutes, no pink meat inside."
+    },
+    {
+     "text": "Toss with the butter and serve with the sour cream."
+    }
+   ]
+  },
+  "solyanka": {
+   "title": "Solyanka",
+   "description": "A thick, tangy soup with smoked meat and lemon.",
+   "steps": [
+    {
+     "text": "Cover the beef with 2 litres of water, add the bay leaves and simmer."
+    },
+    {
+     "text": "Fry the diced onion and pickles in the oil, then stir in the tomato paste."
+    },
+    {
+     "text": "Slice the sausage and ham and brown them in the pan."
+    },
+    {
+     "text": "Take out the beef, cut it up and return it to the pot with everything from the pan and the olives. Simmer.",
+     "tip": "Taste before adding salt: the pickles and sausage are already salty.",
+     "done": "The beef is tender."
+    },
+    {
+     "text": "Serve with a slice of lemon and a spoonful of sour cream."
+    }
+   ]
+  },
+  "kapustnica": {
+   "title": "Kapustnica",
+   "description": "Slovak Christmas soup with sauerkraut, sausage and mushrooms.",
+   "steps": [
+    {
+     "text": "Cut the pork into cubes, slice the sausage and mushrooms, chop the onion and garlic."
+    },
+    {
+     "text": "Fry the sausage and onion in a pot, then add the pork and brown it.",
+     "tip": "The sausage gives enough fat, so no oil is needed."
+    },
+    {
+     "text": "Add the garlic, paprika, sauerkraut, bay leaves and 1.5 litres of water and simmer."
+    },
+    {
+     "text": "Add the mushrooms and simmer.",
+     "done": "The pork falls apart under a spoon."
+    },
+    {
+     "text": "Serve with the sour cream.",
+     "tip": "It is even better reheated the next day."
+    }
+   ]
+  },
+  "plov": {
+   "title": "Plov",
+   "description": "Golden rice with beef, carrots and whole garlic.",
+   "steps": [
+    {
+     "text": "Cut the beef into large cubes, the carrots into thick sticks and the onions into rings. Rinse the rice until the water runs clear."
+    },
+    {
+     "text": "Heat the oil in a heavy pot, brown the beef, then add the onions and carrots."
+    },
+    {
+     "text": "Add the cumin, salt and enough water to cover the meat and simmer under a lid.",
+     "done": "The beef is tender."
+    },
+    {
+     "text": "Spread the rice on top without stirring, add hot water 1.5 cm above it and press in the unpeeled garlic. Cook uncovered.",
+     "done": "The water has been absorbed."
+    },
+    {
+     "text": "Take off the heat, cover with a towel and a lid and let it rest.",
+     "tip": "Do not stir the rice until serving."
+    },
+    {
+     "text": "Stir gently from the bottom up and serve."
+    }
+   ]
+  },
+  "beef_stroganoff": {
+   "title": "Beef Stroganoff",
+   "description": "Tender beef strips in a sour cream and mushroom sauce.",
+   "steps": [
+    {
+     "text": "Cut the beef into thin strips across the grain. Slice the mushrooms and onion, chop the parsley."
+    },
+    {
+     "text": "Cook the pasta in salted water and drain."
+    },
+    {
+     "text": "Sear the beef in half the butter in small batches and set aside.",
+     "tip": "Crowd the pan and the meat will stew instead of browning."
+    },
+    {
+     "text": "Fry the onion and mushrooms in the remaining butter.",
+     "done": "The liquid has gone and the mushrooms are browned."
+    },
+    {
+     "text": "Stir in the flour, broth, mustard and sour cream, return the beef and warm through.",
+     "tip": "Do not let it boil or the sour cream will split."
+    },
+    {
+     "text": "Serve with the pasta and parsley."
+    }
+   ]
+  },
+  "medovik": {
+   "title": "Medovik Honey Cake",
+   "description": "Thin honey layers soaked in sour cream.",
+   "steps": [
+    {
+     "text": "Melt the honey, butter and half the sugar over a pot of simmering water."
+    },
+    {
+     "text": "Take off the heat and cool for a few minutes. Quickly beat in the eggs, then the baking powder and flour.",
+     "done": "The dough is soft and slightly sticky."
+    },
+    {
+     "text": "Wrap and chill for half an hour."
+    },
+    {
+     "text": "Divide the dough into 8 parts, roll them out into thin rounds and bake one by one.",
+     "done": "Golden brown after about 5 minutes. Trim them while hot and keep the crumbs."
+    },
+    {
+     "text": "Whip the cold sour cream with the remaining sugar and vanilla sugar. Spread it over the layers and stack them."
+    },
+    {
+     "text": "Cover with the crushed crumbs and chill overnight.",
+     "tip": "The layers turn soft only after 8 hours."
+    }
+   ]
+  },
+  "gingerbread": {
+   "title": "Gingerbread Cookies",
+   "description": "Spiced cookies that make the whole house smell of Christmas.",
+   "steps": [
+    {
+     "text": "Warm the honey, butter and sugar until melted, then cool for 10 minutes."
+    },
+    {
+     "text": "Mix in the flour, grated ginger, cinnamon, baking powder and egg.",
+     "done": "The dough is smooth and soft."
+    },
+    {
+     "text": "Wrap and chill for an hour."
+    },
+    {
+     "text": "Roll out to 5 mm, cut out shapes and bake.",
+     "done": "The edges are just turning brown. The centre firms up as it cools."
+    },
+    {
+     "text": "Cool and decorate.",
+     "tip": "They keep in a tin for up to 3 weeks and get softer with time."
+    }
+   ]
+  },
+  "stuffed_eggs": {
+   "title": "Stuffed Eggs",
+   "description": "A quick starter from things that are always in the fridge.",
+   "steps": [
+    {
+     "text": "Hard-boil the eggs, then cool them in cold water.",
+     "tip": "Eggs that are a week old peel more easily than fresh ones."
+    },
+    {
+     "text": "Peel, halve lengthways and take out the yolks."
+    },
+    {
+     "text": "Mash the yolks with the mayonnaise, mustard and a pinch of salt.",
+     "done": "The filling is smooth and holds its shape."
+    },
+    {
+     "text": "Fill the whites and dust with the paprika."
+    }
+   ]
+  },
+  "roast_pork": {
+   "title": "Garlic Roast Pork",
+   "description": "A festive roast that is just as good cold the next day.",
+   "steps": [
+    {
+     "text": "Pat the pork dry, make deep cuts all over and push in the sliced garlic. Rub with salt and pepper."
+    },
+    {
+     "text": "Mix the mustard, honey and paprika and coat the pork.",
+     "tip": "Leave it in the fridge overnight if you have time."
+    },
+    {
+     "text": "Put into a roasting tin with a glass of water, cover and roast."
+    },
+    {
+     "text": "Uncover, add the chunks of carrot and potato, oil and salt and roast.",
+     "done": "75 °C in the centre, golden crust."
+    },
+    {
+     "text": "Take out the pork, cover and let it rest.",
+     "tip": "Resting keeps the juices in the meat."
+    },
+    {
+     "text": "Slice and serve with the vegetables and pan juices."
+    }
+   ]
+  },
+  "onion_soup": {
+   "title": "French Onion Soup",
+   "description": "Sweet caramelised onions under a cheese crust.",
+   "steps": [
+    {
+     "text": "Slice the onions into thin half rings."
+    },
+    {
+     "text": "Cook them slowly in the butter with the sugar and a pinch of salt, stirring often.",
+     "tip": "Patience makes this soup: over high heat the onions burn instead of turning sweet.",
+     "done": "The onions are soft and deep brown."
+    },
+    {
+     "text": "Stir in the flour, pour in the broth, add the bay leaf and simmer."
+    },
+    {
+     "text": "Pour into ovenproof bowls, top with the bread and grated cheddar and bake.",
+     "done": "The cheese is bubbling and golden."
+    },
+    {
+     "text": "Season with pepper and serve carefully, the bowls are hot."
+    }
+   ]
+  },
+  "potato_gratin": {
+   "title": "Potato Gratin",
+   "description": "Thin potato slices baked in garlic cream.",
+   "steps": [
+    {
+     "text": "Peel the potatoes and slice them 3 mm thick.",
+     "tip": "Do not rinse the slices: the starch thickens the sauce."
+    },
+    {
+     "text": "Heat the cream, milk, crushed garlic and salt, add the potatoes and simmer gently."
+    },
+    {
+     "text": "Butter a dish, spread the potatoes with the cream in it and sprinkle with the grated cheddar."
+    },
+    {
+     "text": "Bake.",
+     "done": "The top is golden and a knife slides in easily."
+    },
+    {
+     "text": "Let it stand for 10 minutes so the sauce thickens."
+    }
+   ]
+  },
+  "shepherds_pie": {
+   "title": "Shepherd's Pie",
+   "description": "Rich mince under a crust of mashed potato.",
+   "steps": [
+    {
+     "text": "Peel the potatoes, boil them in salted water and drain."
+    },
+    {
+     "text": "Fry the mince in a dry pan, then add the diced onion and carrots.",
+     "done": "No pink meat is left."
+    },
+    {
+     "text": "Stir in the tomato paste, broth and peas and simmer until thick."
+    },
+    {
+     "text": "Mash the potatoes with the butter and hot milk."
+    },
+    {
+     "text": "Put the filling into a dish, cover with the mash, sprinkle with cheddar and bake.",
+     "tip": "Draw lines with a fork: the ridges turn crisp.",
+     "done": "The top is golden and the edges bubble."
+    },
+    {
+     "text": "Let it stand for a few minutes and serve."
+    }
+   ]
+  },
+  "beef_stew": {
+   "title": "Winter Beef Stew",
+   "description": "A slow stew for a cold evening.",
+   "steps": [
+    {
+     "text": "Cut the beef into large cubes and toss with the flour and salt. Chop the vegetables."
+    },
+    {
+     "text": "Brown the beef in the oil in batches and set aside.",
+     "tip": "The dark crust on the bottom gives the stew its flavour."
+    },
+    {
+     "text": "Soften the onions and carrots in the same pot, then add the garlic and tomato paste."
+    },
+    {
+     "text": "Return the beef, add the broth and bay leaves and simmer under a lid."
+    },
+    {
+     "text": "Add the potatoes and simmer.",
+     "done": "The beef falls apart under a fork."
+    },
+    {
+     "text": "Season with salt and serve with the parsley."
+    }
+   ]
+  },
+  "hot_chocolate": {
+   "title": "Thick Hot Chocolate",
+   "description": "Real chocolate melted in warm milk.",
+   "steps": [
+    {
+     "text": "Finely chop the chocolate."
+    },
+    {
+     "text": "Heat the milk with the cocoa, sugar and cinnamon, whisking.",
+     "tip": "Do not let the milk boil."
+    },
+    {
+     "text": "Take off the heat and whisk in the chocolate.",
+     "done": "The drink is smooth and glossy."
+    },
+    {
+     "text": "Whip the cream, spoon it on top and serve."
+    }
+   ]
+  },
+  "winter_punch": {
+   "title": "Spiced Berry Punch",
+   "description": "A hot alcohol-free drink with orange and cinnamon.",
+   "steps": [
+    {
+     "text": "Wash the oranges and apple well and slice them. Slice the ginger."
+    },
+    {
+     "text": "Cover the berries, half the orange, apple, ginger and cinnamon with 1 litre of water and simmer.",
+     "done": "The berries have burst and the drink is deep red."
+    },
+    {
+     "text": "Take off the heat and let it stand under a lid."
+    },
+    {
+     "text": "Strain, stir in the honey and serve hot with the remaining orange.",
+     "tip": "Add the honey to taste at the end, some berries are sour."
+    }
+   ]
+  },
+  "baked_apples": {
+   "title": "Baked Apples with Walnuts",
+   "description": "Soft apples with honey and a crunchy filling.",
+   "steps": [
+    {
+     "text": "Cut the cores out of the apples, leaving the bottom whole. Chop the walnuts.",
+     "tip": "Firm, tart apples keep their shape best."
+    },
+    {
+     "text": "Mix the walnuts with the honey, cinnamon and soft butter and fill the apples."
+    },
+    {
+     "text": "Put into a dish with a splash of water and bake.",
+     "done": "The skins have cracked and the apples are soft."
+    },
+    {
+     "text": "Serve warm with the juices from the dish."
+    }
+   ]
+  },
+  "butter_cookies": {
+   "title": "Christmas Butter Cookies",
+   "description": "Crumbly stars that melt in your mouth.",
+   "steps": [
+    {
+     "text": "Rub the butter into the flour, then add the sugar, vanilla sugar and egg and quickly gather into a dough."
+    },
+    {
+     "text": "Wrap and chill for half an hour."
+    },
+    {
+     "text": "Roll out to 4 mm and cut out stars and circles.",
+     "tip": "Dip the cutter in flour and the dough will not stick."
+    },
+    {
+     "text": "Bake.",
+     "done": "The edges are pale gold."
+    },
+    {
+     "text": "Cool on the tray.",
+     "tip": "Hot cookies are fragile, do not move them right away."
+    }
+   ]
+  },
+  "cinnamon_rolls": {
+   "title": "Cinnamon Rolls",
+   "description": "Soft rolls with a sticky cinnamon swirl.",
+   "steps": [
+    {
+     "text": "Knead the flour, yeast, warm milk, egg, a third of the sugar, a pinch of salt and 60 g of the butter for 10 minutes.",
+     "done": "The dough is smooth and comes away from your hands."
+    },
+    {
+     "text": "Cover and leave in a warm place for an hour.",
+     "done": "The dough has doubled."
+    },
+    {
+     "text": "Roll out into a rectangle, spread with the remaining soft butter and sprinkle with the remaining sugar and cinnamon. Roll up and cut into 12 slices.",
+     "tip": "Cut with a strong thread and the rolls keep their shape."
+    },
+    {
+     "text": "Arrange in a tin, leaving gaps, and let them rise."
+    },
+    {
+     "text": "Bake.",
+     "done": "The tops are golden brown."
+    },
+    {
+     "text": "Spread with the cream cheese while warm."
+    }
+   ]
+  },
+  "pavlova": {
+   "title": "Berry Pavlova",
+   "description": "Crisp meringue, a soft centre and a cloud of cream.",
+   "steps": [
+    {
+     "text": "Whisk the egg whites with a pinch of salt, adding the sugar spoon by spoon.",
+     "tip": "Not a drop of yolk may get in, or the whites will not whip.",
+     "done": "The foam is glossy and stands in stiff peaks."
+    },
+    {
+     "text": "Gently fold in the starch and vinegar."
+    },
+    {
+     "text": "Spread a 20 cm round on baking paper and bake.",
+     "done": "The outside is dry and pale."
+    },
+    {
+     "text": "Turn the oven off and let the meringue cool inside for an hour.",
+     "tip": "It cracks if it cools too fast."
+    },
+    {
+     "text": "Top with the whipped cream and berries just before serving."
+    }
+   ]
+  },
+  "creamy_meatballs": {
+   "title": "Meatballs with Mash and Cream Sauce",
+   "description": "Swedish-style comfort with berries on the side.",
+   "steps": [
+    {
+     "text": "Mix the mince, grated onion, breadcrumbs, egg, 50 ml of the milk and salt. Shape small balls with wet hands."
+    },
+    {
+     "text": "Peel the potatoes, boil them in salted water and drain."
+    },
+    {
+     "text": "Fry the meatballs in half the butter, turning them, and set aside.",
+     "done": "71 °C in the centre."
+    },
+    {
+     "text": "Stir the flour into the same pan, pour in the broth, cream and soy sauce and simmer. Return the meatballs.",
+     "done": "The sauce coats a spoon."
+    },
+    {
+     "text": "Mash the potatoes with the remaining butter and hot milk."
+    },
+    {
+     "text": "Serve with sliced pickles and berries."
+    }
+   ]
+  },
+  "baked_fish": {
+   "title": "Baked Fish with Lemon and Dill",
+   "description": "A light main course in 40 minutes.",
+   "steps": [
+    {
+     "text": "Slice the lemons, tomatoes and onion, chop the garlic and dill."
+    },
+    {
+     "text": "Pat the fish dry and coat with the oil, garlic, dill, paprika and salt.",
+     "tip": "Check the fillets for bones with your fingertips."
+    },
+    {
+     "text": "Lay the fish on the lemon slices and bake.",
+     "done": "63 °C inside, the flesh flakes easily."
+    },
+    {
+     "text": "Serve with the tomatoes, onion and bread."
+    }
+   ]
+  },
+  "buckwheat_meatballs": {
+   "title": "Buckwheat with Meatballs",
+   "description": "A homely dish with tomato gravy.",
+   "steps": [
+    {
+     "text": "Rinse the buckwheat, cover with double the water, add salt and cook under a lid on low heat.",
+     "done": "The water has been absorbed and the grains are fluffy."
+    },
+    {
+     "text": "Mix the mince, grated onion, egg, breadcrumbs and salt and shape small balls."
+    },
+    {
+     "text": "Brown the meatballs in the oil on all sides."
+    },
+    {
+     "text": "Add the tomatoes and crushed garlic and simmer.",
+     "done": "71 °C in the centre, the sauce is thick."
+    },
+    {
+     "text": "Serve with the buckwheat and parsley."
+    }
+   ]
+  },
+  "pea_soup": {
+   "title": "Creamy Pea Soup",
+   "description": "Thick, warming and very cheap.",
+   "steps": [
+    {
+     "text": "Rinse the peas. Dice the onion and carrots, chop the garlic.",
+     "tip": "Soak the peas for a few hours and they cook faster."
+    },
+    {
+     "text": "Soften the vegetables in the butter."
+    },
+    {
+     "text": "Add the peas, broth and bay leaf and simmer, skimming off the foam.",
+     "done": "The peas fall apart."
+    },
+    {
+     "text": "Take out the bay leaf, blend until smooth and season with salt.",
+     "tip": "Salt at the end: salted peas take longer to soften."
+    },
+    {
+     "text": "Serve with the parsley and a drizzle of oil."
+    }
+   ]
+  },
+  "khachapuri": {
+   "title": "Adjarian Khachapuri",
+   "description": "A bread boat with melted cheese and egg yolk.",
+   "steps": [
+    {
+     "text": "Knead the flour, yeast, warm milk, sugar and a pinch of salt for 10 minutes.",
+     "done": "The dough is soft and elastic."
+    },
+    {
+     "text": "Cover and leave in a warm place for an hour.",
+     "done": "The dough has doubled."
+    },
+    {
+     "text": "Mix the grated mozzarella and crumbled feta. Shape the dough into 3 boats and fill them with the cheese."
+    },
+    {
+     "text": "Bake on a hot tray.",
+     "done": "The edges are golden and the cheese has melted."
+    },
+    {
+     "text": "Make a well in each boat, add an egg and bake again.",
+     "done": "The white is set. Bake longer if you prefer a firm yolk."
+    },
+    {
+     "text": "Add the butter and serve hot.",
+     "tip": "Tear off the edges and dip them in the cheese."
+    }
+   ]
+  },
+  "kharcho": {
+   "title": "Kharcho",
+   "description": "Georgian beef soup with rice and walnuts.",
+   "steps": [
+    {
+     "text": "Cover the beef with 2 litres of water, add the bay leaves and simmer.",
+     "tip": "Skim off the foam and the broth stays clear."
+    },
+    {
+     "text": "Soften the diced onions in the oil and stir in the tomato paste."
+    },
+    {
+     "text": "Cut up the beef and return it to the pot with the onions, rice, ground walnuts and chopped chilli. Simmer.",
+     "done": "The rice and beef are tender."
+    },
+    {
+     "text": "Take off the heat, add the crushed garlic and chopped parsley and let it stand under a lid."
+    },
+    {
+     "text": "Season with salt and pepper and serve."
+    }
+   ]
+  },
+  "butter_chicken": {
+   "title": "Butter Chicken",
+   "description": "Tender chicken in a mild, creamy tomato sauce.",
+   "steps": [
+    {
+     "text": "Cut the chicken into cubes and mix with the yogurt, curry powder, half the garlic and grated ginger. Chill for 30 minutes.",
+     "tip": "Wash hands, knife and board after raw chicken."
+    },
+    {
+     "text": "Rinse the rice, cover with double the water and cook under a lid on low heat."
+    },
+    {
+     "text": "Brown the chicken in half the butter and set aside."
+    },
+    {
+     "text": "Soften the diced onion and remaining garlic in the same pan, add the tomatoes and simmer."
+    },
+    {
+     "text": "Add the cream, remaining butter and chicken and simmer.",
+     "done": "74 °C inside the chicken, the sauce is silky."
+    },
+    {
+     "text": "Season with salt and serve with the rice."
+    }
+   ]
+  },
+  "pad_thai": {
+   "title": "Shrimp Pad Thai",
+   "description": "Sweet, sour and salty noodles with peanuts.",
+   "steps": [
+    {
+     "text": "Soak the noodles in hot water, then drain.",
+     "done": "They bend but are still firm in the middle."
+    },
+    {
+     "text": "Chop the garlic, spring onions, peanuts and chilli. Stir the soy sauce with the sugar and juice of half the lemon."
+    },
+    {
+     "text": "Fry the shrimp and garlic in the oil over high heat.",
+     "done": "The shrimp are pink and curled."
+    },
+    {
+     "text": "Push them aside, crack in the eggs and scramble."
+    },
+    {
+     "text": "Add the noodles, sauce and spring onions and stir-fry.",
+     "tip": "Too dry? Add a spoonful of water."
+    },
+    {
+     "text": "Serve with the peanuts, chilli and lemon."
+    }
+   ]
+  },
+  "tomato_gnocchi": {
+   "title": "Gnocchi in Tomato Sauce",
+   "description": "Homemade potato dumplings, soft as clouds.",
+   "steps": [
+    {
+     "text": "Boil the potatoes in their skins, peel while hot and mash.",
+     "tip": "Floury potatoes need less flour, so the gnocchi stay light."
+    },
+    {
+     "text": "Quickly mix with the flour, egg and salt, roll into ropes and cut into 2 cm pieces."
+    },
+    {
+     "text": "Warm the chopped garlic in the oil, add the tomatoes and simmer.",
+     "done": "The sauce is thick."
+    },
+    {
+     "text": "Boil the gnocchi in batches in salted water.",
+     "done": "They float to the surface."
+    },
+    {
+     "text": "Toss with the sauce and top with torn mozzarella and basil."
+    }
+   ]
+  },
+  "mac_and_cheese": {
+   "title": "Mac and Cheese",
+   "description": "Creamy, stretchy and on the table in 25 minutes.",
+   "steps": [
+    {
+     "text": "Cook the pasta in salted water and drain."
+    },
+    {
+     "text": "Melt the butter, stir in the flour and fry for 2 minutes."
+    },
+    {
+     "text": "Pour in the milk little by little, whisking, and simmer.",
+     "done": "The sauce coats a spoon."
+    },
+    {
+     "text": "Take off the heat and stir in the grated cheddar and mustard.",
+     "tip": "The cheese turns grainy if the sauce boils."
+    },
+    {
+     "text": "Mix with the pasta and serve at once."
+    }
+   ]
+  },
+  "waffles": {
+   "title": "Crispy Waffles",
+   "description": "Golden outside, airy inside. You need a waffle iron.",
+   "steps": [
+    {
+     "text": "Mix the flour, baking powder, sugar and a pinch of salt."
+    },
+    {
+     "text": "Add the eggs, milk and melted butter and stir briefly.",
+     "tip": "A few lumps are fine: overmixed waffles turn tough."
+    },
+    {
+     "text": "Heat the waffle iron and bake the batter in batches, about 5 minutes each.",
+     "done": "The waffles are golden and steam has stopped coming out."
+    },
+    {
+     "text": "Serve at once with the berries and honey."
+    }
+   ]
+  },
+  "falafel": {
+   "title": "Falafel with Tahini Sauce",
+   "description": "Crunchy chickpea balls with fresh vegetables.",
+   "steps": [
+    {
+     "text": "Dry the chickpeas well and blend with the onion, garlic, parsley, cumin, flour and salt into a coarse paste.",
+     "tip": "Wet chickpeas make falafel fall apart, so pat them dry."
+    },
+    {
+     "text": "Chill for 20 minutes, then shape small balls."
+    },
+    {
+     "text": "Fry in hot oil in batches, turning.",
+     "done": "Deep brown and crisp on all sides."
+    },
+    {
+     "text": "Stir the yogurt with the tahini, lemon juice and salt."
+    },
+    {
+     "text": "Serve with the sauce, sliced cucumber and tomatoes."
+    }
+   ]
+  },
+  "shrimp_pasta": {
+   "title": "Creamy Shrimp Pasta",
+   "description": "A restaurant dinner in 25 minutes.",
+   "steps": [
+    {
+     "text": "Cook the pasta in salted water and keep a cup of the water."
+    },
+    {
+     "text": "Pat the shrimp dry, chop the garlic and parsley."
+    },
+    {
+     "text": "Fry the shrimp in the butter, add the garlic for the last minute.",
+     "tip": "Do not overcook the shrimp or they turn rubbery.",
+     "done": "The shrimp are pink and curled."
+    },
+    {
+     "text": "Pour in the cream, add the parmesan and warm through."
+    },
+    {
+     "text": "Toss with the pasta and a splash of its water and serve with the parsley and lemon juice."
+    }
+   ]
+  },
+  "bruschetta": {
+   "title": "Tomato Bruschetta",
+   "description": "Crisp toast with juicy tomatoes and basil.",
+   "steps": [
+    {
+     "text": "Dice the tomatoes, tear the basil and mix with two thirds of the oil and salt.",
+     "tip": "Drain the extra juice so the bread stays crisp."
+    },
+    {
+     "text": "Brush the bread with the remaining oil and toast in a pan on both sides."
+    },
+    {
+     "text": "Rub the hot toast with the garlic and spread with the cream cheese."
+    },
+    {
+     "text": "Top with the tomatoes and serve at once."
+    }
+   ]
+  },
+  "caprese": {
+   "title": "Caprese Salad",
+   "description": "Three ingredients in the colours of Italy.",
+   "steps": [
+    {
+     "text": "Slice the tomatoes and mozzarella equally thick."
+    },
+    {
+     "text": "Arrange them on a plate in turn, tucking the basil leaves in between."
+    },
+    {
+     "text": "Let them stand at room temperature for 5 minutes.",
+     "tip": "Cold tomatoes have almost no taste."
+    },
+    {
+     "text": "Drizzle with the oil and sprinkle with salt and pepper."
+    }
+   ]
+  },
+  "quesadilla": {
+   "title": "Chicken Quesadillas",
+   "description": "Crisp tortillas with chicken and stretchy cheese.",
+   "steps": [
+    {
+     "text": "Cut the chicken, pepper and onion into thin strips.",
+     "tip": "Use a separate board for raw chicken."
+    },
+    {
+     "text": "Fry in the oil with the cumin, paprika and salt.",
+     "done": "The chicken is white inside with no pink left."
+    },
+    {
+     "text": "Put the filling and grated cheddar on one half of each tortilla and fold."
+    },
+    {
+     "text": "Fry in a dry pan on both sides.",
+     "done": "The tortilla is crisp and the cheese has melted."
+    },
+    {
+     "text": "Cut into triangles and serve with the yogurt."
+    }
+   ]
+  },
+  "steak_peppers": {
+   "title": "Steak with Peppers",
+   "description": "A crust outside, juicy inside, with sweet vegetables.",
+   "steps": [
+    {
+     "text": "Slice the peppers and onion. Pat the steak dry and season with salt.",
+     "tip": "Take the steak out of the fridge 30 minutes before frying."
+    },
+    {
+     "text": "Fry the vegetables in half the oil and set aside.",
+     "done": "Soft with browned edges."
+    },
+    {
+     "text": "Fry the steak in the remaining oil on very high heat, 2 minutes per side."
+    },
+    {
+     "text": "Lower the heat, add the butter and crushed garlic and spoon it over the meat.",
+     "done": "57 °C in the centre is medium rare, 71 °C is well done."
+    },
+    {
+     "text": "Let the steak rest."
+    },
+    {
+     "text": "Slice across the grain and serve with the vegetables."
+    }
+   ]
+  },
+  "beef_pho": {
+   "title": "Beef Pho",
+   "description": "Fragrant Vietnamese broth with rice noodles.",
+   "steps": [
+    {
+     "text": "Halve the onions and ginger and char them in a dry pan.",
+     "done": "The cut sides are almost black."
+    },
+    {
+     "text": "Add them to the broth with the cinnamon and soy sauce and simmer."
+    },
+    {
+     "text": "Slice the beef as thinly as possible, slice the spring onions, chilli and lemon.",
+     "tip": "Freeze the beef for 20 minutes and it slices paper thin."
+    },
+    {
+     "text": "Cook the noodles, drain and divide between bowls."
+    },
+    {
+     "text": "Lay the beef on top and pour over the strained, boiling broth. Serve with the spring onions, chilli and lemon.",
+     "done": "The beef has turned from red to grey."
+    }
+   ]
+  },
+  "fish_and_chips": {
+   "title": "Fish and Chips",
+   "description": "Crunchy batter and thick oven chips.",
+   "steps": [
+    {
+     "text": "Cut the potatoes into thick chips, rinse and pat dry."
+    },
+    {
+     "text": "Toss with 2 tablespoons of the oil and salt and bake, turning once.",
+     "done": "Golden and crisp."
+    },
+    {
+     "text": "Whisk the flour, baking powder and salt with 200 ml of very cold sparkling water.",
+     "tip": "The colder the batter, the crisper the crust."
+    },
+    {
+     "text": "Dip the fish in the batter and fry in the remaining hot oil, turning.",
+     "done": "The crust is golden and the fish flakes easily."
+    },
+    {
+     "text": "Boil the peas for 3 minutes and serve with the fish, chips and lemon."
+    }
+   ]
+  },
+  "lava_cake": {
+   "title": "Chocolate Lava Cake",
+   "description": "A warm cake with a flowing centre.",
+   "steps": [
+    {
+     "text": "Melt the chocolate and butter over a pot of barely simmering water."
+    },
+    {
+     "text": "Whisk the eggs and sugar until pale and fold in the chocolate."
+    },
+    {
+     "text": "Fold in the flour and pour into 4 greased moulds.",
+     "tip": "The filled moulds can wait in the fridge until your guests are ready."
+    },
+    {
+     "text": "Bake.",
+     "done": "The edges are set and the middle still wobbles."
+    },
+    {
+     "text": "Wait a minute, turn out onto plates and dust with the cocoa.",
+     "tip": "The centre stays soft, so use very fresh or pasteurised eggs."
+    }
+   ]
+  },
+  "carrot_cake": {
+   "title": "Carrot Cake",
+   "description": "Moist, spiced and covered in cream cheese frosting.",
+   "steps": [
+    {
+     "text": "Finely grate the carrots and chop the walnuts."
+    },
+    {
+     "text": "Whisk the eggs, sugar and oil, stir in the flour, baking powder and cinnamon, then the carrots and walnuts."
+    },
+    {
+     "text": "Pour into a lined 22 cm tin and bake.",
+     "done": "A toothpick comes out clean."
+    },
+    {
+     "text": "Cool completely.",
+     "tip": "Frosting melts on a warm cake."
+    },
+    {
+     "text": "Beat the cream cheese with the soft butter and honey and spread over the cake."
+    }
+   ]
+  },
+  "choc_chip_cookies": {
+   "title": "Chocolate Chip Cookies",
+   "description": "Crisp edges, soft centre, big pieces of chocolate.",
+   "steps": [
+    {
+     "text": "Beat the soft butter with the sugar and vanilla sugar, then add the egg."
+    },
+    {
+     "text": "Mix in the flour, baking powder, a pinch of salt and the chopped chocolate."
+    },
+    {
+     "text": "Spoon small balls onto a lined tray, well apart, and bake.",
+     "done": "The edges are golden and the middle is still soft."
+    },
+    {
+     "text": "Cool on the tray.",
+     "tip": "They firm up as they cool, so do not bake them longer."
+    }
+   ]
+  },
+  "blueberry_muffins": {
+   "title": "Berry Muffins",
+   "description": "Fluffy muffins full of juicy berries.",
+   "steps": [
+    {
+     "text": "Mix the flour, baking powder and sugar."
+    },
+    {
+     "text": "Add the eggs, yogurt and melted butter and stir briefly.",
+     "tip": "Stop as soon as the flour disappears, then the muffins rise high."
+    },
+    {
+     "text": "Fold in the berries and fill 12 paper cases.",
+     "tip": "Do not thaw frozen berries or they colour the batter."
+    },
+    {
+     "text": "Bake.",
+     "done": "A toothpick comes out clean."
+    },
+    {
+     "text": "Cool for 10 minutes and serve."
+    }
+   ]
+  },
+  "baklava": {
+   "title": "Walnut Baklava",
+   "description": "Crisp leaves soaked in honey syrup.",
+   "steps": [
+    {
+     "text": "Finely chop the walnuts and mix with the cinnamon."
+    },
+    {
+     "text": "Layer the pastry in a tin, brushing every sheet with melted butter and sprinkling every third one with nuts. Cut into diamonds.",
+     "tip": "Keep the pastry under a damp towel, it dries out in minutes."
+    },
+    {
+     "text": "Bake.",
+     "done": "Deep golden and crisp."
+    },
+    {
+     "text": "Boil the sugar, honey and lemon juice with 150 ml of water into a syrup."
+    },
+    {
+     "text": "Pour the hot syrup over the baklava and leave for 4 hours.",
+     "done": "The syrup has been absorbed."
+    }
+   ]
+  },
+  "panna_cotta": {
+   "title": "Panna Cotta with Berries",
+   "description": "Silky cream dessert you can make the day before.",
+   "steps": [
+    {
+     "text": "Sprinkle the gelatine over 3 tablespoons of cold water and let it swell."
+    },
+    {
+     "text": "Heat the cream, milk, sugar and vanilla sugar, take off the heat and stir in the gelatine.",
+     "tip": "Do not boil: gelatine loses its strength.",
+     "done": "No grains are left."
+    },
+    {
+     "text": "Pour into glasses and chill for at least 4 hours.",
+     "done": "The cream wobbles but does not run."
+    },
+    {
+     "text": "Simmer the berries for 5 minutes and let them cool."
+    },
+    {
+     "text": "Spoon the berries over the cream and serve."
     }
    ]
   }

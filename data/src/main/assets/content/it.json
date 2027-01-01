@@ -89,7 +89,32 @@
   "yeast": "Lievito di birra secco",
   "coffee": "Caffè macinato",
   "ladyfingers": "Savoiardi",
-  "walnuts": "Noci"
+  "walnuts": "Noci",
+  "pickles": "Cetriolini sottaceto",
+  "mayonnaise": "Maionese",
+  "herring": "Filetti di aringa salata",
+  "salmon_roe": "Uova di salmone",
+  "smoked_sausage": "Salsiccia affumicata",
+  "ham": "Prosciutto cotto",
+  "sauerkraut": "Crauti",
+  "pork_shoulder": "Spalla di maiale",
+  "pork_knuckle": "Stinco di maiale",
+  "bay_leaf": "Alloro",
+  "orange": "Arancia",
+  "buckwheat": "Grano saraceno",
+  "white_fish": "Filetti di pesce bianco",
+  "shrimp": "Gamberi sgusciati",
+  "rice_noodles": "Tagliatelle di riso",
+  "peanuts": "Arachidi tostate",
+  "phyllo": "Pasta fillo",
+  "gelatin": "Gelatina in polvere",
+  "vanilla_sugar": "Zucchero vanigliato",
+  "mustard": "Senape",
+  "split_peas": "Piselli secchi spezzati",
+  "beef_steak": "Bistecca di manzo",
+  "dill": "Aneto fresco",
+  "starch": "Amido",
+  "vinegar": "Aceto"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -1272,6 +1297,1197 @@
     },
     {
      "text": "Lascia raffreddare nello stampo e affetta."
+    }
+   ]
+  },
+  "olivier": {
+   "title": "Insalata Olivier",
+   "description": "Senza di lei non è Capodanno.",
+   "steps": [
+    {
+     "text": "Lessa le patate e le carote con la buccia, falle raffreddare e pelale.",
+     "done": "Il coltello entra facilmente, ma nulla si sfalda."
+    },
+    {
+     "text": "Lessa le uova e aggiungi i piselli negli ultimi 3 minuti. Raffredda e sguscia le uova."
+    },
+    {
+     "text": "Taglia le patate, le carote, le uova, il prosciutto e i cetriolini a dadini grandi come un pisello e trita l'aneto.",
+     "tip": "Strizza bene i cetriolini, altrimenti l'insalata diventa acquosa."
+    },
+    {
+     "text": "Mescola tutto con la maionese, aggiusta di sale e pepe."
+    },
+    {
+     "text": "Lascia un'ora in frigo prima di servire.",
+     "tip": "Condisci solo la parte che mangi oggi: senza maionese l'insalata dura di più."
+    }
+   ]
+  },
+  "shuba": {
+   "title": "Aringa in pelliccia",
+   "description": "Strati di aringa, verdure e barbabietola brillante.",
+   "steps": [
+    {
+     "text": "Lessa la barbabietola, le patate e le carote con la buccia, falle raffreddare e pelale.",
+     "tip": "Togli le patate e le carote dopo 25 minuti, la barbabietola ha bisogno di un'ora intera."
+    },
+    {
+     "text": "Rassoda le uova, raffreddale e sgusciale."
+    },
+    {
+     "text": "Togli le lische all'aringa e tagliala a dadini piccoli. Trita finemente la cipolla."
+    },
+    {
+     "text": "Grattugia le verdure. Fai strati di patate, aringa con cipolla, carote e barbabietola, spalmando la maionese tra uno e l'altro."
+    },
+    {
+     "text": "Lascia almeno 4 ore in frigo perché gli strati si insaporiscano.",
+     "tip": "Il giorno dopo è ancora più buona."
+    },
+    {
+     "text": "Copri con le uova grattugiate e l'aneto e servi."
+    }
+   ]
+  },
+  "kholodets": {
+   "title": "Cholodec",
+   "description": "Carne nella sua gelatina limpida, con aglio e senape forte.",
+   "steps": [
+    {
+     "text": "Copri lo stinco e il manzo con acqua fredda, fai bollire 10 minuti, butta l'acqua e sciacqua la carne.",
+     "tip": "È il segreto di una gelatina limpida."
+    },
+    {
+     "text": "Copri con 3 litri di acqua pulita e fai sobbollire pianissimo 5 ore.",
+     "tip": "L'acqua deve appena muoversi e non va aggiunta altra."
+    },
+    {
+     "text": "Aggiungi la cipolla non pelata, la carota e l'alloro, sala e fai sobbollire un'altra ora.",
+     "done": "La carne si stacca dall'osso e il brodo si attacca alle dita."
+    },
+    {
+     "text": "Disossa la carne, sfilacciala e mescolala con l'aglio schiacciato. Dividila in ciotole e versa sopra il brodo filtrato."
+    },
+    {
+     "text": "Fai raffreddare, poi lascia in frigo tutta la notte.",
+     "done": "La gelatina tiene la forma quando inclini la ciotola."
+    },
+    {
+     "text": "Togli il grasso e servi con la senape."
+    }
+   ]
+  },
+  "vinegret": {
+   "title": "Vinegret",
+   "description": "Insalata di barbabietola con crauti e fagioli.",
+   "steps": [
+    {
+     "text": "Lessa la barbabietola, le patate e le carote con la buccia, falle raffreddare e pelale.",
+     "tip": "Togli le patate e le carote dopo 25 minuti, la barbabietola ha bisogno di un'ora intera."
+    },
+    {
+     "text": "Taglia la barbabietola a dadini e mescolala con l'olio.",
+     "tip": "L'olio trattiene il succo, così le altre verdure mantengono il loro colore."
+    },
+    {
+     "text": "Taglia a dadini le patate, le carote, i cetriolini e la cipolla."
+    },
+    {
+     "text": "Mescola tutto con i crauti strizzati e i fagioli scolati e sala."
+    },
+    {
+     "text": "Lascia mezz'ora in frigo prima di servire."
+    }
+   ]
+  },
+  "herring_potatoes": {
+   "title": "Aringa con patate e cipolla",
+   "description": "Un antipasto semplice che finisce per primo.",
+   "steps": [
+    {
+     "text": "Pela le patate e lessale in acqua salata.",
+     "done": "Il coltello entra facilmente."
+    },
+    {
+     "text": "Taglia la cipolla ad anelli sottili, bagnala con l'aceto, aggiungi un pizzico di zucchero e lascia marinare."
+    },
+    {
+     "text": "Togli le lische all'aringa e tagliala a fette. Trita l'aneto."
+    },
+    {
+     "text": "Disponi le patate calde, l'aringa e la cipolla, condisci con l'olio e cospargi di aneto."
+    }
+   ]
+  },
+  "caviar_blini": {
+   "title": "Blini con uova di salmone",
+   "description": "Soffici frittelle lievitate con panna acida.",
+   "steps": [
+    {
+     "text": "Sbatti la farina, il lievito, il latte tiepido, le uova, lo zucchero e un pizzico di sale in una pastella liscia."
+    },
+    {
+     "text": "Copri e lascia un'ora in un posto caldo.",
+     "done": "La pastella è cresciuta ed è piena di bolle."
+    },
+    {
+     "text": "Ungi una padella calda con il burro e versa uno strato sottile di pastella. Non mescolare la pastella nella ciotola.",
+     "done": "La superficie è asciutta e piena di buchi."
+    },
+    {
+     "text": "Gira e fai dorare per poco. Ripeti con il resto della pastella."
+    },
+    {
+     "text": "Servi tiepidi con la panna acida e le uova di salmone.",
+     "tip": "Togli le uova di salmone dal frigo solo al momento di servire."
+    }
+   ]
+  },
+  "pelmeni": {
+   "title": "Pelmeni fatti in casa",
+   "description": "Ravioli succosi, più divertenti da preparare in famiglia.",
+   "steps": [
+    {
+     "text": "Impasta la farina, l'uovo, un cucchiaino di sale e circa 200 ml di acqua fino a ottenere una pasta soda. Copri e fai riposare 30 minuti."
+    },
+    {
+     "text": "Mescola la carne macinata con la cipolla grattugiata, l'aglio schiacciato, sale, pepe e 80 ml di acqua ghiacciata.",
+     "tip": "L'acqua ghiacciata rende succoso il ripieno."
+    },
+    {
+     "text": "Stendi la pasta, ritaglia cerchi da 5 cm, metti un po' di ripieno, piega a metà e unisci gli angoli.",
+     "tip": "Congela quelli in più su un tagliere infarinato e cuocili ancora congelati."
+    },
+    {
+     "text": "Cuoci poco alla volta in acqua salata con l'alloro.",
+     "done": "Galleggiano da 4 a 5 minuti e la carne dentro non è più rosa."
+    },
+    {
+     "text": "Condisci con il burro e servi con la panna acida."
+    }
+   ]
+  },
+  "solyanka": {
+   "title": "Soljanka",
+   "description": "Zuppa ricca e acidula con salumi e limone.",
+   "steps": [
+    {
+     "text": "Copri il manzo con 2 litri di acqua, aggiungi l'alloro e fai sobbollire."
+    },
+    {
+     "text": "Rosola nell'olio le cipolle e i cetriolini a dadini e unisci il concentrato di pomodoro."
+    },
+    {
+     "text": "Taglia la salsiccia e il prosciutto e rosolali in padella."
+    },
+    {
+     "text": "Togli il manzo, taglialo e rimettilo in pentola con tutto il contenuto della padella e le olive. Fai sobbollire.",
+     "tip": "Assaggia prima di salare: i cetriolini e la salsiccia sono già salati.",
+     "done": "Il manzo è tenero."
+    },
+    {
+     "text": "Servi con una fetta di limone e un cucchiaio di panna acida."
+    }
+   ]
+  },
+  "kapustnica": {
+   "title": "Kapustnica natalizia",
+   "description": "La zuppa slovacca di Natale con crauti, salsiccia e funghi.",
+   "steps": [
+    {
+     "text": "Taglia il maiale a dadini, la salsiccia e gli champignon a fette e trita la cipolla e l'aglio."
+    },
+    {
+     "text": "Rosola la salsiccia con la cipolla in una pentola, poi aggiungi il maiale e fallo dorare.",
+     "tip": "La salsiccia rilascia abbastanza grasso, l'olio non serve."
+    },
+    {
+     "text": "Aggiungi l'aglio, la paprica, i crauti, l'alloro e 1,5 litri di acqua e fai sobbollire."
+    },
+    {
+     "text": "Aggiungi gli champignon e continua la cottura.",
+     "done": "Il maiale si sfalda con il cucchiaio."
+    },
+    {
+     "text": "Servi con la panna acida.",
+     "tip": "Riscaldata il giorno dopo è ancora più buona."
+    }
+   ]
+  },
+  "plov": {
+   "title": "Plov",
+   "description": "Riso dorato con manzo, carote e aglio intero.",
+   "steps": [
+    {
+     "text": "Taglia il manzo a cubi grandi, le carote a bastoncini spessi e le cipolle ad anelli. Sciacqua il riso finché l'acqua resta limpida."
+    },
+    {
+     "text": "Scalda l'olio in una pentola pesante, rosola il manzo, poi aggiungi le cipolle e le carote."
+    },
+    {
+     "text": "Aggiungi il cumino, sale e acqua fino a coprire la carne e stufa con il coperchio.",
+     "done": "Il manzo è tenero."
+    },
+    {
+     "text": "Distribuisci sopra il riso senza mescolare, versa acqua calda 1,5 cm sopra e affonda l'aglio non pelato. Cuoci senza coperchio.",
+     "done": "L'acqua è stata assorbita."
+    },
+    {
+     "text": "Togli dal fuoco, copri con un canovaccio e il coperchio e fai riposare.",
+     "tip": "Non mescolare il riso fino al momento di servire."
+    },
+    {
+     "text": "Mescola con delicatezza dal basso verso l'alto e servi."
+    }
+   ]
+  },
+  "beef_stroganoff": {
+   "title": "Manzo alla Stroganoff",
+   "description": "Tenere strisce di manzo in salsa cremosa ai funghi.",
+   "steps": [
+    {
+     "text": "Taglia il manzo a strisce sottili contro la fibra. Affetta gli champignon e la cipolla e trita il prezzemolo."
+    },
+    {
+     "text": "Cuoci la pasta in acqua salata e scolala."
+    },
+    {
+     "text": "Rosola il manzo poco alla volta in metà del burro e mettilo da parte.",
+     "tip": "Se riempi troppo la padella, la carne si lessa invece di rosolarsi."
+    },
+    {
+     "text": "Rosola la cipolla e gli champignon nel resto del burro.",
+     "done": "Il liquido è evaporato e i funghi sono dorati."
+    },
+    {
+     "text": "Unisci la farina, il brodo, la senape e la panna acida, rimetti il manzo e scalda.",
+     "tip": "Non far bollire, altrimenti la panna si straccia."
+    },
+    {
+     "text": "Servi con la pasta e il prezzemolo."
+    }
+   ]
+  },
+  "medovik": {
+   "title": "Medovik, torta al miele",
+   "description": "Strati sottili al miele con crema di panna acida.",
+   "steps": [
+    {
+     "text": "Sciogli il miele, il burro e metà dello zucchero a bagnomaria."
+    },
+    {
+     "text": "Togli dal fuoco e fai intiepidire qualche minuto. Unisci in fretta le uova, poi il lievito per dolci e la farina.",
+     "done": "L'impasto è morbido e un po' appiccicoso."
+    },
+    {
+     "text": "Avvolgi e fai raffreddare mezz'ora."
+    },
+    {
+     "text": "Dividi l'impasto in 8 parti, stendi dischi sottili e cuocili uno alla volta.",
+     "done": "Ben dorati dopo circa 5 minuti. Rifilali ancora caldi e conserva le briciole."
+    },
+    {
+     "text": "Monta la panna acida fredda con il resto dello zucchero e lo zucchero vanigliato. Spalmala sui dischi e impilali."
+    },
+    {
+     "text": "Copri con le briciole e lascia in frigo tutta la notte.",
+     "tip": "Gli strati si ammorbidiscono solo dopo 8 ore."
+    }
+   ]
+  },
+  "gingerbread": {
+   "title": "Biscotti di Natale allo zenzero",
+   "description": "Biscotti speziati che profumano tutta la casa.",
+   "steps": [
+    {
+     "text": "Scalda il miele, il burro e lo zucchero finché si sciolgono e fai intiepidire 10 minuti."
+    },
+    {
+     "text": "Unisci la farina, lo zenzero grattugiato, la cannella, il lievito per dolci e l'uovo.",
+     "done": "L'impasto è liscio e morbido."
+    },
+    {
+     "text": "Avvolgi e fai raffreddare un'ora."
+    },
+    {
+     "text": "Stendi a 5 mm, ritaglia le forme e inforna.",
+     "done": "I bordi sono appena dorati. Il centro si indurisce raffreddandosi."
+    },
+    {
+     "text": "Fai raffreddare e decora.",
+     "tip": "In una scatola di latta durano fino a 3 settimane e col tempo si ammorbidiscono."
+    }
+   ]
+  },
+  "stuffed_eggs": {
+   "title": "Uova ripiene",
+   "description": "Un antipasto veloce con quello che c'è sempre in frigo.",
+   "steps": [
+    {
+     "text": "Rassoda le uova e raffreddale in acqua fredda.",
+     "tip": "Le uova di una settimana si sgusciano meglio di quelle freschissime."
+    },
+    {
+     "text": "Sgusciale, tagliale a metà per il lungo e togli i tuorli."
+    },
+    {
+     "text": "Schiaccia i tuorli con la maionese, la senape e un pizzico di sale.",
+     "done": "Il ripieno è liscio e tiene la forma."
+    },
+    {
+     "text": "Riempi gli albumi e spolvera con la paprica."
+    }
+   ]
+  },
+  "roast_pork": {
+   "title": "Arrosto di maiale all'aglio",
+   "description": "Un arrosto delle feste, buono anche freddo.",
+   "steps": [
+    {
+     "text": "Asciuga il maiale, pratica tagli profondi su tutti i lati e infila fettine di aglio. Strofina con sale e pepe."
+    },
+    {
+     "text": "Mescola la senape, il miele e la paprica e spalma la carne.",
+     "tip": "Se hai tempo, lasciala in frigo tutta la notte."
+    },
+    {
+     "text": "Metti in una teglia con un bicchiere di acqua, copri e inforna."
+    },
+    {
+     "text": "Scopri, aggiungi pezzi di carote e patate, l'olio e sale e continua la cottura.",
+     "done": "75 °C al centro, crosta dorata."
+    },
+    {
+     "text": "Togli la carne, coprila e falla riposare.",
+     "tip": "Così i succhi restano dentro."
+    },
+    {
+     "text": "Affetta e servi con le verdure e il fondo di cottura."
+    }
+   ]
+  },
+  "onion_soup": {
+   "title": "Zuppa di cipolle gratinata",
+   "description": "Cipolle dolci e caramellate sotto una crosta di formaggio.",
+   "steps": [
+    {
+     "text": "Affetta sottilmente le cipolle."
+    },
+    {
+     "text": "Falle appassire piano nel burro con lo zucchero e un pizzico di sale, mescolando spesso.",
+     "tip": "Ci vuole pazienza: a fuoco alto le cipolle si bruciano invece di diventare dolci.",
+     "done": "Le cipolle sono morbide e ben dorate."
+    },
+    {
+     "text": "Unisci la farina, versa il brodo, aggiungi l'alloro e fai sobbollire."
+    },
+    {
+     "text": "Versa in ciotole da forno, copri con il pane e il cheddar grattugiato e fai gratinare.",
+     "done": "Il formaggio fa le bolle ed è dorato."
+    },
+    {
+     "text": "Aggiungi il pepe e servi con attenzione, le ciotole scottano."
+    }
+   ]
+  },
+  "potato_gratin": {
+   "title": "Gratin di patate",
+   "description": "Fette sottili di patate in panna all'aglio.",
+   "steps": [
+    {
+     "text": "Pela le patate e tagliale a fette di 3 mm.",
+     "tip": "Non sciacquare le fette: l'amido addensa la salsa."
+    },
+    {
+     "text": "Scalda la panna, il latte, l'aglio schiacciato e sale, aggiungi le patate e fai sobbollire."
+    },
+    {
+     "text": "Imburra una pirofila, versa le patate con la panna e cospargi di cheddar grattugiato."
+    },
+    {
+     "text": "Inforna.",
+     "done": "La superficie è dorata e il coltello entra facilmente."
+    },
+    {
+     "text": "Fai riposare 10 minuti perché la salsa si addensi."
+    }
+   ]
+  },
+  "shepherds_pie": {
+   "title": "Pasticcio del pastore",
+   "description": "Carne macinata succosa sotto uno strato di purè.",
+   "steps": [
+    {
+     "text": "Pela le patate, lessale in acqua salata e scolale."
+    },
+    {
+     "text": "Rosola la carne in una padella asciutta e aggiungi la cipolla e le carote a dadini.",
+     "done": "La carne non è più rosa."
+    },
+    {
+     "text": "Unisci il concentrato di pomodoro, il brodo e i piselli e fai addensare."
+    },
+    {
+     "text": "Schiaccia le patate con il burro e il latte caldo."
+    },
+    {
+     "text": "Metti il ripieno in una pirofila, copri con il purè, cospargi di cheddar e inforna.",
+     "tip": "Fai dei solchi con la forchetta: diventeranno croccanti.",
+     "done": "La superficie è dorata e i bordi fanno le bolle."
+    },
+    {
+     "text": "Fai riposare qualche minuto e servi."
+    }
+   ]
+  },
+  "beef_stew": {
+   "title": "Spezzatino invernale di manzo",
+   "description": "Cotto a lungo per una sera fredda.",
+   "steps": [
+    {
+     "text": "Taglia il manzo a cubi grandi e passali nella farina con il sale. Taglia le verdure."
+    },
+    {
+     "text": "Rosola il manzo nell'olio poco alla volta e mettilo da parte.",
+     "tip": "Il fondo scuro dà sapore allo spezzatino."
+    },
+    {
+     "text": "Nella stessa pentola fai appassire le cipolle e le carote, aggiungi l'aglio e il concentrato di pomodoro."
+    },
+    {
+     "text": "Rimetti il manzo, aggiungi il brodo e l'alloro e stufa con il coperchio."
+    },
+    {
+     "text": "Aggiungi le patate e continua la cottura.",
+     "done": "Il manzo si sfalda con la forchetta."
+    },
+    {
+     "text": "Sala e servi con il prezzemolo."
+    }
+   ]
+  },
+  "hot_chocolate": {
+   "title": "Cioccolata calda densa",
+   "description": "Vero cioccolato sciolto nel latte caldo.",
+   "steps": [
+    {
+     "text": "Trita finemente il cioccolato."
+    },
+    {
+     "text": "Scalda il latte con il cacao, lo zucchero e la cannella mescolando con la frusta.",
+     "tip": "Il latte non deve bollire."
+    },
+    {
+     "text": "Togli dal fuoco e unisci il cioccolato.",
+     "done": "La bevanda è liscia e lucida."
+    },
+    {
+     "text": "Monta la panna, mettila sopra e servi."
+    }
+   ]
+  },
+  "winter_punch": {
+   "title": "Punch speziato ai frutti di bosco",
+   "description": "Bevanda calda analcolica con arancia e cannella.",
+   "steps": [
+    {
+     "text": "Lava bene le arance e la mela e tagliale a fette. Affetta lo zenzero."
+    },
+    {
+     "text": "Copri i frutti di bosco, metà delle arance, la mela, lo zenzero e la cannella con 1 litro di acqua e fai sobbollire.",
+     "done": "I frutti si sono aperti e la bevanda è rosso scuro."
+    },
+    {
+     "text": "Togli dal fuoco e lascia in infusione con il coperchio."
+    },
+    {
+     "text": "Filtra, unisci il miele e servi caldo con il resto delle arance.",
+     "tip": "Aggiungi il miele alla fine e a piacere, perché i frutti di bosco possono essere aspri."
+    }
+   ]
+  },
+  "baked_apples": {
+   "title": "Mele al forno con noci",
+   "description": "Mele morbide al miele con ripieno croccante.",
+   "steps": [
+    {
+     "text": "Togli il torsolo alle mele lasciando intero il fondo. Trita le noci.",
+     "tip": "Le mele sode e asprigne tengono meglio la forma."
+    },
+    {
+     "text": "Mescola le noci con il miele, la cannella e il burro morbido e riempi le mele."
+    },
+    {
+     "text": "Metti in una pirofila con un po' di acqua e inforna.",
+     "done": "La buccia si è spaccata e le mele sono morbide."
+    },
+    {
+     "text": "Servi tiepide con il succo della pirofila."
+    }
+   ]
+  },
+  "butter_cookies": {
+   "title": "Biscotti di Natale al burro",
+   "description": "Stelline friabili che si sciolgono in bocca.",
+   "steps": [
+    {
+     "text": "Sabbia il burro con la farina, aggiungi lo zucchero, lo zucchero vanigliato e l'uovo e impasta in fretta."
+    },
+    {
+     "text": "Avvolgi e fai raffreddare mezz'ora."
+    },
+    {
+     "text": "Stendi a 4 mm e ritaglia stelline e cerchi.",
+     "tip": "Passa lo stampino nella farina e non si attaccherà nulla."
+    },
+    {
+     "text": "Inforna.",
+     "done": "I bordi sono dorati chiari."
+    },
+    {
+     "text": "Fai raffreddare sulla teglia.",
+     "tip": "I biscotti caldi sono fragili, non spostarli subito."
+    }
+   ]
+  },
+  "cinnamon_rolls": {
+   "title": "Girelle alla cannella",
+   "description": "Morbide, con un ripieno goloso alla cannella.",
+   "steps": [
+    {
+     "text": "Impasta 10 minuti la farina, il lievito, il latte tiepido, l'uovo, un terzo dello zucchero, un pizzico di sale e 60 g di burro.",
+     "done": "L'impasto è liscio e non si attacca alle mani."
+    },
+    {
+     "text": "Copri e lascia un'ora in un posto caldo.",
+     "done": "L'impasto è raddoppiato."
+    },
+    {
+     "text": "Stendi un rettangolo, spalma il resto del burro morbido, cospargi con il resto dello zucchero e la cannella. Arrotola e taglia in 12 pezzi.",
+     "tip": "Taglia con un filo robusto e manterranno la forma."
+    },
+    {
+     "text": "Disponi in una teglia distanziandole e fai lievitare."
+    },
+    {
+     "text": "Inforna.",
+     "done": "La superficie è ben dorata."
+    },
+    {
+     "text": "Spalma le girelle tiepide con il formaggio cremoso."
+    }
+   ]
+  },
+  "pavlova": {
+   "title": "Pavlova ai frutti di bosco",
+   "description": "Meringa croccante, cuore morbido e una nuvola di panna.",
+   "steps": [
+    {
+     "text": "Monta gli albumi con un pizzico di sale aggiungendo lo zucchero a cucchiaiate.",
+     "tip": "Neanche una goccia di tuorlo, altrimenti gli albumi non montano.",
+     "done": "La meringa è lucida e forma punte ferme."
+    },
+    {
+     "text": "Unisci con delicatezza l'amido e l'aceto."
+    },
+    {
+     "text": "Stendi un disco di 20 cm sulla carta da forno e inforna.",
+     "done": "Fuori è asciutta e chiara."
+    },
+    {
+     "text": "Spegni il forno e lascia raffreddare la meringa dentro per un'ora.",
+     "tip": "Se si raffredda troppo in fretta, si crepa."
+    },
+    {
+     "text": "Poco prima di servire, guarnisci con la panna montata e i frutti di bosco."
+    }
+   ]
+  },
+  "creamy_meatballs": {
+   "title": "Polpette alla panna con purè",
+   "description": "Un piatto confortante alla svedese con frutti di bosco.",
+   "steps": [
+    {
+     "text": "Mescola la carne macinata, la cipolla grattugiata, il pangrattato, l'uovo, 50 ml di latte e sale. Forma piccole polpette con le mani bagnate."
+    },
+    {
+     "text": "Pela le patate, lessale in acqua salata e scolale."
+    },
+    {
+     "text": "Rosola le polpette in metà del burro, girandole, e mettile da parte.",
+     "done": "71 °C al centro."
+    },
+    {
+     "text": "Nella stessa padella stempera la farina, versa il brodo, la panna e la salsa di soia e fai sobbollire. Rimetti le polpette.",
+     "done": "La salsa vela il cucchiaio."
+    },
+    {
+     "text": "Schiaccia le patate con il resto del burro e il latte caldo."
+    },
+    {
+     "text": "Servi con cetriolini a fette e frutti di bosco."
+    }
+   ]
+  },
+  "baked_fish": {
+   "title": "Pesce al forno con limone e aneto",
+   "description": "Un secondo leggero in 40 minuti.",
+   "steps": [
+    {
+     "text": "Taglia i limoni, i pomodori e la cipolla a fette e trita l'aglio e l'aneto."
+    },
+    {
+     "text": "Asciuga il pesce e strofinalo con l'olio, l'aglio, l'aneto, la paprica e sale.",
+     "tip": "Passa le dita sui filetti per trovare le lische."
+    },
+    {
+     "text": "Metti il pesce sulle fette di limone e inforna.",
+     "done": "63 °C all'interno, la carne si sfalda facilmente."
+    },
+    {
+     "text": "Servi con i pomodori, la cipolla e il pane."
+    }
+   ]
+  },
+  "buckwheat_meatballs": {
+   "title": "Grano saraceno con polpette",
+   "description": "Un piatto casalingo con salsa di pomodoro.",
+   "steps": [
+    {
+     "text": "Sciacqua il grano saraceno, copri con il doppio di acqua, sala e cuoci con il coperchio a fuoco basso.",
+     "done": "L'acqua è stata assorbita e i chicchi sono sgranati."
+    },
+    {
+     "text": "Mescola la carne macinata, la cipolla grattugiata, l'uovo, il pangrattato e sale e forma piccole polpette."
+    },
+    {
+     "text": "Rosola le polpette nell'olio su tutti i lati."
+    },
+    {
+     "text": "Aggiungi i pomodori e l'aglio schiacciato e stufa.",
+     "done": "71 °C al centro, la salsa è densa."
+    },
+    {
+     "text": "Servi con il grano saraceno e il prezzemolo."
+    }
+   ]
+  },
+  "pea_soup": {
+   "title": "Vellutata di piselli secchi",
+   "description": "Densa, calda e molto economica.",
+   "steps": [
+    {
+     "text": "Sciacqua i piselli. Taglia la cipolla e le carote a dadini e trita l'aglio.",
+     "tip": "Se li metti a bagno qualche ora, i piselli cuociono prima."
+    },
+    {
+     "text": "Fai appassire le verdure nel burro."
+    },
+    {
+     "text": "Aggiungi i piselli, il brodo e l'alloro, fai sobbollire e togli la schiuma.",
+     "done": "I piselli si sfaldano."
+    },
+    {
+     "text": "Togli l'alloro, frulla fino a ottenere una crema e sala.",
+     "tip": "Sala alla fine: in acqua salata i piselli si ammorbidiscono più lentamente."
+    },
+    {
+     "text": "Servi con il prezzemolo e un filo di olio."
+    }
+   ]
+  },
+  "khachapuri": {
+   "title": "Khachapuri di Agiaria",
+   "description": "Una barchetta di pane con formaggio fuso e tuorlo.",
+   "steps": [
+    {
+     "text": "Impasta 10 minuti la farina, il lievito, il latte tiepido, lo zucchero e un pizzico di sale.",
+     "done": "L'impasto è morbido ed elastico."
+    },
+    {
+     "text": "Copri e lascia un'ora in un posto caldo.",
+     "done": "L'impasto è raddoppiato."
+    },
+    {
+     "text": "Mescola la mozzarella grattugiata e la feta sbriciolata. Forma 3 barchette e riempile di formaggio."
+    },
+    {
+     "text": "Cuoci su una teglia calda.",
+     "done": "I bordi sono dorati e il formaggio è fuso."
+    },
+    {
+     "text": "Fai una fossetta in ogni barchetta, rompi dentro un uovo e rimetti in forno.",
+     "done": "L'albume è rappreso. Prolunga se preferisci il tuorlo sodo."
+    },
+    {
+     "text": "Aggiungi il burro e servi caldo.",
+     "tip": "Stacca i bordi e intingili nel formaggio."
+    }
+   ]
+  },
+  "kharcho": {
+   "title": "Kharcho",
+   "description": "Zuppa georgiana di manzo con riso e noci.",
+   "steps": [
+    {
+     "text": "Copri il manzo con 2 litri di acqua, aggiungi l'alloro e fai sobbollire.",
+     "tip": "Togli la schiuma e il brodo resterà limpido."
+    },
+    {
+     "text": "Fai appassire nell'olio le cipolle a dadini e unisci il concentrato di pomodoro."
+    },
+    {
+     "text": "Taglia il manzo e rimettilo in pentola con le cipolle, il riso, le noci macinate e il peperoncino tritato. Fai sobbollire.",
+     "done": "Il riso e il manzo sono teneri."
+    },
+    {
+     "text": "Togli dal fuoco, aggiungi l'aglio schiacciato e il prezzemolo tritato e fai riposare con il coperchio."
+    },
+    {
+     "text": "Aggiusta di sale e pepe e servi."
+    }
+   ]
+  },
+  "butter_chicken": {
+   "title": "Pollo al burro",
+   "description": "Pollo tenero in una salsa cremosa di pomodoro.",
+   "steps": [
+    {
+     "text": "Taglia il pollo a dadini e mescolalo con lo yogurt, il curry, metà dell'aglio e lo zenzero grattugiato. Lascia in frigo 30 minuti.",
+     "tip": "Dopo il pollo crudo, lava mani, coltello e tagliere."
+    },
+    {
+     "text": "Sciacqua il riso, copri con il doppio di acqua e cuoci con il coperchio a fuoco basso."
+    },
+    {
+     "text": "Rosola il pollo in metà del burro e mettilo da parte."
+    },
+    {
+     "text": "Nella stessa padella fai appassire la cipolla a dadini e il resto dell'aglio, aggiungi i pomodori e fai sobbollire."
+    },
+    {
+     "text": "Aggiungi la panna, il resto del burro e il pollo e fai sobbollire.",
+     "done": "74 °C dentro il pollo, salsa vellutata."
+    },
+    {
+     "text": "Sala e servi con il riso."
+    }
+   ]
+  },
+  "pad_thai": {
+   "title": "Pad thai con gamberi",
+   "description": "Tagliatelle dolci, acidule e salate con arachidi.",
+   "steps": [
+    {
+     "text": "Metti a bagno le tagliatelle in acqua calda e scolale.",
+     "done": "Si piegano ma al centro sono ancora sode."
+    },
+    {
+     "text": "Trita l'aglio, i cipollotti, le arachidi e il peperoncino. Mescola la salsa di soia con lo zucchero e il succo di mezzo limone."
+    },
+    {
+     "text": "Rosola i gamberi con l'aglio nell'olio a fuoco vivo.",
+     "done": "I gamberi sono rosa e arricciati."
+    },
+    {
+     "text": "Spostali da un lato, rompi le uova e strapazzale."
+    },
+    {
+     "text": "Aggiungi le tagliatelle, la salsa e i cipollotti e salta in fretta.",
+     "tip": "Troppo asciutto? Aggiungi un cucchiaio di acqua."
+    },
+    {
+     "text": "Servi con le arachidi, il peperoncino e il limone."
+    }
+   ]
+  },
+  "tomato_gnocchi": {
+   "title": "Gnocchi al pomodoro",
+   "description": "Gnocchi di patate fatti in casa, leggeri come nuvole.",
+   "steps": [
+    {
+     "text": "Lessa le patate con la buccia, pelale calde e schiacciale.",
+     "tip": "Le patate farinose vogliono meno farina e gli gnocchi restano leggeri."
+    },
+    {
+     "text": "Mescola in fretta con la farina, l'uovo e sale, forma dei filoncini e taglia pezzi di 2 cm."
+    },
+    {
+     "text": "Scalda l'aglio tritato nell'olio, aggiungi i pomodori e fai sobbollire.",
+     "done": "La salsa è densa."
+    },
+    {
+     "text": "Cuoci gli gnocchi poco alla volta in acqua salata.",
+     "done": "Vengono a galla."
+    },
+    {
+     "text": "Condisci con la salsa e aggiungi la mozzarella a pezzi e il basilico."
+    }
+   ]
+  },
+  "mac_and_cheese": {
+   "title": "Pasta al formaggio",
+   "description": "Cremosa, filante e pronta in 25 minuti.",
+   "steps": [
+    {
+     "text": "Cuoci la pasta in acqua salata e scolala."
+    },
+    {
+     "text": "Sciogli il burro, unisci la farina e fai cuocere 2 minuti."
+    },
+    {
+     "text": "Versa il latte poco alla volta mescolando con la frusta e fai sobbollire.",
+     "done": "La salsa vela il cucchiaio."
+    },
+    {
+     "text": "Togli dal fuoco e unisci il cheddar grattugiato e la senape.",
+     "tip": "Se la salsa bolle, il formaggio diventa granuloso."
+    },
+    {
+     "text": "Mescola con la pasta e servi subito."
+    }
+   ]
+  },
+  "waffles": {
+   "title": "Waffle croccanti",
+   "description": "Dorati fuori, soffici dentro. Serve la piastra per waffle.",
+   "steps": [
+    {
+     "text": "Mescola la farina, il lievito per dolci, lo zucchero e un pizzico di sale."
+    },
+    {
+     "text": "Aggiungi le uova, il latte e il burro fuso e mescola per poco.",
+     "tip": "Qualche grumo va bene: se mescoli troppo, i waffle diventano duri."
+    },
+    {
+     "text": "Scalda la piastra e cuoci poco alla volta, circa 5 minuti ciascuno.",
+     "done": "I waffle sono dorati e non fanno più vapore."
+    },
+    {
+     "text": "Servi subito con i frutti di bosco e il miele."
+    }
+   ]
+  },
+  "falafel": {
+   "title": "Falafel con salsa tahina",
+   "description": "Polpettine croccanti di ceci con verdure fresche.",
+   "steps": [
+    {
+     "text": "Asciuga bene i ceci e frullali grossolanamente con la cipolla, l'aglio, il prezzemolo, il cumino, la farina e sale.",
+     "tip": "Con i ceci bagnati i falafel si sfaldano, quindi asciugali con un canovaccio."
+    },
+    {
+     "text": "Lascia in frigo 20 minuti e forma piccole polpette."
+    },
+    {
+     "text": "Friggi poco alla volta nell'olio caldo, girandole.",
+     "done": "Ben dorate e croccanti su tutti i lati."
+    },
+    {
+     "text": "Mescola lo yogurt con la tahina, il succo di limone e sale."
+    },
+    {
+     "text": "Servi con la salsa e fette di cetriolo e pomodori."
+    }
+   ]
+  },
+  "shrimp_pasta": {
+   "title": "Pasta cremosa ai gamberi",
+   "description": "Una cena da ristorante in 25 minuti.",
+   "steps": [
+    {
+     "text": "Cuoci la pasta in acqua salata e tieni da parte una tazza di acqua."
+    },
+    {
+     "text": "Asciuga i gamberi e trita l'aglio e il prezzemolo."
+    },
+    {
+     "text": "Rosola i gamberi nel burro e aggiungi l'aglio nell'ultimo minuto.",
+     "tip": "Se cuociono troppo diventano gommosi.",
+     "done": "I gamberi sono rosa e arricciati."
+    },
+    {
+     "text": "Versa la panna, aggiungi il parmigiano e scalda."
+    },
+    {
+     "text": "Mescola con la pasta e un po' della sua acqua, servi con il prezzemolo e il succo di limone."
+    }
+   ]
+  },
+  "bruschetta": {
+   "title": "Bruschetta al pomodoro",
+   "description": "Pane croccante con pomodori succosi e basilico.",
+   "steps": [
+    {
+     "text": "Taglia i pomodori a dadini, spezzetta il basilico e mescola con due terzi dell'olio e sale.",
+     "tip": "Scola il succo in eccesso e il pane resterà croccante."
+    },
+    {
+     "text": "Ungi il pane con il resto dell'olio e tostalo in padella su entrambi i lati."
+    },
+    {
+     "text": "Strofina il pane caldo con l'aglio e spalma il formaggio cremoso."
+    },
+    {
+     "text": "Aggiungi i pomodori e servi subito."
+    }
+   ]
+  },
+  "caprese": {
+   "title": "Insalata Caprese",
+   "description": "Tre ingredienti con i colori dell'Italia.",
+   "steps": [
+    {
+     "text": "Taglia i pomodori e la mozzarella a fette dello stesso spessore."
+    },
+    {
+     "text": "Disponili alternati su un piatto con foglie di basilico in mezzo."
+    },
+    {
+     "text": "Lascia riposare 5 minuti a temperatura ambiente.",
+     "tip": "I pomodori freddi non sanno quasi di nulla."
+    },
+    {
+     "text": "Condisci con l'olio, sale e pepe."
+    }
+   ]
+  },
+  "quesadilla": {
+   "title": "Quesadilla al pollo",
+   "description": "Tortillas croccanti con pollo e formaggio filante.",
+   "steps": [
+    {
+     "text": "Taglia il pollo, il peperone e la cipolla a strisce sottili.",
+     "tip": "Usa un tagliere a parte per il pollo crudo."
+    },
+    {
+     "text": "Rosola nell'olio con il cumino, la paprica e sale.",
+     "done": "Il pollo è bianco all'interno, senza parti rosa."
+    },
+    {
+     "text": "Distribuisci il ripieno e il cheddar grattugiato su metà di ogni tortilla e piega."
+    },
+    {
+     "text": "Tosta in una padella asciutta su entrambi i lati.",
+     "done": "La tortilla è croccante e il formaggio è fuso."
+    },
+    {
+     "text": "Taglia a triangoli e servi con lo yogurt."
+    }
+   ]
+  },
+  "steak_peppers": {
+   "title": "Bistecca con peperoni",
+   "description": "Crosta fuori, succosa dentro e verdure dolci.",
+   "steps": [
+    {
+     "text": "Affetta i peperoni e la cipolla. Asciuga la bistecca e salala.",
+     "tip": "Togli la bistecca dal frigo 30 minuti prima di cuocerla."
+    },
+    {
+     "text": "Rosola le verdure in metà dell'olio e mettile da parte.",
+     "done": "Morbide e con i bordi dorati."
+    },
+    {
+     "text": "Cuoci la bistecca nel resto dell'olio a fuoco molto alto, 2 minuti per lato."
+    },
+    {
+     "text": "Abbassa il fuoco, aggiungi il burro e l'aglio schiacciato e irrora la carne.",
+     "done": "57 °C al centro è media al sangue, 71 °C è ben cotta."
+    },
+    {
+     "text": "Fai riposare la bistecca."
+    },
+    {
+     "text": "Affetta contro la fibra e servi con le verdure."
+    }
+   ]
+  },
+  "beef_pho": {
+   "title": "Pho di manzo",
+   "description": "Brodo vietnamita profumato con tagliatelle di riso.",
+   "steps": [
+    {
+     "text": "Dividi a metà la cipolla e lo zenzero e abbrustoliscili in una padella asciutta.",
+     "done": "I lati tagliati sono quasi neri."
+    },
+    {
+     "text": "Mettili nel brodo con la cannella e la salsa di soia e fai sobbollire."
+    },
+    {
+     "text": "Affetta il manzo il più sottile possibile, poi i cipollotti, il peperoncino e il limone.",
+     "tip": "Metti il manzo 20 minuti in freezer e lo taglierai sottile come carta."
+    },
+    {
+     "text": "Cuoci le tagliatelle, scolale e dividile nelle ciotole."
+    },
+    {
+     "text": "Disponi sopra il manzo e versa il brodo bollente filtrato. Servi con i cipollotti, il peperoncino e il limone.",
+     "done": "Il manzo da rosso è diventato grigio."
+    }
+   ]
+  },
+  "fish_and_chips": {
+   "title": "Fish and chips",
+   "description": "Pastella croccante e patate grosse al forno.",
+   "steps": [
+    {
+     "text": "Taglia le patate a bastoncini spessi, sciacquale e asciugale."
+    },
+    {
+     "text": "Mescola con 2 cucchiai di olio e sale e inforna, girandole una volta.",
+     "done": "Dorate e croccanti."
+    },
+    {
+     "text": "Sbatti la farina, il lievito per dolci e sale con 200 ml di acqua frizzante molto fredda.",
+     "tip": "Più la pastella è fredda, più diventa croccante."
+    },
+    {
+     "text": "Passa il pesce nella pastella e friggilo nel resto dell'olio caldo, girandolo.",
+     "done": "La crosta è dorata e il pesce si sfalda facilmente."
+    },
+    {
+     "text": "Lessa i piselli 3 minuti e servi con il pesce, le patate e il limone."
+    }
+   ]
+  },
+  "lava_cake": {
+   "title": "Tortino al cioccolato dal cuore fondente",
+   "description": "Un dolcetto caldo con il centro liquido.",
+   "steps": [
+    {
+     "text": "Sciogli il cioccolato e il burro a bagnomaria."
+    },
+    {
+     "text": "Monta le uova con lo zucchero finché sono chiare e unisci il cioccolato."
+    },
+    {
+     "text": "Unisci la farina e dividi in 4 stampini imburrati.",
+     "tip": "Gli stampini pieni possono aspettare in frigo finché gli ospiti sono pronti."
+    },
+    {
+     "text": "Inforna.",
+     "done": "I bordi sono sodi e il centro trema ancora."
+    },
+    {
+     "text": "Aspetta un minuto, capovolgi sui piatti e spolvera con il cacao.",
+     "tip": "Il cuore resta liquido, quindi usa uova freschissime o pastorizzate."
+    }
+   ]
+  },
+  "carrot_cake": {
+   "title": "Torta di carote",
+   "description": "Umida, speziata, con crema al formaggio.",
+   "steps": [
+    {
+     "text": "Grattugia finemente le carote e trita le noci."
+    },
+    {
+     "text": "Sbatti le uova, lo zucchero e l'olio, unisci la farina, il lievito per dolci e la cannella, poi le carote e le noci."
+    },
+    {
+     "text": "Versa in uno stampo da 22 cm foderato e inforna.",
+     "done": "Uno stecchino esce pulito."
+    },
+    {
+     "text": "Fai raffreddare del tutto.",
+     "tip": "Su una torta calda la crema si scioglie."
+    },
+    {
+     "text": "Monta il formaggio cremoso con il burro morbido e il miele e spalmalo sulla torta."
+    }
+   ]
+  },
+  "choc_chip_cookies": {
+   "title": "Cookie con pezzi di cioccolato",
+   "description": "Bordi croccanti, cuore morbido e tanto cioccolato.",
+   "steps": [
+    {
+     "text": "Monta il burro morbido con lo zucchero e lo zucchero vanigliato e aggiungi l'uovo."
+    },
+    {
+     "text": "Unisci la farina, il lievito per dolci, un pizzico di sale e il cioccolato tritato."
+    },
+    {
+     "text": "Metti palline ben distanziate sulla carta da forno e inforna.",
+     "done": "I bordi sono dorati e il centro è ancora morbido."
+    },
+    {
+     "text": "Fai raffreddare sulla teglia.",
+     "tip": "Si induriscono raffreddandosi, quindi non cuocerli di più."
+    }
+   ]
+  },
+  "blueberry_muffins": {
+   "title": "Muffin ai frutti di bosco",
+   "description": "Soffici muffin pieni di frutta succosa.",
+   "steps": [
+    {
+     "text": "Mescola la farina, il lievito per dolci e lo zucchero."
+    },
+    {
+     "text": "Aggiungi le uova, lo yogurt e il burro fuso e mescola per poco.",
+     "tip": "Fermati appena la farina sparisce e i muffin cresceranno bene."
+    },
+    {
+     "text": "Unisci i frutti di bosco e riempi 12 pirottini.",
+     "tip": "Non scongelare la frutta, altrimenti colora l'impasto."
+    },
+    {
+     "text": "Inforna.",
+     "done": "Uno stecchino esce pulito."
+    },
+    {
+     "text": "Fai intiepidire 10 minuti e servi."
+    }
+   ]
+  },
+  "baklava": {
+   "title": "Baklava alle noci",
+   "description": "Strati croccanti imbevuti di sciroppo al miele.",
+   "steps": [
+    {
+     "text": "Trita finemente le noci e mescolale con la cannella."
+    },
+    {
+     "text": "Fai strati di pasta in una teglia, spennella ogni foglio con burro fuso e cospargi di noci uno ogni tre. Taglia a rombi.",
+     "tip": "Tieni la pasta sotto un canovaccio umido, si secca in pochi minuti."
+    },
+    {
+     "text": "Inforna.",
+     "done": "Ben dorata e croccante."
+    },
+    {
+     "text": "Fai bollire lo zucchero, il miele e il succo di limone con 150 ml di acqua per ottenere uno sciroppo."
+    },
+    {
+     "text": "Versa lo sciroppo caldo sulla baklava e lascia riposare 4 ore.",
+     "done": "Lo sciroppo è stato assorbito."
+    }
+   ]
+  },
+  "panna_cotta": {
+   "title": "Panna cotta ai frutti di bosco",
+   "description": "Dolce vellutato che puoi preparare il giorno prima.",
+   "steps": [
+    {
+     "text": "Cospargi la gelatina su 3 cucchiai di acqua fredda e lasciala gonfiare."
+    },
+    {
+     "text": "Scalda la panna, il latte, lo zucchero e lo zucchero vanigliato, togli dal fuoco e unisci la gelatina.",
+     "tip": "Non farla bollire: la gelatina perde forza.",
+     "done": "Non resta nessun granello."
+    },
+    {
+     "text": "Versa nei bicchieri e lascia in frigo almeno 4 ore.",
+     "done": "La crema trema ma non cola."
+    },
+    {
+     "text": "Cuoci i frutti di bosco 5 minuti e falli raffreddare."
+    },
+    {
+     "text": "Metti la frutta sulla crema e servi."
     }
    ]
   }

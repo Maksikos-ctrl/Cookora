@@ -52,3 +52,50 @@ spinach_omelette: Melissia Ohol, https://unsplash.com/photos/ll--JgIgKb8
 borscht: Anna Bratiychuk, https://unsplash.com/photos/fgc7Ulvmn-0
 lentil_soup: Jezebel Rose, https://unsplash.com/photos/KGw62KtHzxA
 greek_salad: Loes Klinker, https://unsplash.com/photos/JXcgx_U7eh4
+olivier: Alina Chernysheva, https://unsplash.com/photos/hjjiW17m54w
+herring_potatoes: Murat Ts., https://unsplash.com/photos/gJCJreBH0kM
+caviar_blini: Urfa Sahi, https://unsplash.com/photos/NTNxQer6RsU
+pelmeni: David Foodphototasty, https://unsplash.com/photos/_km-WzDKkJQ
+solyanka: Artiom Vallat, https://unsplash.com/photos/oVKbZx72I1U
+kapustnica: David Trinks, https://unsplash.com/photos/9hDMVqEK6gc
+plov: Eugene Krasnaok, https://unsplash.com/photos/ojDzHZHcVx4
+beef_stroganoff: Correen, https://unsplash.com/photos/OBxF5lHY3zo
+medovik: Diliara Garifullina, https://unsplash.com/photos/diVU8-tGO0U
+gingerbread: Casey Chae, https://unsplash.com/photos/3DrCZblTGoQ
+stuffed_eggs: Anton Nikolov, https://unsplash.com/photos/zmY2s17CIl4
+roast_pork: Sebastian Coman Photography, https://unsplash.com/photos/g6a9U4CjI0k
+onion_soup: Meg von Haartman, https://unsplash.com/photos/NAkk8r6aYfo
+potato_gratin: Some Tale, https://unsplash.com/photos/lqRfdLcZm_w
+shepherds_pie: David Todd McCarty, https://unsplash.com/photos/LHr6EN-B8NQ
+beef_stew: Nathan Dumlao, https://unsplash.com/photos/1lAIRAsv3C4
+hot_chocolate: Maddi Bazzocco, https://unsplash.com/photos/MjZq7A2RJxQ
+winter_punch: Gaby Dyson, https://unsplash.com/photos/RJTbTzJ1lrM
+baked_apples: Liia, https://unsplash.com/photos/pImp9uVuMrc
+butter_cookies: Monika Grabkowska, https://unsplash.com/photos/yuAEcsAe4lk
+cinnamon_rolls: Anisa Cakesandbakes, https://unsplash.com/photos/c07YNJmNfaE
+pavlova: Eugene Krasnaok, https://unsplash.com/photos/5nCTfEru3Do
+creamy_meatballs: Divya Kothari, https://unsplash.com/photos/2Pme_wbWkxU
+baked_fish: Keesha's Kitchen, https://unsplash.com/photos/KRbF_wsztBE
+buckwheat_meatballs: Elena Leya, https://unsplash.com/photos/0-mN0hGzqRQ
+pea_soup: Megan Bucknall, https://unsplash.com/photos/qav5LFLbSUk
+khachapuri: Charlie Harland, https://unsplash.com/photos/a62Q3Hk6ozk
+kharcho: VK bro, https://unsplash.com/photos/al9eh9QkdPA
+butter_chicken: Kalyani Akella, https://unsplash.com/photos/vgTntT8PmIM
+pad_thai: Markus Winkler, https://unsplash.com/photos/_aePGhfNhhI
+tomato_gnocchi: Eva Greenberg, https://unsplash.com/photos/O7Uq62XKz34
+mac_and_cheese: Leanna Myers, https://unsplash.com/photos/Vkx_ZpQwQgE
+waffles: Joyful, https://unsplash.com/photos/vWjvnhkjziI
+falafel: Chez Le Libanais, https://unsplash.com/photos/9oepWGu1bSQ
+shrimp_pasta: Ellie Ellien, https://unsplash.com/photos/WGY9XvzMQ5s
+bruschetta: Calum Lewis, https://unsplash.com/photos/rPkgYDh2bmo
+caprese: CARMELA LUSTRE, https://unsplash.com/photos/mEH2fejA3J0
+quesadilla: Benjamin Guardia, https://unsplash.com/photos/_BW-YmENFcM
+steak_peppers: sunorwind, https://unsplash.com/photos/Z4CvBOpOi6w
+beef_pho: Markus Winkler, https://unsplash.com/photos/08aic3qPcag
+fish_and_chips: Winston Tjia, https://unsplash.com/photos/DyGo_AGOQwI
+lava_cake: Max Griss, https://unsplash.com/photos/Pzjez86SsvQ
+carrot_cake: Orkun Orcan, https://unsplash.com/photos/EvfXG4aK9d8
+choc_chip_cookies: Jennifer Pallian, https://unsplash.com/photos/OfdDiqx8Cz8
+blueberry_muffins: Elena Taranukhina, https://unsplash.com/photos/G8SrS1ewVXM
+baklava: Panos Katsigiannis, https://unsplash.com/photos/DNz2Uk9NOnw
+panna_cotta: Mustafa akın, https://unsplash.com/photos/WBCz22dJO58

@@ -89,7 +89,32 @@
   "yeast": "Fermento seco de padeiro",
   "coffee": "Café moído",
   "ladyfingers": "Palitos La Reine",
-  "walnuts": "Nozes"
+  "walnuts": "Nozes",
+  "pickles": "Pepinos em conserva",
+  "mayonnaise": "Maionese",
+  "herring": "Filetes de arenque salgado",
+  "salmon_roe": "Ovas de salmão",
+  "smoked_sausage": "Salsicha fumada",
+  "ham": "Fiambre",
+  "sauerkraut": "Chucrute",
+  "pork_shoulder": "Pá de porco",
+  "pork_knuckle": "Joelho de porco",
+  "bay_leaf": "Louro",
+  "orange": "Laranja",
+  "buckwheat": "Trigo-sarraceno",
+  "white_fish": "Filetes de peixe branco",
+  "shrimp": "Camarão descascado",
+  "rice_noodles": "Massa de arroz",
+  "peanuts": "Amendoins torrados",
+  "phyllo": "Massa filo",
+  "gelatin": "Gelatina em pó",
+  "vanilla_sugar": "Açúcar baunilhado",
+  "mustard": "Mostarda",
+  "split_peas": "Ervilhas secas partidas",
+  "beef_steak": "Bife de vaca",
+  "dill": "Endro fresco",
+  "starch": "Amido",
+  "vinegar": "Vinagre"
  },
  "recipes": {
   "creamy_mushroom_pasta": {
@@ -1272,6 +1297,1197 @@
     },
     {
      "text": "Deixe arrefecer na forma e fatie."
+    }
+   ]
+  },
+  "olivier": {
+   "title": "Salada Olivier",
+   "description": "Sem ela não há mesa de Ano Novo.",
+   "steps": [
+    {
+     "text": "Coza as batatas e as cenouras com casca, deixe arrefecer e descasque.",
+     "done": "A faca entra facilmente, mas nada se desfaz."
+    },
+    {
+     "text": "Coza os ovos e junte as ervilhas nos últimos 3 minutos. Arrefeça e descasque os ovos."
+    },
+    {
+     "text": "Corte as batatas, as cenouras, os ovos, o fiambre e os pepinos em cubos do tamanho de uma ervilha e pique o endro.",
+     "tip": "Escorra bem os pepinos, senão a salada fica aguada."
+    },
+    {
+     "text": "Misture tudo com a maionese e tempere com sal e pimenta."
+    },
+    {
+     "text": "Deixe uma hora no frigorífico antes de servir.",
+     "tip": "Tempere só o que vai comer hoje: sem maionese, a salada dura mais."
+    }
+   ]
+  },
+  "shuba": {
+   "title": "Arenque de casaco de pele",
+   "description": "Camadas de arenque, legumes e beterraba viva.",
+   "steps": [
+    {
+     "text": "Coza a beterraba, as batatas e as cenouras com casca, deixe arrefecer e descasque.",
+     "tip": "Retire as batatas e as cenouras ao fim de 25 minutos, a beterraba precisa de uma hora inteira."
+    },
+    {
+     "text": "Coza bem os ovos, arrefeça e descasque."
+    },
+    {
+     "text": "Retire as espinhas do arenque e corte-o em cubos pequenos. Pique finamente a cebola."
+    },
+    {
+     "text": "Rale os legumes. Faça camadas de batata, arenque com cebola, cenoura e beterraba, com maionese entre elas."
+    },
+    {
+     "text": "Deixe pelo menos 4 horas no frigorífico para as camadas ganharem sabor.",
+     "tip": "No dia seguinte está ainda melhor."
+    },
+    {
+     "text": "Cubra com os ovos ralados e o endro e sirva."
+    }
+   ]
+  },
+  "kholodets": {
+   "title": "Kholodets",
+   "description": "Carne em geleia límpida, com alho e mostarda forte.",
+   "steps": [
+    {
+     "text": "Cubra o joelho e a vaca com água fria, ferva 10 minutos, deite fora a água e passe a carne por água.",
+     "tip": "É o segredo de uma geleia límpida."
+    },
+    {
+     "text": "Cubra com 3 litros de água limpa e coza muito suavemente 5 horas.",
+     "tip": "A água mal se deve mexer e não se pode acrescentar mais."
+    },
+    {
+     "text": "Junte a cebola com casca, a cenoura e o louro, tempere com sal e coza mais uma hora.",
+     "done": "A carne solta-se do osso e o caldo cola-se aos dedos."
+    },
+    {
+     "text": "Desosse a carne, desfie-a e misture-a com o alho esmagado. Distribua por taças e deite por cima o caldo coado."
+    },
+    {
+     "text": "Deixe arrefecer e leve ao frigorífico durante a noite.",
+     "done": "A geleia mantém a forma ao inclinar a taça."
+    },
+    {
+     "text": "Retire a gordura e sirva com a mostarda."
+    }
+   ]
+  },
+  "vinegret": {
+   "title": "Vinegret",
+   "description": "Salada de beterraba com chucrute e feijão.",
+   "steps": [
+    {
+     "text": "Coza a beterraba, as batatas e as cenouras com casca, deixe arrefecer e descasque.",
+     "tip": "Retire as batatas e as cenouras ao fim de 25 minutos, a beterraba precisa de uma hora inteira."
+    },
+    {
+     "text": "Corte a beterraba em cubos e misture-a com o óleo.",
+     "tip": "O óleo prende o suco e os outros legumes mantêm a cor."
+    },
+    {
+     "text": "Corte em cubos as batatas, as cenouras, os pepinos e a cebola."
+    },
+    {
+     "text": "Misture tudo com o chucrute espremido e o feijão escorrido e tempere com sal."
+    },
+    {
+     "text": "Deixe meia hora no frigorífico antes de servir."
+    }
+   ]
+  },
+  "herring_potatoes": {
+   "title": "Arenque com batatas e cebola",
+   "description": "Uma entrada simples que desaparece primeiro.",
+   "steps": [
+    {
+     "text": "Descasque as batatas e coza-as em água com sal.",
+     "done": "A faca entra facilmente."
+    },
+    {
+     "text": "Corte a cebola em rodelas finas, regue com o vinagre, junte uma pitada de açúcar e deixe marinar."
+    },
+    {
+     "text": "Retire as espinhas do arenque e corte-o em fatias. Pique o endro."
+    },
+    {
+     "text": "Disponha as batatas quentes, o arenque e a cebola, regue com o óleo e polvilhe com o endro."
+    }
+   ]
+  },
+  "caviar_blini": {
+   "title": "Blinis com ovas de salmão",
+   "description": "Panquecas fofas levedadas com natas azedas.",
+   "steps": [
+    {
+     "text": "Bata a farinha, o fermento, o leite morno, os ovos, o açúcar e uma pitada de sal até obter um creme liso."
+    },
+    {
+     "text": "Tape e deixe uma hora num local quente.",
+     "done": "A massa cresceu e está cheia de bolhas."
+    },
+    {
+     "text": "Unte uma frigideira quente com manteiga e deite uma camada fina de massa. Não mexa a massa na taça.",
+     "done": "A superfície está seca e cheia de buracos."
+    },
+    {
+     "text": "Vire e aloure por pouco tempo. Repita com o resto da massa."
+    },
+    {
+     "text": "Sirva morno com as natas azedas e as ovas.",
+     "tip": "Tire as ovas do frigorífico só na hora de servir."
+    }
+   ]
+  },
+  "pelmeni": {
+   "title": "Pelmeni caseiros",
+   "description": "Pastéis suculentos, mais divertidos de fazer em família.",
+   "steps": [
+    {
+     "text": "Amasse a farinha, o ovo, uma colher de chá de sal e cerca de 200 ml de água até ter uma massa firme. Tape e deixe repousar 30 minutos."
+    },
+    {
+     "text": "Misture a carne picada com a cebola ralada, o alho esmagado, sal, pimenta e 80 ml de água gelada.",
+     "tip": "A água gelada torna o recheio suculento."
+    },
+    {
+     "text": "Estenda a massa, corte círculos de 5 cm, ponha um pouco de recheio, dobre ao meio e una as pontas.",
+     "tip": "Congele os que sobrarem numa tábua enfarinhada e coza-os ainda congelados."
+    },
+    {
+     "text": "Coza aos poucos em água com sal e o louro.",
+     "done": "Flutuam há 4 a 5 minutos e a carne já não está rosada."
+    },
+    {
+     "text": "Envolva na manteiga e sirva com as natas azedas."
+    }
+   ]
+  },
+  "solyanka": {
+   "title": "Solianka",
+   "description": "Sopa rica e ácida com enchidos e limão.",
+   "steps": [
+    {
+     "text": "Cubra a vaca com 2 litros de água, junte o louro e coza em lume brando."
+    },
+    {
+     "text": "Refogue no óleo as cebolas e os pepinos em cubos e junte a polpa de tomate."
+    },
+    {
+     "text": "Corte a salsicha e o fiambre e aloure-os na frigideira."
+    },
+    {
+     "text": "Retire a vaca, corte-a e volte a pô-la na panela com tudo o que está na frigideira e as azeitonas. Coza em lume brando.",
+     "tip": "Prove antes de salgar: os pepinos e a salsicha já têm sal.",
+     "done": "A vaca está tenra."
+    },
+    {
+     "text": "Sirva com uma rodela de limão e uma colher de natas azedas."
+    }
+   ]
+  },
+  "kapustnica": {
+   "title": "Kapustnica de Natal",
+   "description": "Sopa eslovaca de Natal com chucrute, salsicha e cogumelos.",
+   "steps": [
+    {
+     "text": "Corte o porco em cubos, a salsicha e os cogumelos em fatias e pique a cebola e o alho."
+    },
+    {
+     "text": "Refogue a salsicha com a cebola numa panela, depois junte o porco e aloure-o.",
+     "tip": "A salsicha larga gordura suficiente, não precisa de óleo."
+    },
+    {
+     "text": "Junte o alho, a paprica, o chucrute, o louro e 1,5 litros de água e coza em lume brando."
+    },
+    {
+     "text": "Junte os cogumelos e continue a cozer.",
+     "done": "O porco desfaz-se com a colher."
+    },
+    {
+     "text": "Sirva com as natas azedas.",
+     "tip": "Aquecida no dia seguinte está ainda melhor."
+    }
+   ]
+  },
+  "plov": {
+   "title": "Plov",
+   "description": "Arroz dourado com vaca, cenoura e alho inteiro.",
+   "steps": [
+    {
+     "text": "Corte a vaca em cubos grandes, as cenouras em palitos grossos e as cebolas em rodelas. Lave o arroz até a água sair limpa."
+    },
+    {
+     "text": "Aqueça o óleo num tacho pesado, aloure a vaca e junte as cebolas e as cenouras."
+    },
+    {
+     "text": "Junte os cominhos, sal e água até cobrir a carne e estufe com tampa.",
+     "done": "A vaca está tenra."
+    },
+    {
+     "text": "Espalhe o arroz por cima sem mexer, deite água quente 1,5 cm acima e enterre o alho com casca. Coza sem tampa.",
+     "done": "A água foi absorvida."
+    },
+    {
+     "text": "Retire do lume, cubra com um pano e a tampa e deixe repousar.",
+     "tip": "Não mexa o arroz até à hora de servir."
+    },
+    {
+     "text": "Misture com cuidado de baixo para cima e sirva."
+    }
+   ]
+  },
+  "beef_stroganoff": {
+   "title": "Strogonoff de vaca",
+   "description": "Tiras tenras de vaca em molho cremoso de cogumelos.",
+   "steps": [
+    {
+     "text": "Corte a vaca em tiras finas contra a fibra. Lamine os cogumelos e a cebola e pique a salsa."
+    },
+    {
+     "text": "Coza a massa em água com sal e escorra."
+    },
+    {
+     "text": "Aloure a vaca aos poucos em metade da manteiga e reserve.",
+     "tip": "Se encher demasiado a frigideira, a carne coze em vez de alourar."
+    },
+    {
+     "text": "Refogue a cebola e os cogumelos no resto da manteiga.",
+     "done": "O líquido evaporou e os cogumelos estão dourados."
+    },
+    {
+     "text": "Junte a farinha, o caldo, a mostarda e as natas azedas, volte a pôr a vaca e aqueça.",
+     "tip": "Não deixe ferver, senão as natas talham."
+    },
+    {
+     "text": "Sirva com a massa e a salsa."
+    }
+   ]
+  },
+  "medovik": {
+   "title": "Medovik, bolo de mel",
+   "description": "Camadas finas de mel com creme de natas azedas.",
+   "steps": [
+    {
+     "text": "Derreta o mel, a manteiga e metade do açúcar em banho-maria."
+    },
+    {
+     "text": "Retire do lume e deixe arrefecer uns minutos. Junte rapidamente os ovos e depois o fermento em pó e a farinha.",
+     "done": "A massa está mole e um pouco pegajosa."
+    },
+    {
+     "text": "Embrulhe e leve ao frio meia hora."
+    },
+    {
+     "text": "Divida a massa em 8, estenda círculos finos e coza-os um a um.",
+     "done": "Bem dourados ao fim de cerca de 5 minutos. Apare-os quentes e guarde as migalhas."
+    },
+    {
+     "text": "Bata as natas azedas frias com o resto do açúcar e o açúcar baunilhado. Barre as camadas e empilhe-as."
+    },
+    {
+     "text": "Cubra com as migalhas e deixe no frigorífico durante a noite.",
+     "tip": "As camadas só amolecem ao fim de 8 horas."
+    }
+   ]
+  },
+  "gingerbread": {
+   "title": "Bolachas de Natal de gengibre",
+   "description": "Bolachas de especiarias que perfumam a casa toda.",
+   "steps": [
+    {
+     "text": "Aqueça o mel, a manteiga e o açúcar até derreterem e deixe arrefecer 10 minutos."
+    },
+    {
+     "text": "Junte a farinha, o gengibre ralado, a canela, o fermento em pó e o ovo.",
+     "done": "A massa está lisa e mole."
+    },
+    {
+     "text": "Embrulhe e leve ao frio uma hora."
+    },
+    {
+     "text": "Estenda com 5 mm, corte formas e leve ao forno.",
+     "done": "Os bordos mal estão dourados. O centro endurece ao arrefecer."
+    },
+    {
+     "text": "Deixe arrefecer e decore.",
+     "tip": "Numa lata duram até 3 semanas e amolecem com o tempo."
+    }
+   ]
+  },
+  "stuffed_eggs": {
+   "title": "Ovos recheados",
+   "description": "Uma entrada rápida com o que há sempre no frigorífico.",
+   "steps": [
+    {
+     "text": "Coza bem os ovos e arrefeça-os em água fria.",
+     "tip": "Ovos com uma semana descascam-se melhor do que os muito frescos."
+    },
+    {
+     "text": "Descasque-os, corte-os ao comprido e retire as gemas."
+    },
+    {
+     "text": "Esmague as gemas com a maionese, a mostarda e uma pitada de sal.",
+     "done": "O recheio está liso e mantém a forma."
+    },
+    {
+     "text": "Recheie as claras e polvilhe com paprica."
+    }
+   ]
+  },
+  "roast_pork": {
+   "title": "Porco assado com alho",
+   "description": "Um assado de festa que também sabe bem frio.",
+   "steps": [
+    {
+     "text": "Seque o porco, faça cortes fundos em todos os lados e meta lâminas de alho. Esfregue com sal e pimenta."
+    },
+    {
+     "text": "Misture a mostarda, o mel e a paprica e barre a carne.",
+     "tip": "Se tiver tempo, deixe-a no frigorífico durante a noite."
+    },
+    {
+     "text": "Ponha num tabuleiro com um copo de água, tape e asse."
+    },
+    {
+     "text": "Destape, junte pedaços de cenoura e batata, o óleo e sal e continue a assar.",
+     "done": "75 °C no centro, crosta dourada."
+    },
+    {
+     "text": "Retire a carne, cubra-a e deixe repousar.",
+     "tip": "Assim os sucos ficam lá dentro."
+    },
+    {
+     "text": "Corte e sirva com os legumes e o molho do tabuleiro."
+    }
+   ]
+  },
+  "onion_soup": {
+   "title": "Sopa de cebola gratinada",
+   "description": "Cebola doce e caramelizada sob uma crosta de queijo.",
+   "steps": [
+    {
+     "text": "Corte as cebolas em meias-luas finas."
+    },
+    {
+     "text": "Cozinhe-as devagar na manteiga com o açúcar e uma pitada de sal, mexendo muitas vezes.",
+     "tip": "É preciso paciência: em lume forte, a cebola queima em vez de ficar doce.",
+     "done": "A cebola está macia e bem dourada."
+    },
+    {
+     "text": "Junte a farinha, deite o caldo, acrescente o louro e coza em lume brando."
+    },
+    {
+     "text": "Deite em taças de forno, cubra com o pão e o cheddar ralado e gratine.",
+     "done": "O queijo borbulha e está dourado."
+    },
+    {
+     "text": "Tempere com pimenta e sirva com cuidado, as taças queimam."
+    }
+   ]
+  },
+  "potato_gratin": {
+   "title": "Gratinado de batata",
+   "description": "Fatias finas de batata em natas com alho.",
+   "steps": [
+    {
+     "text": "Descasque as batatas e corte-as em fatias de 3 mm.",
+     "tip": "Não lave as fatias: o amido engrossa o molho."
+    },
+    {
+     "text": "Aqueça as natas, o leite, o alho esmagado e sal, junte as batatas e coza em lume brando."
+    },
+    {
+     "text": "Unte um tabuleiro com manteiga, deite as batatas com as natas e polvilhe com cheddar ralado."
+    },
+    {
+     "text": "Leve ao forno.",
+     "done": "A superfície está dourada e a faca entra facilmente."
+    },
+    {
+     "text": "Deixe repousar 10 minutos para o molho engrossar."
+    }
+   ]
+  },
+  "shepherds_pie": {
+   "title": "Empadão de carne inglês",
+   "description": "Carne picada suculenta sob uma camada de puré.",
+   "steps": [
+    {
+     "text": "Descasque as batatas, coza-as em água com sal e escorra."
+    },
+    {
+     "text": "Aloure a carne numa frigideira seca e junte a cebola e as cenouras em cubos.",
+     "done": "A carne já não está rosada."
+    },
+    {
+     "text": "Junte a polpa de tomate, o caldo e as ervilhas e deixe engrossar."
+    },
+    {
+     "text": "Esmague as batatas com a manteiga e o leite quente."
+    },
+    {
+     "text": "Ponha o recheio num tabuleiro, cubra com o puré, polvilhe com o cheddar e leve ao forno.",
+     "tip": "Faça sulcos com um garfo: ficarão estaladiços.",
+     "done": "A superfície está dourada e os bordos borbulham."
+    },
+    {
+     "text": "Deixe repousar uns minutos e sirva."
+    }
+   ]
+  },
+  "beef_stew": {
+   "title": "Estufado de vaca de inverno",
+   "description": "Cozinhado devagar para uma noite fria.",
+   "steps": [
+    {
+     "text": "Corte a vaca em cubos grandes e passe-os por farinha com sal. Corte os legumes."
+    },
+    {
+     "text": "Aloure a vaca no óleo aos poucos e reserve.",
+     "tip": "O fundo escuro dá sabor ao estufado."
+    },
+    {
+     "text": "No mesmo tacho, amoleça as cebolas e as cenouras e junte o alho e a polpa de tomate."
+    },
+    {
+     "text": "Volte a pôr a vaca, junte o caldo e o louro e estufe com tampa."
+    },
+    {
+     "text": "Junte as batatas e continue a estufar.",
+     "done": "A vaca desfaz-se com o garfo."
+    },
+    {
+     "text": "Tempere com sal e sirva com a salsa."
+    }
+   ]
+  },
+  "hot_chocolate": {
+   "title": "Chocolate quente espesso",
+   "description": "Chocolate a sério derretido em leite quente.",
+   "steps": [
+    {
+     "text": "Pique finamente o chocolate."
+    },
+    {
+     "text": "Aqueça o leite com o cacau, o açúcar e a canela, mexendo com varas.",
+     "tip": "O leite não deve ferver."
+    },
+    {
+     "text": "Retire do lume e junte o chocolate.",
+     "done": "A bebida está lisa e brilhante."
+    },
+    {
+     "text": "Bata as natas, ponha-as por cima e sirva."
+    }
+   ]
+  },
+  "winter_punch": {
+   "title": "Ponche de frutos vermelhos",
+   "description": "Bebida quente sem álcool, com laranja e canela.",
+   "steps": [
+    {
+     "text": "Lave bem as laranjas e a maçã e corte-as em rodelas. Lamine o gengibre."
+    },
+    {
+     "text": "Cubra os frutos vermelhos, metade das laranjas, a maçã, o gengibre e a canela com 1 litro de água e coza em lume brando.",
+     "done": "Os frutos abriram e a bebida está vermelho-escura."
+    },
+    {
+     "text": "Retire do lume e deixe em infusão com tampa."
+    },
+    {
+     "text": "Coe, junte o mel e sirva quente com o resto da laranja.",
+     "tip": "Junte o mel no fim e a gosto, porque os frutos podem ser ácidos."
+    }
+   ]
+  },
+  "baked_apples": {
+   "title": "Maçãs assadas com nozes",
+   "description": "Maçãs macias com mel e recheio estaladiço.",
+   "steps": [
+    {
+     "text": "Retire o caroço das maçãs sem furar a base. Pique as nozes.",
+     "tip": "As maçãs firmes e ácidas mantêm melhor a forma."
+    },
+    {
+     "text": "Misture as nozes com o mel, a canela e a manteiga mole e recheie as maçãs."
+    },
+    {
+     "text": "Ponha num tabuleiro com um pouco de água e leve ao forno.",
+     "done": "A casca abriu e as maçãs estão macias."
+    },
+    {
+     "text": "Sirva mornas com o suco do tabuleiro."
+    }
+   ]
+  },
+  "butter_cookies": {
+   "title": "Bolachas de manteiga de Natal",
+   "description": "Estrelas quebradiças que se desfazem na boca.",
+   "steps": [
+    {
+     "text": "Esfarele a manteiga na farinha, junte o açúcar, o açúcar baunilhado e o ovo e una rapidamente a massa."
+    },
+    {
+     "text": "Embrulhe e leve ao frio meia hora."
+    },
+    {
+     "text": "Estenda com 4 mm e corte estrelas e círculos.",
+     "tip": "Passe o cortador por farinha e nada se colará."
+    },
+    {
+     "text": "Leve ao forno.",
+     "done": "Os bordos estão levemente dourados."
+    },
+    {
+     "text": "Deixe arrefecer no tabuleiro.",
+     "tip": "As bolachas quentes são frágeis, não as mude logo de sítio."
+    }
+   ]
+  },
+  "cinnamon_rolls": {
+   "title": "Rolos de canela",
+   "description": "Fofos, com um recheio guloso de canela.",
+   "steps": [
+    {
+     "text": "Amasse durante 10 minutos a farinha, o fermento, o leite morno, o ovo, um terço do açúcar, uma pitada de sal e 60 g de manteiga.",
+     "done": "A massa está lisa e não se cola às mãos."
+    },
+    {
+     "text": "Tape e deixe uma hora num local quente.",
+     "done": "A massa duplicou de volume."
+    },
+    {
+     "text": "Estenda um retângulo, barre com o resto da manteiga mole, polvilhe com o resto do açúcar e a canela. Enrole e corte em 12 pedaços.",
+     "tip": "Corte com um fio forte e manterão a forma."
+    },
+    {
+     "text": "Disponha numa forma com espaço entre eles e deixe levedar."
+    },
+    {
+     "text": "Leve ao forno.",
+     "done": "A superfície está bem dourada."
+    },
+    {
+     "text": "Barre os rolos mornos com o queijo-creme."
+    }
+   ]
+  },
+  "pavlova": {
+   "title": "Pavlova com frutos vermelhos",
+   "description": "Merengue estaladiço, centro macio e uma nuvem de natas.",
+   "steps": [
+    {
+     "text": "Bata as claras com uma pitada de sal, juntando o açúcar às colheradas.",
+     "tip": "Nem uma gota de gema, senão as claras não sobem.",
+     "done": "O merengue brilha e forma picos firmes."
+    },
+    {
+     "text": "Envolva com cuidado o amido e o vinagre."
+    },
+    {
+     "text": "Espalhe um círculo de 20 cm em papel vegetal e leve ao forno.",
+     "done": "Por fora está seco e claro."
+    },
+    {
+     "text": "Desligue o forno e deixe o merengue arrefecer lá dentro uma hora.",
+     "tip": "Se arrefecer depressa demais, racha."
+    },
+    {
+     "text": "Mesmo antes de servir, cubra com as natas batidas e os frutos vermelhos."
+    }
+   ]
+  },
+  "creamy_meatballs": {
+   "title": "Almôndegas com puré e molho de natas",
+   "description": "Um prato reconfortante à moda sueca com frutos vermelhos.",
+   "steps": [
+    {
+     "text": "Misture a carne picada, a cebola ralada, o pão ralado, o ovo, 50 ml de leite e sal. Forme bolinhas com as mãos molhadas."
+    },
+    {
+     "text": "Descasque as batatas, coza-as em água com sal e escorra."
+    },
+    {
+     "text": "Aloure as almôndegas em metade da manteiga, virando-as, e reserve.",
+     "done": "71 °C no centro."
+    },
+    {
+     "text": "Na mesma frigideira, dissolva a farinha, deite o caldo, as natas e o molho de soja e coza em lume brando. Volte a pôr as almôndegas.",
+     "done": "O molho cobre a colher."
+    },
+    {
+     "text": "Esmague as batatas com o resto da manteiga e o leite quente."
+    },
+    {
+     "text": "Sirva com rodelas de pepino e frutos vermelhos."
+    }
+   ]
+  },
+  "baked_fish": {
+   "title": "Peixe no forno com limão e endro",
+   "description": "Um prato leve em 40 minutos.",
+   "steps": [
+    {
+     "text": "Corte os limões, os tomates e a cebola em rodelas e pique o alho e o endro."
+    },
+    {
+     "text": "Seque o peixe e esfregue-o com o óleo, o alho, o endro, a paprica e sal.",
+     "tip": "Passe os dedos pelos filetes para encontrar espinhas."
+    },
+    {
+     "text": "Ponha o peixe sobre as rodelas de limão e leve ao forno.",
+     "done": "63 °C no interior, separa-se facilmente em lascas."
+    },
+    {
+     "text": "Sirva com os tomates, a cebola e o pão."
+    }
+   ]
+  },
+  "buckwheat_meatballs": {
+   "title": "Trigo-sarraceno com almôndegas",
+   "description": "Um prato caseiro com molho de tomate.",
+   "steps": [
+    {
+     "text": "Passe o trigo-sarraceno por água, cubra com o dobro de água, tempere com sal e coza com tampa em lume brando.",
+     "done": "A água foi absorvida e os grãos estão soltos."
+    },
+    {
+     "text": "Misture a carne picada, a cebola ralada, o ovo, o pão ralado e sal e forme bolinhas."
+    },
+    {
+     "text": "Aloure as almôndegas no óleo de todos os lados."
+    },
+    {
+     "text": "Junte os tomates e o alho esmagado e estufe.",
+     "done": "71 °C no centro, o molho está espesso."
+    },
+    {
+     "text": "Sirva com o trigo-sarraceno e a salsa."
+    }
+   ]
+  },
+  "pea_soup": {
+   "title": "Creme de ervilhas secas",
+   "description": "Espesso, reconfortante e muito barato.",
+   "steps": [
+    {
+     "text": "Passe as ervilhas por água. Corte a cebola e as cenouras em cubos e pique o alho.",
+     "tip": "Demolhadas umas horas, as ervilhas cozem mais depressa."
+    },
+    {
+     "text": "Amoleça os legumes na manteiga."
+    },
+    {
+     "text": "Junte as ervilhas, o caldo e o louro, coza em lume brando e retire a espuma.",
+     "done": "As ervilhas desfazem-se."
+    },
+    {
+     "text": "Retire o louro, triture até ficar cremoso e tempere com sal.",
+     "tip": "Salgue no fim: em água salgada as ervilhas demoram mais a amolecer."
+    },
+    {
+     "text": "Sirva com a salsa e um fio de óleo."
+    }
+   ]
+  },
+  "khachapuri": {
+   "title": "Khachapuri da Adjária",
+   "description": "Um barco de pão com queijo derretido e gema.",
+   "steps": [
+    {
+     "text": "Amasse durante 10 minutos a farinha, o fermento, o leite morno, o açúcar e uma pitada de sal.",
+     "done": "A massa está mole e elástica."
+    },
+    {
+     "text": "Tape e deixe uma hora num local quente.",
+     "done": "A massa duplicou de volume."
+    },
+    {
+     "text": "Misture a mozzarella ralada e o feta esfarelado. Forme 3 barcos e recheie-os com o queijo."
+    },
+    {
+     "text": "Coza sobre um tabuleiro quente.",
+     "done": "Os bordos estão dourados e o queijo derreteu."
+    },
+    {
+     "text": "Faça uma cova em cada barco, parta lá dentro um ovo e volte a pôr no forno.",
+     "done": "A clara está cozida. Deixe mais tempo se preferir a gema firme."
+    },
+    {
+     "text": "Junte a manteiga e sirva quente.",
+     "tip": "Arranque os bordos e molhe-os no queijo."
+    }
+   ]
+  },
+  "kharcho": {
+   "title": "Kharcho",
+   "description": "Sopa georgiana de vaca com arroz e nozes.",
+   "steps": [
+    {
+     "text": "Cubra a vaca com 2 litros de água, junte o louro e coza em lume brando.",
+     "tip": "Retire a espuma e o caldo ficará límpido."
+    },
+    {
+     "text": "Amoleça no óleo as cebolas em cubos e junte a polpa de tomate."
+    },
+    {
+     "text": "Corte a vaca e volte a pô-la na panela com as cebolas, o arroz, as nozes moídas e a malagueta picada. Coza em lume brando.",
+     "done": "O arroz e a vaca estão tenros."
+    },
+    {
+     "text": "Retire do lume, junte o alho esmagado e a salsa picada e deixe repousar com tampa."
+    },
+    {
+     "text": "Tempere com sal e pimenta e sirva."
+    }
+   ]
+  },
+  "butter_chicken": {
+   "title": "Frango na manteiga",
+   "description": "Frango tenro em molho cremoso de tomate.",
+   "steps": [
+    {
+     "text": "Corte o frango em cubos e misture-o com o iogurte, o caril, metade do alho e o gengibre ralado. Leve ao frio 30 minutos.",
+     "tip": "Depois de mexer em frango cru, lave as mãos, a faca e a tábua."
+    },
+    {
+     "text": "Passe o arroz por água, cubra com o dobro de água e coza com tampa em lume brando."
+    },
+    {
+     "text": "Aloure o frango em metade da manteiga e reserve."
+    },
+    {
+     "text": "Na mesma frigideira, amoleça a cebola em cubos e o resto do alho, junte os tomates e coza em lume brando."
+    },
+    {
+     "text": "Junte as natas, o resto da manteiga e o frango e coza em lume brando.",
+     "done": "74 °C dentro do frango, molho aveludado."
+    },
+    {
+     "text": "Tempere com sal e sirva com o arroz."
+    }
+   ]
+  },
+  "pad_thai": {
+   "title": "Pad thai com camarão",
+   "description": "Massa doce, ácida e salgada com amendoins.",
+   "steps": [
+    {
+     "text": "Demolhe a massa em água quente e escorra.",
+     "done": "Dobra-se, mas ainda está firme no centro."
+    },
+    {
+     "text": "Pique o alho, o cebolinho, os amendoins e a malagueta. Misture o molho de soja com o açúcar e o sumo de meio limão."
+    },
+    {
+     "text": "Salteie o camarão com o alho no óleo em lume forte.",
+     "done": "O camarão está rosado e enrolado."
+    },
+    {
+     "text": "Afaste-o para um lado, parta os ovos e mexa-os."
+    },
+    {
+     "text": "Junte a massa, o molho e o cebolinho e salteie rapidamente.",
+     "tip": "Está seco? Junte uma colher de água."
+    },
+    {
+     "text": "Sirva com os amendoins, a malagueta e o limão."
+    }
+   ]
+  },
+  "tomato_gnocchi": {
+   "title": "Nhoques com molho de tomate",
+   "description": "Bolinhas caseiras de batata, leves como nuvens.",
+   "steps": [
+    {
+     "text": "Coza as batatas com casca, descasque-as quentes e esmague-as.",
+     "tip": "As batatas farinhentas pedem menos farinha e os nhoques ficam leves."
+    },
+    {
+     "text": "Misture rapidamente com a farinha, o ovo e sal, faça rolos e corte pedaços de 2 cm."
+    },
+    {
+     "text": "Aqueça o alho picado no óleo, junte os tomates e coza em lume brando.",
+     "done": "O molho está espesso."
+    },
+    {
+     "text": "Coza os nhoques aos poucos em água com sal.",
+     "done": "Vêm à superfície."
+    },
+    {
+     "text": "Envolva no molho e junte a mozzarella em pedaços e o manjericão."
+    }
+   ]
+  },
+  "mac_and_cheese": {
+   "title": "Massa com queijo",
+   "description": "Cremosa e pronta em 25 minutos.",
+   "steps": [
+    {
+     "text": "Coza a massa em água com sal e escorra."
+    },
+    {
+     "text": "Derreta a manteiga, junte a farinha e cozinhe 2 minutos."
+    },
+    {
+     "text": "Deite o leite aos poucos, mexendo com varas, e coza em lume brando.",
+     "done": "O molho cobre a colher."
+    },
+    {
+     "text": "Retire do lume e junte o cheddar ralado e a mostarda.",
+     "tip": "Se o molho ferver, o queijo fica granuloso."
+    },
+    {
+     "text": "Misture com a massa e sirva de imediato."
+    }
+   ]
+  },
+  "waffles": {
+   "title": "Waffles estaladiços",
+   "description": "Dourados por fora, fofos por dentro. Precisa de uma máquina de waffles.",
+   "steps": [
+    {
+     "text": "Misture a farinha, o fermento em pó, o açúcar e uma pitada de sal."
+    },
+    {
+     "text": "Junte os ovos, o leite e a manteiga derretida e misture por pouco tempo.",
+     "tip": "Uns grumos não fazem mal: se bater demais, os waffles ficam duros."
+    },
+    {
+     "text": "Aqueça a máquina e coza aos poucos, cerca de 5 minutos cada.",
+     "done": "Os waffles estão dourados e já não largam vapor."
+    },
+    {
+     "text": "Sirva de imediato com os frutos vermelhos e o mel."
+    }
+   ]
+  },
+  "falafel": {
+   "title": "Falafel com molho de tahini",
+   "description": "Bolinhas estaladiças de grão com legumes frescos.",
+   "steps": [
+    {
+     "text": "Seque bem o grão e triture-o grosseiramente com a cebola, o alho, a salsa, os cominhos, a farinha e sal.",
+     "tip": "Com grão molhado o falafel desfaz-se, por isso seque-o com um pano."
+    },
+    {
+     "text": "Leve ao frio 20 minutos e forme bolinhas."
+    },
+    {
+     "text": "Frite aos poucos em óleo quente, virando.",
+     "done": "Bem douradas e estaladiças de todos os lados."
+    },
+    {
+     "text": "Misture o iogurte com o tahini, o sumo de limão e sal."
+    },
+    {
+     "text": "Sirva com o molho e rodelas de pepino e tomate."
+    }
+   ]
+  },
+  "shrimp_pasta": {
+   "title": "Massa cremosa com camarão",
+   "description": "Um jantar de restaurante em 25 minutos.",
+   "steps": [
+    {
+     "text": "Coza a massa em água com sal e guarde uma chávena da água."
+    },
+    {
+     "text": "Seque o camarão e pique o alho e a salsa."
+    },
+    {
+     "text": "Salteie o camarão na manteiga e junte o alho no último minuto.",
+     "tip": "Se cozinhar demais, fica borrachoso.",
+     "done": "O camarão está rosado e enrolado."
+    },
+    {
+     "text": "Deite as natas, junte o parmesão e aqueça."
+    },
+    {
+     "text": "Misture com a massa e um pouco da água, sirva com a salsa e o sumo de limão."
+    }
+   ]
+  },
+  "bruschetta": {
+   "title": "Bruschetta de tomate",
+   "description": "Pão estaladiço com tomate suculento e manjericão.",
+   "steps": [
+    {
+     "text": "Corte os tomates em cubos, rasgue o manjericão e misture com dois terços do azeite e sal.",
+     "tip": "Escorra o suco a mais e o pão continuará estaladiço."
+    },
+    {
+     "text": "Pincele o pão com o resto do azeite e toste-o na frigideira dos dois lados."
+    },
+    {
+     "text": "Esfregue o pão quente com o alho e barre com o queijo-creme."
+    },
+    {
+     "text": "Ponha os tomates por cima e sirva de imediato."
+    }
+   ]
+  },
+  "caprese": {
+   "title": "Salada Caprese",
+   "description": "Três ingredientes com as cores de Itália.",
+   "steps": [
+    {
+     "text": "Corte os tomates e a mozzarella em rodelas da mesma espessura."
+    },
+    {
+     "text": "Disponha-os alternados num prato, com folhas de manjericão pelo meio."
+    },
+    {
+     "text": "Deixe repousar 5 minutos à temperatura ambiente.",
+     "tip": "O tomate frio quase não tem sabor."
+    },
+    {
+     "text": "Regue com o azeite e tempere com sal e pimenta."
+    }
+   ]
+  },
+  "quesadilla": {
+   "title": "Quesadilla de frango",
+   "description": "Tortilhas estaladiças com frango e queijo derretido.",
+   "steps": [
+    {
+     "text": "Corte o frango, o pimento e a cebola em tiras finas.",
+     "tip": "Use uma tábua à parte para o frango cru."
+    },
+    {
+     "text": "Salteie no óleo com os cominhos, a paprica e sal.",
+     "done": "O frango está branco por dentro, sem zonas rosadas."
+    },
+    {
+     "text": "Distribua o recheio e o cheddar ralado por metade de cada tortilha e dobre."
+    },
+    {
+     "text": "Toste numa frigideira seca dos dois lados.",
+     "done": "A tortilha está estaladiça e o queijo derreteu."
+    },
+    {
+     "text": "Corte em triângulos e sirva com o iogurte."
+    }
+   ]
+  },
+  "steak_peppers": {
+   "title": "Bife com pimentos",
+   "description": "Crosta por fora, suco por dentro e legumes doces.",
+   "steps": [
+    {
+     "text": "Corte os pimentos e a cebola. Seque o bife e tempere-o com sal.",
+     "tip": "Tire o bife do frigorífico 30 minutos antes de o cozinhar."
+    },
+    {
+     "text": "Salteie os legumes em metade do óleo e reserve.",
+     "done": "Macios e com os bordos dourados."
+    },
+    {
+     "text": "Frite o bife no resto do óleo em lume muito forte, 2 minutos de cada lado."
+    },
+    {
+     "text": "Baixe o lume, junte a manteiga e o alho esmagado e regue a carne.",
+     "done": "57 °C no centro é médio-mal passado, 71 °C é bem passado."
+    },
+    {
+     "text": "Deixe o bife repousar."
+    },
+    {
+     "text": "Corte contra a fibra e sirva com os legumes."
+    }
+   ]
+  },
+  "beef_pho": {
+   "title": "Pho de vaca",
+   "description": "Caldo vietnamita perfumado com massa de arroz.",
+   "steps": [
+    {
+     "text": "Corte a cebola e o gengibre ao meio e toste-os numa frigideira seca.",
+     "done": "Os lados cortados estão quase pretos."
+    },
+    {
+     "text": "Ponha-os no caldo com a canela e o molho de soja e coza em lume brando."
+    },
+    {
+     "text": "Corte a vaca o mais fino possível, e o cebolinho, a malagueta e o limão em rodelas.",
+     "tip": "Ponha a vaca 20 minutos no congelador e cortará fatias finas como papel."
+    },
+    {
+     "text": "Coza a massa, escorra e distribua por taças."
+    },
+    {
+     "text": "Ponha a vaca por cima e deite o caldo a ferver coado. Sirva com o cebolinho, a malagueta e o limão.",
+     "done": "A vaca passou de vermelha a cinzenta."
+    }
+   ]
+  },
+  "fish_and_chips": {
+   "title": "Fish and chips",
+   "description": "Polme estaladiço e batatas grossas no forno.",
+   "steps": [
+    {
+     "text": "Corte as batatas em palitos grossos, passe-as por água e seque-as."
+    },
+    {
+     "text": "Misture com 2 colheres de sopa de óleo e sal e leve ao forno, virando uma vez.",
+     "done": "Douradas e estaladiças."
+    },
+    {
+     "text": "Bata a farinha, o fermento em pó e sal com 200 ml de água com gás muito fria.",
+     "tip": "Quanto mais frio o polme, mais estaladiço fica."
+    },
+    {
+     "text": "Passe o peixe pelo polme e frite-o no resto do óleo quente, virando.",
+     "done": "A crosta está dourada e o peixe separa-se facilmente."
+    },
+    {
+     "text": "Coza as ervilhas 3 minutos e sirva com o peixe, as batatas e o limão."
+    }
+   ]
+  },
+  "lava_cake": {
+   "title": "Petit gâteau de chocolate",
+   "description": "Um bolinho quente com o centro líquido.",
+   "steps": [
+    {
+     "text": "Derreta o chocolate e a manteiga em banho-maria."
+    },
+    {
+     "text": "Bata os ovos com o açúcar até ficarem claros e junte o chocolate."
+    },
+    {
+     "text": "Envolva a farinha e distribua por 4 formas untadas.",
+     "tip": "As formas cheias podem esperar no frigorífico até os convidados estarem prontos."
+    },
+    {
+     "text": "Leve ao forno.",
+     "done": "Os bordos estão firmes e o centro ainda treme."
+    },
+    {
+     "text": "Espere um minuto, desenforme nos pratos e polvilhe com cacau.",
+     "tip": "O centro fica líquido, por isso use ovos muito frescos ou pasteurizados."
+    }
+   ]
+  },
+  "carrot_cake": {
+   "title": "Bolo de cenoura",
+   "description": "Húmido, com especiarias e creme de queijo.",
+   "steps": [
+    {
+     "text": "Rale finamente a cenoura e pique as nozes."
+    },
+    {
+     "text": "Bata os ovos, o açúcar e o óleo, junte a farinha, o fermento em pó e a canela, depois a cenoura e as nozes."
+    },
+    {
+     "text": "Deite numa forma de 22 cm forrada e leve ao forno.",
+     "done": "Um palito sai limpo."
+    },
+    {
+     "text": "Deixe arrefecer completamente.",
+     "tip": "O creme derrete num bolo quente."
+    },
+    {
+     "text": "Bata o queijo-creme com a manteiga mole e o mel e espalhe sobre o bolo."
+    }
+   ]
+  },
+  "choc_chip_cookies": {
+   "title": "Bolachas com pedaços de chocolate",
+   "description": "Bordos estaladiços, centro macio e muito chocolate.",
+   "steps": [
+    {
+     "text": "Bata a manteiga mole com o açúcar e o açúcar baunilhado e junte o ovo."
+    },
+    {
+     "text": "Junte a farinha, o fermento em pó, uma pitada de sal e o chocolate picado."
+    },
+    {
+     "text": "Ponha bolinhas bem afastadas em papel vegetal e leve ao forno.",
+     "done": "Os bordos estão dourados e o centro ainda mole."
+    },
+    {
+     "text": "Deixe arrefecer no tabuleiro.",
+     "tip": "Endurecem ao arrefecer, por isso não as coza mais tempo."
+    }
+   ]
+  },
+  "blueberry_muffins": {
+   "title": "Muffins de frutos vermelhos",
+   "description": "Muffins fofos cheios de fruta suculenta.",
+   "steps": [
+    {
+     "text": "Misture a farinha, o fermento em pó e o açúcar."
+    },
+    {
+     "text": "Junte os ovos, o iogurte e a manteiga derretida e misture por pouco tempo.",
+     "tip": "Pare assim que a farinha desaparecer e os muffins vão crescer bem."
+    },
+    {
+     "text": "Envolva os frutos vermelhos e encha 12 formas de papel.",
+     "tip": "Não descongele a fruta, senão tinge a massa."
+    },
+    {
+     "text": "Leve ao forno.",
+     "done": "Um palito sai limpo."
+    },
+    {
+     "text": "Deixe arrefecer 10 minutos e sirva."
+    }
+   ]
+  },
+  "baklava": {
+   "title": "Baklava de nozes",
+   "description": "Camadas estaladiças embebidas em calda de mel.",
+   "steps": [
+    {
+     "text": "Pique finamente as nozes e misture-as com a canela."
+    },
+    {
+     "text": "Ponha a massa em camadas num tabuleiro, pincele cada folha com manteiga derretida e polvilhe com nozes de três em três. Corte em losangos.",
+     "tip": "Mantenha a massa sob um pano húmido, seca em poucos minutos."
+    },
+    {
+     "text": "Leve ao forno.",
+     "done": "Bem dourada e estaladiça."
+    },
+    {
+     "text": "Ferva o açúcar, o mel e o sumo de limão com 150 ml de água até obter uma calda."
+    },
+    {
+     "text": "Deite a calda quente sobre a baklava e deixe 4 horas.",
+     "done": "A calda foi absorvida."
+    }
+   ]
+  },
+  "panna_cotta": {
+   "title": "Panna cotta com frutos vermelhos",
+   "description": "Sobremesa aveludada que pode fazer na véspera.",
+   "steps": [
+    {
+     "text": "Polvilhe a gelatina sobre 3 colheres de sopa de água fria e deixe hidratar."
+    },
+    {
+     "text": "Aqueça as natas, o leite, o açúcar e o açúcar baunilhado, retire do lume e junte a gelatina.",
+     "tip": "Não ferva: a gelatina perde força.",
+     "done": "Não resta nenhum grão."
+    },
+    {
+     "text": "Deite em copos e leve ao frio pelo menos 4 horas.",
+     "done": "O creme treme mas não escorre."
+    },
+    {
+     "text": "Coza os frutos vermelhos 5 minutos e deixe arrefecer."
+    },
+    {
+     "text": "Ponha a fruta sobre o creme e sirva."
     }
    ]
   }
